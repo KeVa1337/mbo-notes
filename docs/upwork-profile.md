@@ -145,3 +145,8 @@ Title: AI Automation Developer | n8n, Telegram Bots, AI Agents, Google Sheets. S
 Direction: Website fixes & polish (see upwork-handoff.md). Title: Front-End Developer | Website Fixes, Mobile Responsive & CSS/JS Bugs.
 Overview = Bohdan's own Ukrainian text translated plainly (mobile breaks, menu over logo, sideways scroll, form not sending; HTML/CSS/JS; Figma sections; form → Telegram/Google Sheets; LUMEX most customers buy from phones; demos 88–98 mobile PageSpeed; desk-setup hobby; fixed price after agreeing scope, Upwork chat, before/after screenshots).
 Skills (20): Bug Fix, Responsive Design, CSS, CSS 3, HTML, HTML5, JavaScript, Front-End Development, Website Customization, Website Redesign, Web Design, Landing Page, Figma, Web Development, Telegram API, Google Sheets, React, Next.js, TypeScript, Node.js. Removed all AI/n8n/automation/Python/scraping skills. Builders (Squarespace/Webflow/Framer/Wix) to add only after Bohdan tries them.
+
+
+## Skills (updated 2026-11-28 ~23:25 Kyiv, Bohdan «так»)
+Squarespace, Wix, Responsive Design, Website Customization, Website Redesign, Bug Fix, CSS, HTML, JavaScript, Front-End Development, Web Design, Web Development, Landing Page, Figma, Website Builder, Website & CMS Bug Fix, Mobile UI Design, Custom Web Design, Telegram API, Google Sheets.
+Removed: CSS 3, HTML5, React, Next.js, TypeScript, Node.js (Jarvis stays in Other experience). Title/overview unchanged.
