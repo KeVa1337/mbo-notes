@@ -507,3 +507,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-28 21:18 Kyiv extra check: нових website-fix нема
 - 2026-11-28 21:48 Kyiv main check: нових website-fix нема (Bricks Builder 37 сторінок $200 UK — великий обсяг, Bricks/WP, skip); invites 0
 - 2026-11-28 22:18 Kyiv extra check: нових website-fix нема (GHL quiz landing $50 AU 4.33 — skip)
+- 2026-11-28 22:48 Kyiv main check (wider filter): нових вартих нема; ніша-аналіз: Shopify theme fixes ~10/день ≤15 proposals, HubSpot/Klaviyo/n8n — ні; invites 0
