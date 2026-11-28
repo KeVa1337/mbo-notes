@@ -13,6 +13,8 @@ Filter: fresh jobs ≤10 proposals; 10–15 only if the task directly matches th
 | 2026-11-28 | 2125341032744692485 | Refresh one homepage section: spacing, type, images | $10 | yes | 11 (4d) — already hired | | no | |
 | 2026-11-28 | 2126658013387168992 | Review site, suggest improvements | $10 | yes | 12 (~11h) — already hired | | no | |
 
+| 2026-11-28 | 2124767288228803567 | Fix mobile layout of ONE homepage section (Fluid Engine) — matches demo | $10 | yes | 11 (5d) | | no (5 Connects, needs 11) | |
+
 ## End-of-week summary (2026-12-05)
 - clear-scope Squarespace jobs seen:
 - applied:
