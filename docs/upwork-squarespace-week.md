@@ -9,6 +9,10 @@ Filter: fresh jobs ≤10 proposals; 10–15 only if the task directly matches th
 | date | job id | task (short) | $ | clear scope? | proposals @ first seen (min old) | proposals @ recheck | applied? | viewed / replied? |
 |---|---|---|---|---|---|---|---|---|
 
+| 2026-11-28 | 2126611839695385168 | Improve existing site: polish, easier to use | $20 | partly (no list of issues) | 7 (~14h) | | no | |
+| 2026-11-28 | 2125341032744692485 | Refresh one homepage section: spacing, type, images | $10 | yes | 11 (4d) — already hired | | no | |
+| 2026-11-28 | 2126658013387168992 | Review site, suggest improvements | $10 | yes | 12 (~11h) — already hired | | no | |
+
 ## End-of-week summary (2026-12-05)
 - clear-scope Squarespace jobs seen:
 - applied:
