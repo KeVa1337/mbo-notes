@@ -514,3 +514,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-28 23:58 Kyiv APPLIED 2124767288228803567 (SQS one-section mobile fix, $10, boost 1, proposal 2126797715761164289). Connects ~93.
 - 2026-11-29 00:18 Kyiv extra check: нових вартих нема (SQS/Wix — ті самі, responsive — нерелевантне)
 - 2026-11-29 00:48 Kyiv main check: нових вартих нема; інвайтів нема; заявки не переглянуті
+- 2026-11-29 01:18 Kyiv extra check: нових вартих нема (SQS/Wix без нових, webflow — збірки, 15 prop)
