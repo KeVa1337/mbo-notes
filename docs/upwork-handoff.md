@@ -90,6 +90,10 @@ Searches: AI & bots, Fixes, React/Node, AI apps & Supabase, Telegram, React fixe
 - Course summary + checklist: docs/upwork-kurs-konspekt.md (end).
 - Nov 18: saved searches done in UI (alerts max 3: Telegram+AI, Lovable/Supabase, Automation & Sheets).
 
+## SQUARESPACE TEST WEEK (2026-11-29 → 12-05) — see docs/upwork-squarespace-week.md
+Squarespace mobile/section CSS fixes are the priority search; Shopify theme fixes second. Track every clear-scope Squarespace job in the tracker (proposals at first sight + recheck).
+Market snapshot 2026-11-28 (≤15 proposals, verified): pure HTML/CSS fixes ~1–3/wk; Squarespace ~12/wk ($10–20, clients with 20–320 reviews); Wix ~15/wk (mostly builds); Shopify theme ~5–10/wk; Webflow ~4/wk; HubSpot = sales VA; Klaviyo = marketing; n8n/Zapier/chatbots saturated or near zero.
+
 ## DIRECTION: WEBSITE FIXES & POLISH (Bohdan's decision, 2026-11-26 ~22:00 Kyiv) — CURRENT, overrides AI AUTOMATION ONLY below
 Bohdan: «так». Analysis: `docs/upwork-niche-decision-2026-11-26.md`. Fixed for 30 days (until 2026-12-26), no niche hopping.
 - Main service: fixes and polish on EXISTING websites: mobile/responsive layout, CSS/JS bugs, broken menus/forms, visual refresh of a section, small Figma→HTML sections. HTML/CSS/JS; Squarespace/Webflow/Framer/Wix/WordPress only when the task is essentially CSS/layout (no plugin/PHP/theme dev).
