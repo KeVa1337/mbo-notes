@@ -476,7 +476,7 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-27 22:48 Kyiv main check: свіжих website-fix нема (US WP Bricks events/PayPal/PHP $150 — WP+PHP+платежі, великий обсяг, skip); invites 0
 - 2026-11-27 23:18 Kyiv extra check: свіжих website-fix нема (за 40 хв нових публікацій не було); invites 0
 - 2026-11-27 23:48 Kyiv main check: свіжих website-fix нема (за годину нових не було); invites 0
-- 2026-11-28 00:18 Kyiv extra check: свіжих website-fix нема (US AI hero-відео для сайтів $30 — відеомонтаж, skip); invites 0
+- 2026-11-29 00:18 Kyiv extra check: свіжих website-fix нема (US AI hero-відео для сайтів $30 — відеомонтаж, skip); invites 0
 - 2026-11-28 00:48 Kyiv main check: свіжих website-fix нема (KY maps/SEO $200, TR італ. коректура — поза напрямом); invites 0
 - 2026-11-28 01:18 Kyiv extra check: skip — US Divi+Sendy email-gate PDF $25 (клієнт 4.92/45, 6 заявок; WP/Divi/Sendy Богдан не робив); US paywall+user accounts $30 (full-stack); invites 0
 - 2026-11-28 01:48 Kyiv main check: свіжих website-fix нема (UK 'AI Product Builder/Vibe Coder' $2000 і 'Claude Code dev для e-com' $1500 — full-time MVP, поза напрямом); invites 0
@@ -512,4 +512,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-28 23:24 Kyiv APPLIED 2126611839695385168 (Squarespace improvements, $20 by project, 11 Connects, no boost, proposal 2126788793399676929; Connects left 5)
 - 2026-11-28 23:50 Kyiv main check: alerted 2124767288228803567 (SQS one-section mobile fix $10, 11 prop, 5d; can't apply: 5/11 Connects; client 31 jobs/$405 — review-farm risk). Proposals: none viewed.
 - 2026-11-28 23:58 Kyiv APPLIED 2124767288228803567 (SQS one-section mobile fix, $10, boost 1, proposal 2126797715761164289). Connects ~93.
-- 2026-11-28 00:18 Kyiv extra check: нових вартих нема (SQS/Wix — ті самі, responsive — нерелевантне)
+- 2026-11-29 00:18 Kyiv extra check: нових вартих нема (SQS/Wix — ті самі, responsive — нерелевантне)
