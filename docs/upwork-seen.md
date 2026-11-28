@@ -515,3 +515,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 00:18 Kyiv extra check: нових вартих нема (SQS/Wix — ті самі, responsive — нерелевантне)
 - 2026-11-29 00:48 Kyiv main check: нових вартих нема; інвайтів нема; заявки не переглянуті
 - 2026-11-29 01:18 Kyiv extra check: нових вартих нема (SQS/Wix без нових, webflow — збірки, 15 prop)
+- 2026-11-29 01:48 Kyiv main check: нових вартих нема; інвайтів нема
