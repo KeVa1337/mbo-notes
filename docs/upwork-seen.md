@@ -498,3 +498,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-28 16:48 Kyiv main check: нових website-fix нема (WP Elementor/WooCommerce $5 Nigeria — skip); invites 0
 - 2026-11-28 17:18 Kyiv extra check: нових website-fix нема; invites —
 - 2026-11-28 17:48 Kyiv main check: нових website-fix нема (junior site Martinique — unverified, з нуля, skip); invites 0
+- 2026-11-28 18:18 Kyiv extra check: нових website-fix нема; Ample still not viewed; Connects 17
