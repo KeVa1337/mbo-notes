@@ -504,3 +504,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-28 19:48 Kyiv main check: нових website-fix нема (AI MVP React $10 — skip; Leadpages $20 4.71 — skip); invites 0
 - 2026-11-28 20:18 Kyiv extra check: нових website-fix нема
 - 2026-11-28 20:48 Kyiv main check: нових website-fix нема (Shopify/TikTok sync $5, PHP Woo sync $10 — skip); invites 0
+- 2026-11-28 21:18 Kyiv extra check: нових website-fix нема
