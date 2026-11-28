@@ -497,3 +497,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-28 16:18 Kyiv extra check: Divi fixes $50 UK (2126680892978966472) — skip: потрібні приклади Divi, клієнт підозрілий (UK/Asia-Karachi TZ, 13 найми за тиждень на різні задачі, $145 spent); Connects 17; invites —
 - 2026-11-28 16:48 Kyiv main check: нових website-fix нема (WP Elementor/WooCommerce $5 Nigeria — skip); invites 0
 - 2026-11-28 17:18 Kyiv extra check: нових website-fix нема; invites —
+- 2026-11-28 17:48 Kyiv main check: нових website-fix нема (junior site Martinique — unverified, з нуля, skip); invites 0
