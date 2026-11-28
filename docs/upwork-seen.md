@@ -512,3 +512,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-28 23:24 Kyiv APPLIED 2126611839695385168 (Squarespace improvements, $20 by project, 11 Connects, no boost, proposal 2126788793399676929; Connects left 5)
 - 2026-11-28 23:50 Kyiv main check: alerted 2124767288228803567 (SQS one-section mobile fix $10, 11 prop, 5d; can't apply: 5/11 Connects; client 31 jobs/$405 — review-farm risk). Proposals: none viewed.
 - 2026-11-28 23:58 Kyiv APPLIED 2124767288228803567 (SQS one-section mobile fix, $10, boost 1, proposal 2126797715761164289). Connects ~93.
+- 2026-11-28 00:18 Kyiv extra check: нових вартих нема (SQS/Wix — ті самі, responsive — нерелевантне)
