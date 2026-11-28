@@ -500,3 +500,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-28 17:48 Kyiv main check: нових website-fix нема (junior site Martinique — unverified, з нуля, skip); invites 0
 - 2026-11-28 18:18 Kyiv extra check: нових website-fix нема; Ample still not viewed; Connects 17
 - 2026-11-28 18:48 Kyiv main check: нових website-fix нема (blog→Substack $200 US — копіювання контенту, 10 proposals за 6 хв, skip); invites 0
+- 2026-11-28 19:18 Kyiv extra check: нових website-fix нема
