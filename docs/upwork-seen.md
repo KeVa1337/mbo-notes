@@ -509,3 +509,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-28 22:18 Kyiv extra check: нових website-fix нема (GHL quiz landing $50 AU 4.33 — skip)
 - 2026-11-28 22:48 Kyiv main check (wider filter): нових вартих нема; ніша-аналіз: Shopify theme fixes ~10/день ≤15 proposals, HubSpot/Klaviyo/n8n — ні; invites 0
 - 2026-11-28 23:20 Kyiv extra check: alerted 2126611839695385168 (Squarespace improvements, $20, 7 prop, client 5.0/43); 3 others already hired; wix — лише створення сайтів, пропуск
+- 2026-11-28 23:24 Kyiv APPLIED 2126611839695385168 (Squarespace improvements, $20 by project, 11 Connects, no boost, proposal 2126788793399676929; Connects left 5)
