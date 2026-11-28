@@ -506,3 +506,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-28 20:48 Kyiv main check: нових website-fix нема (Shopify/TikTok sync $5, PHP Woo sync $10 — skip); invites 0
 - 2026-11-28 21:18 Kyiv extra check: нових website-fix нема
 - 2026-11-28 21:48 Kyiv main check: нових website-fix нема (Bricks Builder 37 сторінок $200 UK — великий обсяг, Bricks/WP, skip); invites 0
+- 2026-11-28 22:18 Kyiv extra check: нових website-fix нема (GHL quiz landing $50 AU 4.33 — skip)
