@@ -97,7 +97,14 @@ Bohdan: «так». Analysis: `docs/upwork-niche-decision-2026-11-26.md`. Fixed 
 - Bohdan likes: layout/fixes, design/look, bots & AI. Not n8n as a main service. Bots/AI = step 2 after first reviews.
 - Goal: stable income fast → repeat clients, "monthly website care" package (~$150).
 - Time: evenings 3–4 h (US hours).
-- Job filter: fixed $20–150 (hourly ok if small and clear), ≤10 proposals (<5 first), posted ≤30 min, payment verified, hire rate ≥~70%, rating ≥4.8, leaves reviews, check preferred qualifications (skip if JSS/earnings required), skip hidden React/TypeScript/backend/SEO-heavy scope, skip mandatory calls, skip "conveyor" $5–10 clients unless the task is 15 min.
+- Job filter (WIDENED 2026-11-28 ~22:40 Kyiv, Bohdan «так» after 0 alerts in a day):
+  1. Builders (WordPress/Elementor/Divi/Squarespace/Wix/Webflow/Framer): take if the task is essentially CSS/layout/visual edits; missing experience with that builder = RISK in the card, not a skip. Still skip plugin/PHP/theme dev, WooCommerce, migrations of 10+ pages.
+  2. Proposals: ≤10 normally; 10–20 OK if posted ≤30 min ago.
+  3. Cheap $10–25 tasks OK if client really leaves reviews (20+ reviews, rating ≥4.9) — first review matters more than money. Watch for review-farm signs (country/timezone mismatch, many hires in a week on unrelated tasks, tiny spend) → skip.
+  4. Second lane: small "website form → Telegram/Sheets/email" and small n8n/Zapier/Make tasks up to $100.
+  5. Still: payment verified, hire rate ≥~70%, rating ≥4.8, no JSS/earnings requirement, no mandatory calls/voice Loom, no hidden React/TypeScript/backend/SEO, no sites from scratch, no AI agents/voice/Python.
+  Connects ~17 (≈1 proposal) — remind Bohdan to top up.
+- (old) Job filter: fixed $20–150 (hourly ok if small and clear), ≤10 proposals (<5 first), posted ≤30 min, payment verified, hire rate ≥~70%, rating ≥4.8, leaves reviews, check preferred qualifications (skip if JSS/earnings required), skip hidden React/TypeScript/backend/SEO-heavy scope, skip mandatory calls, skip "conveyor" $5–10 clients unless the task is 15 min.
 - Search keywords: mobile fix, responsive, css fix, mobile layout, website bug, bug fix, website fix, website updates, landing page edits, figma to html, html css, javascript fix, contact form, form fix, menu fix, squarespace, webflow, framer, wix fix, website form telegram.
 - Metrics: after 2 weeks views ≥30% of proposals (if <10% fix letters/profile, not niche); after 30 days ≥1 paid contract.
 - Profile draft (title/overview/skills) in `docs/upwork-profile-draft-2026-11-26.md`, apply only after Bohdan's separate «так».
