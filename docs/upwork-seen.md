@@ -561,3 +561,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 22:40 Kyiv accepted invitation 2127138281549525793 → job 2127135402516860309 (KANTFADEN one-page, $20 fixed, знайомий, реальна робота; HTML/CSS/JS + Netlify free). Чат лише англійською.
 - 2026-11-29 22:48 Kyiv main check: нових вартих нема; KANTFADEN — оффер 113183777 у стані draft (клієнтка ще не надіслала), чат: чекаємо її відповіді
 - 2026-11-29 23:03 Kyiv fast scan: нічого; KANTFADEN оффер досі draft (2 чернетки), на вакансію вже 15-20 заявок від інших
+- 2026-11-29 23:10 Kyiv KANTFADEN скасовано: клієнтка не змогла підтвердити спосіб оплати. Можна повторити пізніше (інша картка/PayPal).
