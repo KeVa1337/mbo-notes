@@ -541,3 +541,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 18:33 Kyiv fast scan: нічого
 - 2026-11-29 18:48 Kyiv main check: нових вартих нема (WP therapist build 50 — сайт з нуля, skip; Canva templates — не профіль); Wix 2127059682885160341 вже 12 заявок; заявки не переглянуті, інвайтів нема
 - 2026-11-29 19:03 Kyiv fast scan: нічого (Wix Studio upload 5 products $10 2127084092605081478 — контент-завантаження, клієнт без рейтингу/витрат, skip; WP homepage redesign 20-50 prop, skip)
+- 2026-11-29 19:18 Kyiv extra check: нових вартих нема; заявки не переглянуті
