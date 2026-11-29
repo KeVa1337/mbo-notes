@@ -558,3 +558,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 22:08 Kyiv applied 2127123347261103258 (Mindbody migration, той самий клієнт) $18/год, boost 4, proposal 2127132865916579841; Connects ~39
 - 2026-11-29 22:19 Kyiv extra check: нових вартих нема; обидві Mindbody-заявки не переглянуті (12 prop на першій); всі 4 перевірки переведено в режим «максимум заявок»
 - 2026-11-29 22:33 Kyiv fast scan: нічого; інвайту від знайомого (German clothing one-page) ще нема
+- 2026-11-29 22:40 Kyiv accepted invitation 2127138281549525793 → job 2127135402516860309 (KANTFADEN one-page, $20 fixed, знайомий, реальна робота; HTML/CSS/JS + Netlify free). Чат лише англійською.
