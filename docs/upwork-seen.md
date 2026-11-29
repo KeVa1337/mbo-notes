@@ -566,3 +566,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 23:36 Kyiv applied 2127149595277022077 (AI Automation for Instagram, Israel 4.99/160, $67K) $20/год, без бусту, highlights Jarvis+MBO Leads, proposal 2127152559652511745; Connects 17. НЕ видаляти Jarvis/MBO Leads з портфоліо, поки заявка активна. KANTFADEN: 3-тя спроба оплати не пройшла — закрито.
 - 2026-11-29 23:40 Kyiv applied 2127050752201202912 (Wix landing $5, Nigeria, 0% hire) $5, boost 1, proposal 2127153546174709761; Connects ~7. Чесно: на Wix не робив.
 - 2026-11-29 23:33 Kyiv fast scan: нічого
+- 2026-11-29 23:48 Kyiv main check: нових вартих нема; 6 свіжих заявок, жодна не переглянута; інвайтів нема; Connects ~7
