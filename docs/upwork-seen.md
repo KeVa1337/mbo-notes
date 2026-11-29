@@ -567,3 +567,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 23:40 Kyiv applied 2127050752201202912 (Wix landing $5, Nigeria, 0% hire) $5, boost 1, proposal 2127153546174709761; Connects ~7. Чесно: на Wix не робив.
 - 2026-11-29 23:33 Kyiv fast scan: нічого
 - 2026-11-29 23:48 Kyiv main check: нових вартих нема; 6 свіжих заявок, жодна не переглянута; інвайтів нема; Connects ~7
+- 2026-11-30 00:05 Kyiv ще одна спроба найму через клієнтський акаунт знайомих (Україна, Львів, з 14.11, 0% hire) — Upwork: «couldn't process this payment due to a security check», Visa declined. Рекомендація: повністю припинити спроби через знайомих (ризик для акаунта Богдана).
