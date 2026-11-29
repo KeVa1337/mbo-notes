@@ -551,3 +551,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 20:55 Kyiv low-competition search (на прохання Богдана, ≤5 prop): нічого вартого — фото/site visit/QA з вимогою країни, ретейнери, Wix landing 2118146806293329386 (24 дні, клієнт без історії)
 - 2026-11-29 21:04 Kyiv fast scan: нічого
 - 2026-11-29 21:20 Kyiv extra check: alerted 2127118290268331232 (Mindbody widgets → Squarespace, hourly $12-24, 2-3 prop @ ~9 хв, клієнт US 5.0/6, $3.1k, hire 56%; ризик: Mindbody без досвіду; preview $18/год, 20 Connects)
+- 2026-11-29 21:25 Kyiv applied 2127118290268331232 (Mindbody→Squarespace) $18/год, boost 7, proposal 2127120669091819521; Connects ~52
