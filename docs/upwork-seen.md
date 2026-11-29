@@ -531,3 +531,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 14:48 Kyiv main check: нових вартих нема (Shopify design $100 — новий клієнт без історії, розмитий обсяг, 9 prop; deploy $100 — 23 prop); заявки не переглянуті
 - 2026-11-29 15:18 Kyiv extra check: нових вартих нема; заявки не переглянуті
 - 2026-11-29 15:48 Kyiv main check: нових вартих нема; заявки не переглянуті
+- 2026-11-29 16:18 Kyiv extra check: нових вартих нема; заявки не переглянуті
