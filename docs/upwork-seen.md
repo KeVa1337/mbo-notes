@@ -544,3 +544,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 19:18 Kyiv extra check: нових вартих нема; заявки не переглянуті
 - 2026-11-29 19:33 Kyiv fast scan: нічого
 - 2026-11-29 19:48 Kyiv main check: нових вартих нема (Wix landing $5 — новий клієнт без історії, сайт з нуля, skip); заявки не переглянуті, інвайтів нема
+- 2026-11-29 20:03 Kyiv fast scan: нічого (Squarespace revamp+SEO $500 2127098661054457734 — новий клієнт, SEO/міграція, 12 prop за 7 хв, skip)
