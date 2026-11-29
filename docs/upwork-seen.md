@@ -517,3 +517,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 01:18 Kyiv extra check: нових вартих нема (SQS/Wix без нових, webflow — збірки, 15 prop)
 - 2026-11-29 01:48 Kyiv main check: нових вартих нема; інвайтів нема
 - 2026-11-29 02:18 Kyiv extra check: alerted 2126831476814065608 (SQS restyle per brief, $150, 2 prop, 6 min, AU client 4.97, hire 54%, 14 Connects)
+- 2026-11-29 02:25 Kyiv APPLIED 2126831476814065608 (Claire Joy Consulting SQS restyle, $150, boost 8, proposal 2126834125817769985). Connects ~72. Brief summary: hero+4 service blocks, nav Home/Services/Resources/About/Contact, pink #F50087/#111/#F3F3F3, 8 pages, mobile, 404+domain check, no DNS w/o OK, backup first.

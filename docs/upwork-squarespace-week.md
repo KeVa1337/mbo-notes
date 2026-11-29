@@ -15,7 +15,7 @@ Filter: fresh jobs ≤10 proposals; 10–15 only if the task directly matches th
 
 | 2026-11-28 | 2124767288228803567 | Fix mobile layout of ONE homepage section (Fluid Engine) — matches demo | $10 | yes | 11 (5d) | | yes 23:58 ($10, 11 Connects + boost 1) | |
 
-| 2026-11-29 | 2126831476814065608 | Restyle existing SQS site per detailed brief (home sections, 8 pages, nav, mobile) | $150 | yes (brief .docx) | 2 (6 min) | | no | |
+| 2026-11-29 | 2126831476814065608 | Restyle existing SQS site per detailed brief (home sections, 8 pages, nav, mobile) | $150 | yes (brief .docx) | 2 (6 min) | | yes 02:25 ($150, 14 Connects + boost 8) | |
 
 ## End-of-week summary (2026-12-05)
 - clear-scope Squarespace jobs seen:
