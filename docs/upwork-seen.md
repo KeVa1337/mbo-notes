@@ -563,3 +563,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 23:03 Kyiv fast scan: нічого; KANTFADEN оффер досі draft (2 чернетки), на вакансію вже 15-20 заявок від інших
 - 2026-11-29 23:10 Kyiv KANTFADEN скасовано: клієнтка не змогла підтвердити спосіб оплати. Можна повторити пізніше (інша картка/PayPal).
 - 2026-11-29 23:18 Kyiv extra check: нових вартих нема; заявки не переглянуті
+- 2026-11-29 23:36 Kyiv applied 2127149595277022077 (AI Automation for Instagram, Israel 4.99/160, $67K) $20/год, без бусту, highlights Jarvis+MBO Leads, proposal 2127152559652511745; Connects 17. НЕ видаляти Jarvis/MBO Leads з портфоліо, поки заявка активна. KANTFADEN: 3-тя спроба оплати не пройшла — закрито.
