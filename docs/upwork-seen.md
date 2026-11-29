@@ -549,3 +549,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 20:33 Kyiv fast scan: нічого (WP multi-landing redesign $10, 10-15 prop, skip)
 - 2026-11-29 20:48 Kyiv main check: нових вартих нема; заявки не переглянуті, інвайтів нема
 - 2026-11-29 20:55 Kyiv low-competition search (на прохання Богдана, ≤5 prop): нічого вартого — фото/site visit/QA з вимогою країни, ретейнери, Wix landing 2118146806293329386 (24 дні, клієнт без історії)
+- 2026-11-29 21:04 Kyiv fast scan: нічого
