@@ -520,3 +520,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 02:25 Kyiv APPLIED 2126831476814065608 (Claire Joy Consulting SQS restyle, $150, boost 8, proposal 2126834125817769985). Connects ~72. Brief summary: hero+4 service blocks, nav Home/Services/Resources/About/Contact, pink #F50087/#111/#F3F3F3, 8 pages, mobile, 404+domain check, no DNS w/o OK, backup first.
 - 2026-11-29 02:48 Kyiv main check: нових вартих нема; Claire job вже 16 заявок за 36 хв (ми в топі з boost 8); жодна з 3 заявок не переглянута; інвайтів нема
 - 2026-11-29 10:18 Kyiv extra check: нових вартих нема (Wix fitness homepage $150 — 11 prop, клієнт $20 витрат/10 вакансій, ризик ферми, Wix без прикладу — skip); 3 заявки не переглянуті; інвайтів нема
+- 2026-11-29 10:48 Kyiv main check: нових вартих нема (SEO/ілюстрації/Wix-ферма — skip); заявки не переглянуті; інвайтів нема
