@@ -554,3 +554,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 21:25 Kyiv applied 2127118290268331232 (Mindbody→Squarespace) $18/год, boost 7, proposal 2127120669091819521; Connects ~52
 - 2026-11-29 21:33 Kyiv fast scan: нічого (Wix redesign $15 2127122817229991880 — клієнт Алжир 157 вакансій/152 найми/$3.7k, ознаки ферми + розмитий обсяг, skip); Mindbody: 7 prop, 1 interview (не ми), наша не переглянута
 - 2026-11-29 21:48 Kyiv main check: нових вартих нема; Mindbody 10 prop, 3 interview (не ми), наша не переглянута; інвайтів нема
+- 2026-11-29 22:04 Kyiv fast scan: нічого нового; preview Mindbody#2 2127123347261103258 з boost 4 чекає «відправ»
