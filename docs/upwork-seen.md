@@ -559,3 +559,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 22:19 Kyiv extra check: нових вартих нема; обидві Mindbody-заявки не переглянуті (12 prop на першій); всі 4 перевірки переведено в режим «максимум заявок»
 - 2026-11-29 22:33 Kyiv fast scan: нічого; інвайту від знайомого (German clothing one-page) ще нема
 - 2026-11-29 22:40 Kyiv accepted invitation 2127138281549525793 → job 2127135402516860309 (KANTFADEN one-page, $20 fixed, знайомий, реальна робота; HTML/CSS/JS + Netlify free). Чат лише англійською.
+- 2026-11-29 22:48 Kyiv main check: нових вартих нема; KANTFADEN — оффер 113183777 у стані draft (клієнтка ще не надіслала), чат: чекаємо її відповіді
