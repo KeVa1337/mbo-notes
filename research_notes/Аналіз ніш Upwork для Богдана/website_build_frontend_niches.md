@@ -125,3 +125,25 @@ Not measured on Upwork: the "lovable" search was rate-limited twice and "bolt"/"
 ### Gaps
 - Job counts, budgets, proposal counts and client quality for "lovable", "bolt", "base44", "v0", "cursor": no data. This is the highest-priority search to rerun.
 - Suggested rerun order when the rate limit clears (about 20 calls): lovable, base44, bolt; react, next.js; figma; email template, klaviyo; small business website, website (fixed, budget_max 200); booking website, appointment; then 3-4 `get` calls on the best jobs.
+
+<!-- INTERIM RE-RUN DATA (query time ~23:25 UTC 2026-11-29), to be merged
+lovable: 10 jobs 11-24 12:22 -> 11-29 16:49 (5.2 days). proposals: 69@6.6h($10k fixed migrate to AWS, new client), 114@2.8d ($15-28/hr, AU, 1 job $65), 44@3.1d ($300 prototypes, new), 145@3.4d (designer UK $2454/4), 77@3.5d ($100 testing, UK $78k/32), 77@3.5d (fix lovable website hourly, Austria new), 70@4.3d ($6000, CH 10 jobs no spend), 13@4.3d ($50 mobile app, India new 2 jobs), 11@5.4d (hourly finalize app, US $177/4), 137@5.5d (SSO $25-47/hr AU $87.5k/115)
+base44: 10 jobs 11-13 -> 11-29 (16 days). 16@11h (telehealth hourly, Nigeria $46/4), 16@26.6h ($15 fixed dashboard fix, US 58 jobs $437 38 reviews = $7.5/job FARM), 42@3.7d ($1500 SEO AU $2368/24), 32 ($3/hr support), 33@6.4d ($8-15/hr, US 127 jobs $6372), 54@9d ($12-24/hr US $5549/42), 58@10d (hourly, US $500/5), 155@13d ($10k, hired 1), 58@15d ($5-25/hr), 22@16d ($15 fixed button bug, US 154 jobs $2375 128 reviews = $15/job FARM, hired 1)
+bolt: hasMore false; only 1 relevant in index: "Fix Bug in Bolt.new Website" $20 fixed, India new client, 11-22, 21 proposals @7d, 4 interviewing, 0 hired
+react: 10 jobs 11-28 12:59 -> 11-29 18:05 (29h). 5 of 10 React Native. Web: $140 fixed Next/React roofing site fixes (US new, expert) 54@6.5h hired 1; $50 security review 22@8h; React+Supabase maintenance $10-20/hr (US $209,850/86) 112@11h; Node+React senior $20-30/hr 80@26h hired 1; $1000 full-stack; $100 React+Tailwind reskin (Singapore new, expert) 18@10.4h, 1 interviewing
+-->
+<!-- INTERIM 2
+next.js: 10 jobs 11-27 04:14 -> 11-29 21:36 (65h). 36@1.8h (DE hourly $15-75, full-stack automation); 54@6.5h $140 roofing fixes hired1; 43@27h senior AI; 23 $1000; 168@31h $4000 finish SaaS (US $1260/5); 23@43h $120 usability study (India $264,848/53) hired 2; 48@49h $161 Next.js SaaS audit+bugfix (India new, 1 job); $2200 French-speaking; 233@62h hourly RN+Next MVP hired1; 16@67h $3/hr UX
+figma: 10 jobs 11-28 00:43 -> 11-29 22:11 (45.5h); 9/10 are UI/UX design; only 1 conversion: Shopify from Figma $80 fixed, India $30/2 jobs, 16@41h, hired 1
+html css: 10 jobs 10-20 -> 11-21 (32 days!), newest is 8 days old. $8 portfolio (Bangladesh new) 19; $80 static 2-page HTML/CSS + PHP form GDPR (Germany new) 58@11.7d 1 interviewing 0 hired; Klaviyo uploader $15-35/hr (US $1379/16) 63@12d; $30 mobile scaling fix (Canada $17,070/77) 77@19d 0 hired; $50 fixes+SEO (India 76 jobs $260 = $3/job) 10@23d; Shopify $20-60/hr 221; $50 WP (UK 115 jobs $3632) 25; $50 single page (AU 199 jobs $3879, 166 reviews = $19/job FARM) 100@35d hired1; $550 systeme.io 93
+email template: 10 jobs 11-14 -> 11-26 (12.1 days), newest 3 days old. Marketo $3000 (US $98,851/3) 33@3d; Zoho Campaigns hourly (AU $19,808/33, rating 2.73) 51@3.9d offer 1; Klaviyo marketer $25-50/hr x2 (Israel $67,250/83) 17, 29; $5 Klaviyo template (Nigeria 62 jobs $407 57 reviews = $6.6/job FARM) 6@8d hired 2; $5000 Shopify+email designer 195 hired1; ActiveCampaign Figma->HTML hourly (Israel $4401/2) 23@11.5d 6 interviewing 0 hired; HubSpot $10-35/hr (AU new) 44@12d; $5 Figma email design (PH new) 6; unrelated VA
+klaviyo: 10 jobs 11-27 09:18 -> 11-29 20:04 (58.8h); all marketing/design/flows, 0 HTML coding. $15 (PK $55/10) 7@3.3h; $450 India-only 21@5.5h; $40-120/hr 34; hourly designer (US $140k/80) 48 hired1; $400 x2 agency (UK $8735/57) 7, 6; audit 48; $100 28; $5 (US 671 jobs $6694 564 reviews = $10/job FARM) 31@60h; $245 7 emails urgent (SK $4113/11) 58@62h
+-->
+<!-- INTERIM 3
+small business website: 10 jobs 11-05 -> 11-29 (24 days). 4 builds (all WP/Elementor/Webflow), 5 sales/cold-call, 1 SEO.
+website fixed<=200: 10 jobs in 5.5h (16:17->21:49 11-29) but matches "web" loosely; 4 of 10 are site build.
+booking website: 10 jobs 11-14 -> 11-29 (15 days).
+appointment: 10/10 cold callers / appointment setters, 0 dev.
+get 2127158039866716104 ($25 website dev): client_record hire 33%, 211 posted, 78 contracts, $979.35; 15+ pages for $25 in $5 milestones; client left 1-star feedback to freelancers. connects_cost 11.
+get 2126779972161644422 (Base44 $15): hire 75%, 59 posted, 44 contracts, $437.10, 36 open jobs, jobs in every category, all 5/5.
+-->
