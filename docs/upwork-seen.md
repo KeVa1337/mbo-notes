@@ -533,3 +533,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 15:48 Kyiv main check: нових вартих нема; заявки не переглянуті
 - 2026-11-29 16:18 Kyiv extra check: нових вартих нема; заявки не переглянуті
 - 2026-11-29 16:48 Kyiv main check: нових вартих нема (travel booking — PHP/Stripe, skip); заявки не переглянуті
+- 2026-11-29 17:18 Kyiv extra check: нових вартих нема; заявки не переглянуті
