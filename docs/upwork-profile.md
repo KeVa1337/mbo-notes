@@ -1,7 +1,7 @@
 # Upwork profile (for upwork-proposal-writer)
 
 Owner: Bogdan M. (Bohdan Mudryk), MBO Solutions, Lviv, Ukraine. Military veteran badge, ID verified.
-Profile title: Front-End Developer | Website Fixes, Mobile Responsive & CSS/JS Bugs (since 2026-11-26)
+Profile title: Squarespace & Wix Fixes | Mobile Layout, Spacing, CSS (since 2026-11-29 21:02 Kyiv; before: Front-End Developer | Website Fixes, Mobile Responsive & CSS/JS Bugs)
 Profile URL: https://www.upwork.com/freelancers/bohdanmudryk (custom, Nov 12 2026; old ~01dcfc69ab21ba8434 link is used in demo bars). Categories: Web Development, AI Apps & Integration, Ecommerce Development, Scripts & Utilities, Web & Mobile Design.
 Rate: $20/hr (raised from $15 on Nov 12, 2026; next step $25–30 after 10+ reviews); portfolio on Upwork: LUMEX, Jarvis (AI assistant), MBO Leads (AI job bot), AURUM, Khmara, BLADE, Pivonia, Dentavia, TIREHUB, GLOSSLAB (English demos under /examples/en/) (fixed-price small jobs $25–80 are welcome to build history). Experience level: Intermediate.
 English: writes via AI-assisted translation; prefers written communication. Never promise calls in English.
