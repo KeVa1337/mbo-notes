@@ -535,3 +535,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 16:48 Kyiv main check: нових вартих нема (travel booking — PHP/Stripe, skip); заявки не переглянуті
 - 2026-11-29 17:18 Kyiv extra check: нових вартих нема; заявки не переглянуті
 - 2026-11-29 17:33 Kyiv fast scan: alerted 2127059682885160341 (Wix one-page mobile fix $20, 7 prop, 15 min, client Kikelomo 5.0/2, hire 100%; risk: no Wix example)
+- 2026-11-29 17:48 Kyiv main check: нових вартих нема; Wix 2127059682885160341 вже 8 заявок, preview чекає на «відправ» Богдана; заявки не переглянуті, інвайтів нема
