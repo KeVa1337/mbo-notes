@@ -557,3 +557,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 22:04 Kyiv fast scan: нічого нового; preview Mindbody#2 2127123347261103258 з boost 4 чекає «відправ»
 - 2026-11-29 22:08 Kyiv applied 2127123347261103258 (Mindbody migration, той самий клієнт) $18/год, boost 4, proposal 2127132865916579841; Connects ~39
 - 2026-11-29 22:19 Kyiv extra check: нових вартих нема; обидві Mindbody-заявки не переглянуті (12 prop на першій); всі 4 перевірки переведено в режим «максимум заявок»
+- 2026-11-29 22:33 Kyiv fast scan: нічого; інвайту від знайомого (German clothing one-page) ще нема
