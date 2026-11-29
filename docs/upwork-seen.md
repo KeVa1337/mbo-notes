@@ -526,3 +526,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-29 12:18 Kyiv extra check: нових вартих нема; заявки не переглянуті
 - 2026-11-29 12:48 Kyiv main check: нових вартих нема (UX/UI trust pages $10 15 prop, SEO, відео — skip); заявки не переглянуті
 - 2026-11-29 13:18 Kyiv extra check: нових вартих нема; заявки не переглянуті
+- 2026-11-29 13:48 Kyiv main check: нових вартих нема (HTML-сайт $800 Кіпр — payment NOT verified, 10-15 prop; WP/Elementor $10 — 20-50 prop); заявки не переглянуті
