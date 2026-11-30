@@ -585,3 +585,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-30 11:48 Kyiv main check: нових Squarespace-вакансій нема; інвайтів нема; автовідправок 0. TurbOil: Юля питає яку CMS; їхній програміст радить лишити WordPress — дав Богдану відповідь з двома варіантами (WP 12–15 тис. / Payload CMS 40–50 тис.).
 - 2026-11-30 12:18 Kyiv extra check: нових Squarespace-вакансій нема; автовідправок 0. TurbOil: Богдан спитав Юлю, що обмежує у WordPress — чекаємо відповіді.
 - 2026-11-30 12:48 Kyiv main check: нових Squarespace-вакансій нема; інвайтів нема; автовідправок 0
+- 2026-11-30 13:18 Kyiv extra check: нових Squarespace-вакансій нема; автовідправок 0
