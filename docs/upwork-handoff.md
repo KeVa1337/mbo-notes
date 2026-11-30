@@ -255,3 +255,4 @@ Bohdan asked to fix the portfolio first, then the profile text. Everything for m
 - Усі 4 автоперевірки (:47, :17, :02, :32) переписано під цей режим (update_trigger 22:23).
 - Ще за Самариною (Богдан сам): ≥5 заявок/день 18:00–24:00; скрін фільтрів з компʼютера; 5 папок на Google Drive; відповісти їй про AI-заявки.
 - 2026-11-30 22:27 Kyiv: пошук у тригерах переведено на фільтри Upwork: smart_search most_recent + search за скілами (Front-End Development, Responsive Design, WordPress, Landing Page, CSS, HTML, Squarespace, Shopify, Webflow, Elementor…), proposals_max=20; пріоритет вакансіям «для junior».
+- 2026-11-30 23:25 Kyiv: Богдан зберіг на Upwork 5 пошуків (website fix, front end, wordpress, landing page, squarespace OR shopify OR webflow; Web/Mobile&Software Dev, Entry+Intermediate, Hourly+Fixed, proposals <10, payment verified, newest) і скинув Самариній скрін Saved searches + посилання на Google Drive з 5 папками.
