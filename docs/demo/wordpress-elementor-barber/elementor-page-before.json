@@ -1,0 +1,2213 @@
+{
+ "content": [
+  {
+   "id": "778adf78",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#0d0e10",
+    "content_width": "full",
+    "flex_direction": "row",
+    "flex_justify_content": "space-between",
+    "flex_align_items": "center",
+    "flex_wrap": "nowrap",
+    "padding": {
+     "unit": "px",
+     "top": "22",
+     "right": "64",
+     "bottom": "22",
+     "left": "64",
+     "isLinked": false
+    },
+    "html_tag": "header",
+    "_title": "Header"
+   },
+   "elements": [
+    {
+     "id": "438e3910",
+     "settings": {
+      "title": "Blade",
+      "header_size": "div",
+      "title_color": "#eef0f2",
+      "typography_typography": "custom",
+      "typography_font_family": "Oswald",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 30,
+       "sizes": []
+      },
+      "typography_font_weight": "600",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "px",
+       "size": 8,
+       "sizes": []
+      },
+      "typography_text_transform": "uppercase",
+      "_title": "Logo"
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "heading",
+     "elType": "widget"
+    },
+    {
+     "id": "1263b6d4",
+     "settings": {
+      "view": "inline",
+      "icon_list": [
+       {
+        "_id": "7183d72",
+        "text": "Services",
+        "selected_icon": {
+         "value": "",
+         "library": ""
+        },
+        "link": {
+         "url": "#services",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       {
+        "_id": "6a64599",
+        "text": "The shop",
+        "selected_icon": {
+         "value": "",
+         "library": ""
+        },
+        "link": {
+         "url": "#shop",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       {
+        "_id": "8c775bf",
+        "text": "Club",
+        "selected_icon": {
+         "value": "",
+         "library": ""
+        },
+        "link": {
+         "url": "#club",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       {
+        "_id": "de2b8e4",
+        "text": "Hours",
+        "selected_icon": {
+         "value": "",
+         "library": ""
+        },
+        "link": {
+         "url": "#hours",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       }
+      ],
+      "space_between": {
+       "unit": "px",
+       "size": 40,
+       "sizes": []
+      },
+      "text_color": "#9a9ea5",
+      "text_color_hover": "#eef0f2",
+      "icon_typography_typography": "custom",
+      "icon_typography_font_family": "Oswald",
+      "icon_typography_font_size": {
+       "unit": "px",
+       "size": 15,
+       "sizes": []
+      },
+      "icon_typography_font_weight": "500",
+      "icon_typography_line_height": {
+       "unit": "em",
+       "size": 1.2,
+       "sizes": []
+      },
+      "icon_typography_letter_spacing": {
+       "unit": "px",
+       "size": 2,
+       "sizes": []
+      },
+      "icon_typography_text_transform": "uppercase",
+      "_title": "Menu"
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "icon-list",
+     "elType": "widget"
+    },
+    {
+     "id": "3c96bb56",
+     "settings": {
+      "text": "Book now",
+      "link": {
+       "url": "#club",
+       "is_external": "",
+       "nofollow": "",
+       "custom_attributes": ""
+      },
+      "background_background": "classic",
+      "background_color": "#d4d8de",
+      "button_text_color": "#0d0e10",
+      "border_radius": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "text_padding": {
+       "unit": "px",
+       "top": "14",
+       "right": "28",
+       "bottom": "14",
+       "left": "28",
+       "isLinked": false
+      },
+      "typography_typography": "custom",
+      "typography_font_family": "Oswald",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 16,
+       "sizes": []
+      },
+      "typography_font_weight": "600",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "px",
+       "size": 2,
+       "sizes": []
+      },
+      "typography_text_transform": "uppercase",
+      "_title": "Header button"
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "button",
+     "elType": "widget"
+    }
+   ],
+   "isInner": false,
+   "elType": "container"
+  },
+  {
+   "id": "28296239",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#0d0e10",
+    "content_width": "full",
+    "flex_direction": "row",
+    "flex_align_items": "center",
+    "flex_gap": {
+     "unit": "px",
+     "size": 64,
+     "column": "64",
+     "row": "64",
+     "isLinked": true
+    },
+    "min_height": {
+     "unit": "px",
+     "size": 780,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "110",
+     "right": "64",
+     "bottom": "110",
+     "left": "64",
+     "isLinked": false
+    },
+    "_title": "Hero"
+   },
+   "elements": [
+    {
+     "id": "7b269999",
+     "settings": {
+      "content_width": "full",
+      "width": {
+       "unit": "%",
+       "size": 56,
+       "sizes": []
+      },
+      "flex_direction": "column",
+      "flex_gap": {
+       "unit": "px",
+       "size": 28,
+       "column": "28",
+       "row": "28",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "_title": "Hero text column"
+     },
+     "elements": [
+      {
+       "id": "60ec18a2",
+       "settings": {
+        "title": "Barbershop · Old Town · Est. 2018",
+        "header_size": "div",
+        "title_color": "#9a9ea5",
+        "typography_typography": "custom",
+        "typography_font_family": "Oswald",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 14,
+         "sizes": []
+        },
+        "typography_font_weight": "500",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.2,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 4,
+         "sizes": []
+        },
+        "typography_text_transform": "uppercase",
+        "_title": "Hero eyebrow"
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "heading",
+       "elType": "widget"
+      },
+      {
+       "id": "5bfa0e08",
+       "settings": {
+        "title": "Sharp lines.<br>Clean fades.",
+        "header_size": "h1",
+        "title_color": "#eef0f2",
+        "typography_typography": "custom",
+        "typography_font_family": "Oswald",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 112,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 0.98,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        },
+        "typography_text_transform": "uppercase",
+        "_title": "Hero heading"
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "heading",
+       "elType": "widget"
+      },
+      {
+       "id": "3a6e6764",
+       "settings": {
+        "editor": "<p>Fades, classic cuts and texture in the heart of Old Town. Grab a coffee while your barber sets up. Booking takes under a minute.</p>",
+        "text_color": "#9a9ea5",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 19,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "_element_width": "initial",
+        "_element_custom_width": {
+         "unit": "px",
+         "size": 560,
+         "sizes": []
+        },
+        "_title": "Hero text"
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "text-editor",
+       "elType": "widget"
+      },
+      {
+       "id": "3d138a63",
+       "settings": {
+        "text": "Book now",
+        "link": {
+         "url": "#club",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "background_background": "classic",
+        "background_color": "#d4d8de",
+        "button_text_color": "#0d0e10",
+        "border_radius": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "18",
+         "right": "36",
+         "bottom": "18",
+         "left": "36",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Oswald",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 2,
+         "sizes": []
+        },
+        "typography_text_transform": "uppercase",
+        "align": "left",
+        "_title": "Hero button"
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "button",
+       "elType": "widget"
+      },
+      {
+       "id": "75fbaf6c",
+       "settings": {
+        "content_width": "full",
+        "width": {
+         "unit": "px",
+         "size": 640,
+         "sizes": []
+        },
+        "flex_direction": "row",
+        "flex_gap": {
+         "unit": "px",
+         "size": 32,
+         "column": "32",
+         "row": "32",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "28",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "margin": {
+         "unit": "px",
+         "top": "20",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "#2a2e34",
+        "_title": "Hero stats row"
+       },
+       "elements": [
+        {
+         "id": "4ecc3c01",
+         "settings": {
+          "content_width": "full",
+          "width": {
+           "unit": "%",
+           "size": 33.33,
+           "sizes": []
+          },
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "size": 6,
+           "column": "6",
+           "row": "6",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Stat 1"
+         },
+         "elements": [
+          {
+           "id": "517ac7d9",
+           "settings": {
+            "title": "8",
+            "header_size": "div",
+            "title_color": "#eef0f2",
+            "typography_typography": "custom",
+            "typography_font_family": "Oswald",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 40,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.05,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.5,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "_title": "Stat 1 number"
+           },
+           "elements": [],
+           "isInner": false,
+           "widgetType": "heading",
+           "elType": "widget"
+          },
+          {
+           "id": "54fbb5f3",
+           "settings": {
+            "editor": "<p>Years in Old Town</p>",
+            "text_color": "#9a9ea5",
+            "typography_typography": "custom",
+            "typography_font_family": "Inter",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "_title": "Stat 1 label"
+           },
+           "elements": [],
+           "isInner": false,
+           "widgetType": "text-editor",
+           "elType": "widget"
+          }
+         ],
+         "isInner": true,
+         "elType": "container"
+        },
+        {
+         "id": "151ff9d9",
+         "settings": {
+          "content_width": "full",
+          "width": {
+           "unit": "%",
+           "size": 33.33,
+           "sizes": []
+          },
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "size": 6,
+           "column": "6",
+           "row": "6",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Stat 2"
+         },
+         "elements": [
+          {
+           "id": "734c31f6",
+           "settings": {
+            "title": "4",
+            "header_size": "div",
+            "title_color": "#eef0f2",
+            "typography_typography": "custom",
+            "typography_font_family": "Oswald",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 40,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.05,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.5,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "_title": "Stat 2 number"
+           },
+           "elements": [],
+           "isInner": false,
+           "widgetType": "heading",
+           "elType": "widget"
+          },
+          {
+           "id": "e855fb2",
+           "settings": {
+            "editor": "<p>Barbers per shift</p>",
+            "text_color": "#9a9ea5",
+            "typography_typography": "custom",
+            "typography_font_family": "Inter",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "_title": "Stat 2 label"
+           },
+           "elements": [],
+           "isInner": false,
+           "widgetType": "text-editor",
+           "elType": "widget"
+          }
+         ],
+         "isInner": true,
+         "elType": "container"
+        },
+        {
+         "id": "8868b3c",
+         "settings": {
+          "content_width": "full",
+          "width": {
+           "unit": "%",
+           "size": 33.33,
+           "sizes": []
+          },
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "size": 6,
+           "column": "6",
+           "row": "6",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Stat 3"
+         },
+         "elements": [
+          {
+           "id": "71bcf8dd",
+           "settings": {
+            "title": "26,000+",
+            "header_size": "div",
+            "title_color": "#eef0f2",
+            "typography_typography": "custom",
+            "typography_font_family": "Oswald",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 40,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.05,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.5,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "_title": "Stat 3 number"
+           },
+           "elements": [],
+           "isInner": false,
+           "widgetType": "heading",
+           "elType": "widget"
+          },
+          {
+           "id": "773dbf5b",
+           "settings": {
+            "editor": "<p>Cuts and counting</p>",
+            "text_color": "#9a9ea5",
+            "typography_typography": "custom",
+            "typography_font_family": "Inter",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "_title": "Stat 3 label"
+           },
+           "elements": [],
+           "isInner": false,
+           "widgetType": "text-editor",
+           "elType": "widget"
+          }
+         ],
+         "isInner": true,
+         "elType": "container"
+        }
+       ],
+       "isInner": true,
+       "elType": "container"
+      }
+     ],
+     "isInner": true,
+     "elType": "container"
+    },
+    {
+     "id": "54018ad1",
+     "settings": {
+      "content_width": "full",
+      "width": {
+       "unit": "%",
+       "size": 44,
+       "sizes": []
+      },
+      "flex_direction": "column",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "_title": "Hero image column"
+     },
+     "elements": [
+      {
+       "id": "4a46733e",
+       "settings": {
+        "image": {
+         "url": "",
+         "id": "",
+         "size": "",
+         "alt": "Barber pole illustration",
+         "source": "library"
+        },
+        "image_size": "full",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "height": {
+         "unit": "px",
+         "size": 620,
+         "sizes": []
+        },
+        "object-fit": "cover",
+        "_title": "Hero image"
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "image",
+       "elType": "widget"
+      }
+     ],
+     "isInner": true,
+     "elType": "container"
+    }
+   ],
+   "isInner": false,
+   "elType": "container"
+  },
+  {
+   "id": "415c9826",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#eef0f2",
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 24,
+     "column": "24",
+     "row": "24",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    },
+    "_element_id": "services",
+    "_title": "Services"
+   },
+   "elements": [
+    {
+     "id": "3e865396",
+     "settings": {
+      "title": "Price list",
+      "header_size": "div",
+      "title_color": "#64686e",
+      "typography_typography": "custom",
+      "typography_font_family": "Oswald",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 14,
+       "sizes": []
+      },
+      "typography_font_weight": "500",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.2,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "px",
+       "size": 4,
+       "sizes": []
+      },
+      "typography_text_transform": "uppercase",
+      "_title": "Services eyebrow"
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "heading",
+     "elType": "widget"
+    },
+    {
+     "id": "3fe45947",
+     "settings": {
+      "title": "Services & prices",
+      "header_size": "h2",
+      "title_color": "#0d0e10",
+      "typography_typography": "custom",
+      "typography_font_family": "Oswald",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 68,
+       "sizes": []
+      },
+      "typography_font_weight": "600",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.05,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "px",
+       "size": 0.5,
+       "sizes": []
+      },
+      "typography_text_transform": "uppercase",
+      "_title": "Services heading"
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "heading",
+     "elType": "widget"
+    },
+    {
+     "id": "1f665a78",
+     "settings": {
+      "editor": "<p>Flat prices that include a wash, styling and a hot towel. You see the final price before you book.</p>",
+      "text_color": "#464a50",
+      "typography_typography": "custom",
+      "typography_font_family": "Inter",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 18,
+       "sizes": []
+      },
+      "typography_font_weight": "400",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.6,
+       "sizes": []
+      },
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "px",
+       "size": 620,
+       "sizes": []
+      },
+      "_title": "Services text"
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "text-editor",
+     "elType": "widget"
+    },
+    {
+     "id": "6b530de3",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_wrap": "nowrap",
+      "flex_gap": {
+       "unit": "px",
+       "size": 24,
+       "column": "24",
+       "row": "24",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "margin": {
+       "unit": "px",
+       "top": "32",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "_title": "Service cards row"
+     },
+     "elements": [
+      {
+       "id": "4868f88c",
+       "settings": {
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "content_width": "full",
+        "width": {
+         "unit": "%",
+         "size": 25,
+         "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "36",
+         "right": "32",
+         "bottom": "36",
+         "left": "32",
+         "isLinked": false
+        },
+        "_title": "Service card 1"
+       },
+       "elements": [
+        {
+         "id": "60a33fda",
+         "settings": {
+          "title": "60 min",
+          "header_size": "div",
+          "title_color": "#64686e",
+          "typography_typography": "custom",
+          "typography_font_family": "Oswald",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "500",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 4,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "_title": "Card 1 duration"
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading",
+         "elType": "widget"
+        },
+        {
+         "id": "4a82ce6b",
+         "settings": {
+          "title": "Men’s haircut",
+          "header_size": "h3",
+          "title_color": "#0d0e10",
+          "typography_typography": "custom",
+          "typography_font_family": "Oswald",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 26,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.5,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "_title": "Card 1 title"
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading",
+         "elType": "widget"
+        },
+        {
+         "id": "37142fa9",
+         "settings": {
+          "editor": "<p>Clippers and scissors, wash, styling</p>",
+          "text_color": "#464a50",
+          "typography_typography": "custom",
+          "typography_font_family": "Inter",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "_title": "Card 1 text"
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor",
+         "elType": "widget"
+        },
+        {
+         "id": "405e7d76",
+         "settings": {
+          "title": "$45",
+          "header_size": "div",
+          "title_color": "#0d0e10",
+          "typography_typography": "custom",
+          "typography_font_family": "Oswald",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 44,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.05,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.5,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "_title": "Card 1 price"
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading",
+         "elType": "widget"
+        }
+       ],
+       "isInner": true,
+       "elType": "container"
+      },
+      {
+       "id": "18bb47e9",
+       "settings": {
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "content_width": "full",
+        "width": {
+         "unit": "%",
+         "size": 25,
+         "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "36",
+         "right": "32",
+         "bottom": "36",
+         "left": "32",
+         "isLinked": false
+        },
+        "_title": "Service card 2"
+       },
+       "elements": [
+        {
+         "id": "1d069f80",
+         "settings": {
+          "title": "60 min",
+          "header_size": "div",
+          "title_color": "#64686e",
+          "typography_typography": "custom",
+          "typography_font_family": "Oswald",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "500",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 4,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "_title": "Card 2 duration"
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading",
+         "elType": "widget"
+        },
+        {
+         "id": "76006017",
+         "settings": {
+          "title": "Fade / skin fade",
+          "header_size": "h3",
+          "title_color": "#0d0e10",
+          "typography_typography": "custom",
+          "typography_font_family": "Oswald",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 26,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.5,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "_title": "Card 2 title"
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading",
+         "elType": "widget"
+        },
+        {
+         "id": "530f8acc",
+         "settings": {
+          "editor": "<p>Smooth blend down to the skin, sharp edges</p>",
+          "text_color": "#464a50",
+          "typography_typography": "custom",
+          "typography_font_family": "Inter",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "_title": "Card 2 text"
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor",
+         "elType": "widget"
+        },
+        {
+         "id": "49c279f",
+         "settings": {
+          "title": "$50",
+          "header_size": "div",
+          "title_color": "#0d0e10",
+          "typography_typography": "custom",
+          "typography_font_family": "Oswald",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 44,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.05,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.5,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "_title": "Card 2 price"
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading",
+         "elType": "widget"
+        }
+       ],
+       "isInner": true,
+       "elType": "container"
+      },
+      {
+       "id": "558de11b",
+       "settings": {
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "content_width": "full",
+        "width": {
+         "unit": "%",
+         "size": 25,
+         "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "36",
+         "right": "32",
+         "bottom": "36",
+         "left": "32",
+         "isLinked": false
+        },
+        "_title": "Service card 3"
+       },
+       "elements": [
+        {
+         "id": "3deebefc",
+         "settings": {
+          "title": "40 min",
+          "header_size": "div",
+          "title_color": "#64686e",
+          "typography_typography": "custom",
+          "typography_font_family": "Oswald",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "500",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 4,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "_title": "Card 3 duration"
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading",
+         "elType": "widget"
+        },
+        {
+         "id": "23355d35",
+         "settings": {
+          "title": "Beard sculpt",
+          "header_size": "h3",
+          "title_color": "#0d0e10",
+          "typography_typography": "custom",
+          "typography_font_family": "Oswald",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 26,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.5,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "_title": "Card 3 title"
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading",
+         "elType": "widget"
+        },
+        {
+         "id": "5769a2c8",
+         "settings": {
+          "editor": "<p>Shape, razor line-up, oil and balm</p>",
+          "text_color": "#464a50",
+          "typography_typography": "custom",
+          "typography_font_family": "Inter",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "_title": "Card 3 text"
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor",
+         "elType": "widget"
+        },
+        {
+         "id": "167dc763",
+         "settings": {
+          "title": "$30",
+          "header_size": "div",
+          "title_color": "#0d0e10",
+          "typography_typography": "custom",
+          "typography_font_family": "Oswald",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 44,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.05,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.5,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "_title": "Card 3 price"
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading",
+         "elType": "widget"
+        }
+       ],
+       "isInner": true,
+       "elType": "container"
+      },
+      {
+       "id": "68a1515f",
+       "settings": {
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "content_width": "full",
+        "width": {
+         "unit": "%",
+         "size": 25,
+         "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "36",
+         "right": "32",
+         "bottom": "36",
+         "left": "32",
+         "isLinked": false
+        },
+        "_title": "Service card 4"
+       },
+       "elements": [
+        {
+         "id": "4dcc8779",
+         "settings": {
+          "title": "45 min",
+          "header_size": "div",
+          "title_color": "#64686e",
+          "typography_typography": "custom",
+          "typography_font_family": "Oswald",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "500",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 4,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "_title": "Card 4 duration"
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading",
+         "elType": "widget"
+        },
+        {
+         "id": "14f8cf3c",
+         "settings": {
+          "title": "Hot towel shave",
+          "header_size": "h3",
+          "title_color": "#0d0e10",
+          "typography_typography": "custom",
+          "typography_font_family": "Oswald",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 26,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.5,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "_title": "Card 4 title"
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading",
+         "elType": "widget"
+        },
+        {
+         "id": "2e39c1b7",
+         "settings": {
+          "editor": "<p>Hot towels, straight razor, aftercare</p>",
+          "text_color": "#464a50",
+          "typography_typography": "custom",
+          "typography_font_family": "Inter",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "_title": "Card 4 text"
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor",
+         "elType": "widget"
+        },
+        {
+         "id": "13a773f",
+         "settings": {
+          "title": "$40",
+          "header_size": "div",
+          "title_color": "#0d0e10",
+          "typography_typography": "custom",
+          "typography_font_family": "Oswald",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 44,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.05,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.5,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "_title": "Card 4 price"
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading",
+         "elType": "widget"
+        }
+       ],
+       "isInner": true,
+       "elType": "container"
+      }
+     ],
+     "isInner": true,
+     "elType": "container"
+    }
+   ],
+   "isInner": false,
+   "elType": "container"
+  },
+  {
+   "id": "1e74ee9b",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#0d0e10",
+    "content_width": "full",
+    "flex_direction": "row",
+    "flex_align_items": "center",
+    "flex_gap": {
+     "unit": "px",
+     "size": 0,
+     "column": "0",
+     "row": "0",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "64",
+     "bottom": "120",
+     "left": "64",
+     "isLinked": false
+    },
+    "_element_id": "shop",
+    "_title": "About"
+   },
+   "elements": [
+    {
+     "id": "1e134aa3",
+     "settings": {
+      "content_width": "full",
+      "width": {
+       "unit": "%",
+       "size": 58,
+       "sizes": []
+      },
+      "flex_direction": "column",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "_title": "About image column"
+     },
+     "elements": [
+      {
+       "id": "7619957f",
+       "settings": {
+        "image": {
+         "url": "",
+         "id": "",
+         "size": "",
+         "alt": "Barbershop interior illustration",
+         "source": "library"
+        },
+        "image_size": "full",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "height": {
+         "unit": "px",
+         "size": 600,
+         "sizes": []
+        },
+        "object-fit": "cover",
+        "_title": "About image"
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "image",
+       "elType": "widget"
+      }
+     ],
+     "isInner": true,
+     "elType": "container"
+    },
+    {
+     "id": "70a6279b",
+     "settings": {
+      "background_background": "classic",
+      "background_color": "#17191d",
+      "content_width": "full",
+      "width": {
+       "unit": "%",
+       "size": 48,
+       "sizes": []
+      },
+      "flex_direction": "column",
+      "flex_gap": {
+       "unit": "px",
+       "size": 22,
+       "column": "22",
+       "row": "22",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "64",
+       "right": "64",
+       "bottom": "64",
+       "left": "64",
+       "isLinked": true
+      },
+      "margin": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "-120",
+       "isLinked": false
+      },
+      "z_index": 2,
+      "_title": "About text card"
+     },
+     "elements": [
+      {
+       "id": "5d812a13",
+       "settings": {
+        "title": "The shop",
+        "header_size": "div",
+        "title_color": "#9a9ea5",
+        "typography_typography": "custom",
+        "typography_font_family": "Oswald",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 14,
+         "sizes": []
+        },
+        "typography_font_weight": "500",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.2,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 4,
+         "sizes": []
+        },
+        "typography_text_transform": "uppercase",
+        "_title": "About eyebrow"
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "heading",
+       "elType": "widget"
+      },
+      {
+       "id": "78b2c2ab",
+       "settings": {
+        "title": "Four barbers, one standard",
+        "header_size": "h2",
+        "title_color": "#eef0f2",
+        "typography_typography": "custom",
+        "typography_font_family": "Oswald",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 56,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.05,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 0.5,
+         "sizes": []
+        },
+        "typography_text_transform": "uppercase",
+        "_title": "About heading"
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "heading",
+       "elType": "widget"
+      },
+      {
+       "id": "c27a904",
+       "settings": {
+        "editor": "<p>Every barber keeps their own schedule, so you only see slots that are actually open. Four barbers, each with their own specialty: fades, beards, classic cuts and scissor work.</p>",
+        "text_color": "#9a9ea5",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "_title": "About text"
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "text-editor",
+       "elType": "widget"
+      },
+      {
+       "id": "69e016c8",
+       "settings": {
+        "icon_list": [
+         {
+          "_id": "6ab223a",
+          "text": "Wash, styling and a hot towel in every price",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": ""
+          }
+         },
+         {
+          "_id": "8f2ff94",
+          "text": "A fresh razor blade for every client",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": ""
+          }
+         },
+         {
+          "_id": "2e32298",
+          "text": "Free cancellation up to 3 hours before",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": ""
+          }
+         }
+        ],
+        "space_between": {
+         "unit": "px",
+         "size": 12,
+         "sizes": []
+        },
+        "icon_color": "#d4d8de",
+        "text_color": "#eef0f2",
+        "icon_size": {
+         "unit": "px",
+         "size": 14,
+         "sizes": []
+        },
+        "text_indent": {
+         "unit": "px",
+         "size": 10,
+         "sizes": []
+        },
+        "icon_typography_typography": "custom",
+        "icon_typography_font_family": "Inter",
+        "icon_typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "icon_typography_font_weight": "400",
+        "icon_typography_line_height": {
+         "unit": "em",
+         "size": 1.5,
+         "sizes": []
+        },
+        "_title": "About list"
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "icon-list",
+       "elType": "widget"
+      }
+     ],
+     "isInner": true,
+     "elType": "container"
+    }
+   ],
+   "isInner": false,
+   "elType": "container"
+  },
+  {
+   "id": "c37aeab",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#d4d8de",
+    "content_width": "full",
+    "flex_direction": "column",
+    "flex_justify_content": "center",
+    "flex_align_items": "center",
+    "flex_gap": {
+     "unit": "px",
+     "size": 28,
+     "column": "28",
+     "row": "28",
+     "isLinked": true
+    },
+    "min_height": {
+     "unit": "px",
+     "size": 640,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "160",
+     "right": "64",
+     "bottom": "160",
+     "left": "64",
+     "isLinked": false
+    },
+    "_element_id": "club",
+    "_title": "Club CTA"
+   },
+   "elements": [
+    {
+     "id": "5bc5bbb0",
+     "settings": {
+      "title": "Blade Club",
+      "header_size": "div",
+      "title_color": "#464a50",
+      "typography_typography": "custom",
+      "typography_font_family": "Oswald",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 14,
+       "sizes": []
+      },
+      "typography_font_weight": "500",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.2,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "px",
+       "size": 4,
+       "sizes": []
+      },
+      "typography_text_transform": "uppercase",
+      "_title": "CTA eyebrow"
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "heading",
+     "elType": "widget"
+    },
+    {
+     "id": "39fe5a51",
+     "settings": {
+      "title": "Every 6th cut is on us",
+      "header_size": "h2",
+      "title_color": "#0d0e10",
+      "typography_typography": "custom",
+      "typography_font_family": "Oswald",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 88,
+       "sizes": []
+      },
+      "typography_font_weight": "600",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.05,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "px",
+       "size": 0.5,
+       "sizes": []
+      },
+      "typography_text_transform": "uppercase",
+      "align": "center",
+      "_title": "CTA heading"
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "heading",
+     "elType": "widget"
+    },
+    {
+     "id": "4981377d",
+     "settings": {
+      "editor": "<p>Your card starts automatically after your first visit. There is no plastic and no app. Any service from $30 earns a stamp.</p>",
+      "text_color": "#33363b",
+      "typography_typography": "custom",
+      "typography_font_family": "Inter",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 19,
+       "sizes": []
+      },
+      "typography_font_weight": "400",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.6,
+       "sizes": []
+      },
+      "align": "center",
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "px",
+       "size": 640,
+       "sizes": []
+      },
+      "_title": "CTA text"
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "text-editor",
+     "elType": "widget"
+    },
+    {
+     "id": "166ff70f",
+     "settings": {
+      "text": "Book a cut",
+      "link": {
+       "url": "#services",
+       "is_external": "",
+       "nofollow": "",
+       "custom_attributes": ""
+      },
+      "background_background": "classic",
+      "background_color": "#0d0e10",
+      "button_text_color": "#eef0f2",
+      "border_radius": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "text_padding": {
+       "unit": "px",
+       "top": "22",
+       "right": "90",
+       "bottom": "22",
+       "left": "90",
+       "isLinked": false
+      },
+      "typography_typography": "custom",
+      "typography_font_family": "Oswald",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 16,
+       "sizes": []
+      },
+      "typography_font_weight": "600",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "px",
+       "size": 2,
+       "sizes": []
+      },
+      "typography_text_transform": "uppercase",
+      "_title": "CTA button"
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "button",
+     "elType": "widget"
+    }
+   ],
+   "isInner": false,
+   "elType": "container"
+  },
+  {
+   "id": "4c2f87fe",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#0d0e10",
+    "content_width": "full",
+    "flex_direction": "row",
+    "flex_wrap": "nowrap",
+    "flex_justify_content": "space-between",
+    "flex_align_items": "center",
+    "flex_gap": {
+     "unit": "px",
+     "size": 40,
+     "column": "40",
+     "row": "40",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "48",
+     "right": "64",
+     "bottom": "48",
+     "left": "64",
+     "isLinked": false
+    },
+    "border_border": "solid",
+    "border_width": {
+     "unit": "px",
+     "top": "1",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": false
+    },
+    "border_color": "#2a2e34",
+    "html_tag": "footer",
+    "_element_id": "hours",
+    "_title": "Footer"
+   },
+   "elements": [
+    {
+     "id": "743cb4df",
+     "settings": {
+      "title": "Blade",
+      "header_size": "div",
+      "title_color": "#eef0f2",
+      "typography_typography": "custom",
+      "typography_font_family": "Oswald",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 26,
+       "sizes": []
+      },
+      "typography_font_weight": "600",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "px",
+       "size": 8,
+       "sizes": []
+      },
+      "typography_text_transform": "uppercase",
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 30,
+       "sizes": []
+      },
+      "_title": "Footer logo"
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "heading",
+     "elType": "widget"
+    },
+    {
+     "id": "48f56b2",
+     "settings": {
+      "editor": "<p>Mon–Fri: 10 AM – 9 PM<br>Sat–Sun: 10 AM – 7 PM</p>",
+      "text_color": "#9a9ea5",
+      "typography_typography": "custom",
+      "typography_font_family": "Inter",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 15,
+       "sizes": []
+      },
+      "typography_font_weight": "400",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.6,
+       "sizes": []
+      },
+      "align": "center",
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 40,
+       "sizes": []
+      },
+      "_title": "Footer hours"
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "text-editor",
+     "elType": "widget"
+    },
+    {
+     "id": "79a4711e",
+     "settings": {
+      "editor": "<p>© Blade is a fictional barbershop. Practice site.</p>",
+      "text_color": "#9a9ea5",
+      "typography_typography": "custom",
+      "typography_font_family": "Inter",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 14,
+       "sizes": []
+      },
+      "typography_font_weight": "400",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.6,
+       "sizes": []
+      },
+      "align": "right",
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 30,
+       "sizes": []
+      },
+      "_title": "Footer note"
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "text-editor",
+     "elType": "widget"
+    }
+   ],
+   "isInner": false,
+   "elType": "container"
+  }
+ ],
+ "page_settings": [],
+ "version": "0.4",
+ "title": "Blade Barbershop (practice, BEFORE mobile fix)",
+ "type": "page"
+}

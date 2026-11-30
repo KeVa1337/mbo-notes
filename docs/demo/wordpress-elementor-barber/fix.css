@@ -1,0 +1,16 @@
+/* Blade practice page: mobile-only fixes that the free Elementor editor has no control for.
+   Paste into Appearance → Customize → Additional CSS. Desktop and tablet are not affected. */
+@media (max-width: 767px) {
+  /* Header menu: taller tap targets (the Icon List widget has no padding control for its links) */
+  header.e-con .elementor-icon-list-item > a {
+    padding-block: 10px;
+  }
+  /* Header button: never break "Book now" into two lines on narrow phones */
+  header.e-con .elementor-button {
+    white-space: nowrap;
+  }
+  /* Headings: even line lengths, no single word left alone on the last line */
+  .elementor-widget-heading .elementor-heading-title {
+    text-wrap: balance;
+  }
+}
