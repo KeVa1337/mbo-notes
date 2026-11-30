@@ -155,3 +155,10 @@ Removed: CSS 3, HTML5, React, Next.js, TypeScript, Node.js (Jarvis stays in Othe
 ## Skills (updated 2026-11-30 ~02:40 Kyiv, Bohdan «так міняй»)
 Squarespace, WordPress, Elementor, Wix, Responsive Design, Website Customization, Website Redesign, Bug Fix, CSS, HTML, JavaScript, Front-End Development, Web Design, Web Development, Landing Page, Figma, Website Builder, Website & CMS Bug Fix, Mobile UI Design, Custom Web Design.
 Removed: Telegram API, Google Sheets. Added: WordPress, Elementor (practice cases in docs/demo/wordpress-elementor-barber and docs/demo/wordpress-blocks-dental).
+
+
+## Profile as of 30.11.2026 22:30 Kyiv (after Samarina review)
+- Title: Front-End Developer | Fix, Update or Build Your Website | HTML, CSS
+- Hours: As needed — open to offers
+- Other experience: Founder of LUMEX, neon wall art business (own business; site built by Bohdan; most sales via site)
+- Overview (Bohdan's Ukrainian text, translated): client-first sentences; fix desktop+mobile, fully responsive; new landing/full site with admin panel, own domain+hosting; original design from scratch, all rights to client; HTML, CSS, JavaScript, WordPress, Squarespace, Node.js, React; over a year of web dev experience (since 2025); proof = own business LUMEX, most sales via site, see portfolio; CTA 'Write to me to discuss your task. Have a nice day, Bogdan.' No hobby line (Bohdan chose not to add).

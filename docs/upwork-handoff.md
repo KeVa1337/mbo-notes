@@ -247,3 +247,4 @@ Bohdan asked to fix the portfolio first, then the profile text. Everything for m
 - 2026-11-30 21:58 Kyiv: Other experience додано (підтверджено API): «Founder of LUMEX, neon wall art business». Богдан: LUMEX — ЙОГО власний бізнес (перший власний сайт), Alina H. — партнерка. Попередній запис «LUMEX — клієнтський сайт» НЕВІРНИЙ. Заявка на LUMEX-інвайт (2127158576889000737) = самонайм → рекомендовано відкликати, чекає «так» Богдана.
 - 2026-11-30 22:01 Kyiv: заявку на LUMEX-інвайт (Alina H., партнерка) ВІДКЛИКАНО (статус Withdrawn, підтверджено API) — самонайм. Оффери від Alina не приймати.
 - 2026-11-30 22:04 Kyiv: Title → «Front-End Developer | Fix, Update or Build Your Website | HTML, CSS» (Богдан обрав варіант 2, підтверджено API).
+- 2026-11-30 22:22 Kyiv: OVERVIEW оновлено (підтверджено API) — текст Богдана, перекладено; client-first, front-end, LUMEX як власний бізнес, CTA Самариної. Профіль за розбором Самариної: години ✅, Other experience ✅, Title ✅, опис ✅.
