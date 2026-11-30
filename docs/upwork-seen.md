@@ -598,3 +598,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-30 17:03 Kyiv (scan :02): нічого за 30 хв (squarespace, fix website).
 - 2026-11-30 17:18 Kyiv (extra :17): нічого (squarespace, elementor fix — свіжих немає, решта 16–114 заявок).
 - 2026-11-30 17:33 Kyiv (scan :32): 2127422779783314861 Squarespace Wholesale Page — 11 хв, але вже 36 заявок, $5–15/год → пропуск. html css — нічого.
+- 2026-11-30 17:48 Kyiv (main :47): нічого вартого (squarespace, shopify fix — лише вакансії перекладачів). Інвайтів 0.
