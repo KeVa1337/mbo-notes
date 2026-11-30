@@ -594,3 +594,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-30 15:49 Kyiv main check: нових Squarespace-вакансій нема; інвайтів нема; автовідправок 0
 - 2026-11-30 16:18 Kyiv (extra :17): squarespace — нових до 30 хв немає (найсвіжіша 11:34 UTC, 40 заявок). Нічого не подано.
 - 2026-11-30 16:33 Kyiv (scan :32): нічого за 30 хв (squarespace + smart most_recent).
+- 2026-11-30 16:48 Kyiv (main :47): нічого вартого (squarespace ×2, wordpress fix: свіжі мають 20–50+ заявок / Apps Script / WooCommerce). Інвайтів 0.
