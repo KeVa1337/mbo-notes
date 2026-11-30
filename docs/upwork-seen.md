@@ -621,3 +621,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-30 22:27 Kyiv: alerted 2126700638215533136 Junior Web Developer for Small Website (Martinique, новий клієнт 0 наймів, $15–25/год, 5 заявок/5 на інтерв'ю, 2 дні, 14 Connects) — показано Богдану.
 - 2026-11-30 22:31 Kyiv: APPLIED (Богдан «відправ») 2126700638215533136 Junior Web Developer for Small Website — $10/год, без бусту, 14 Connects (лишилось ~77), портфоліо LUMEX/BLADE/Dentavia + сертифікат Mate Academy. Proposal 2127500580992278529.
 - 2026-11-30 22:33 Kyiv (scan :32): нічого. 2127497446141803896 Squarespace hospitality twin $150 (Morocco, 8 наймів за $115 — ознаки ферми, 2 сайти за $150) → пропуск.
+- 2026-11-30 22:39 Kyiv: APPLIED (Богдан «відправ») 2127489546653017990 Recreate Website with WordPress (UK, 67% hire) — $200 fixed by project, <1 міс, без бусту, 14 Connects (лишилось ~62), 50+ заявок. Proposal 2127502438583939073. Заявок сьогодні у новому режимі: 2.
