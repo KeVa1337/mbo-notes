@@ -628,3 +628,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-30 22:59 Kyiv: APPLIED (Богдан «давай як є») 2127505035738676653 Fast Food Delivery Website (клієнт Max, Харків, 70% hire, $38.6k, 5.0/40) — $3000 fixed, 1–3 міс, без бусту (буст-ставки злетіли до 81/31/30/11), 21 Connects (лишилось ~13). Proposal 2127506645805400065. Заявок сьогодні: 5 — план Самариної виконано.
 - 2026-11-30 23:03 Kyiv (scan :02): нічого (Landing Page skill — маркетинг/копірайт/старі). Інвайтів 0.
 - 2026-11-30 23:18 Kyiv (extra :17): нічого нового (smart most_recent, Front-End Development).
+- 2026-11-30 23:33 Kyiv (scan :32): нічого свіжого (CSS skill). Інвайтів 0.
