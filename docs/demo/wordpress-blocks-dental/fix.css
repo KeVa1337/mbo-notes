@@ -1,0 +1,121 @@
+/* ==========================================================================
+   Dentavia practice page: mobile layout fixes
+   Where: Appearance → Editor → Styles → ⋮ → Additional CSS
+   Everything sits inside media queries, so the desktop layout is not touched.
+   The dv-* classes are added to four blocks in Advanced → Additional CSS class(es):
+   dv-header (header Row), dv-hero (Cover), dv-prices (Table), dv-contact (contact Columns).
+   ========================================================================== */
+
+/* --- Small tablets and phones. Below 782px the Columns block stacks, so the hours, map and form get one full-width column --- */
+@media (max-width: 781px) {
+
+  /* Header: keep "Book a visit" on one line and bring the menu links closer */
+  .dv-header .wp-block-button__link {
+    padding: 11px 18px;
+    white-space: nowrap;
+  }
+  .dv-header .wp-block-navigation,
+  .dv-header .wp-block-navigation__container {
+    gap: 18px;
+  }
+
+  /* Opening hours list and map box: fluid instead of a fixed 560px */
+  .dv-contact .dv-hours {
+    width: 100%;
+  }
+  .dv-contact .dv-map {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 560 / 340; /* same proportions as the desktop box */
+  }
+  /* The roads were placed in px for the 560px box; keep them in proportion */
+  .dv-contact .dv-map .dv-road-1 { top: 44%; }
+  .dv-contact .dv-map .dv-road-2 { left: 59%; }
+
+  /* Contact form: one field per row, full width, comfortable to tap */
+  .dv-contact .dv-form .dv-field {
+    display: block;
+    margin-right: 0;
+  }
+  .dv-contact .dv-form input,
+  .dv-contact .dv-form select,
+  .dv-contact .dv-form textarea {
+    width: 100%;
+    font-size: 16px; /* below 16px iOS Safari zooms the page when a field gets focus */
+  }
+  .dv-contact .dv-form input,
+  .dv-contact .dv-form select {
+    height: 48px;
+  }
+  .dv-contact .dv-form button {
+    width: 100%;
+    min-height: 52px;
+  }
+}
+
+/* --- Phones. 599px is where the Navigation block switches to the menu button --- */
+@media (max-width: 599px) {
+
+  /* Header: logo on the left, menu button and "Book a visit" together on the right */
+  .dv-header .wp-block-navigation {
+    margin-left: auto;
+  }
+  .dv-header .wp-block-navigation__responsive-container-open {
+    padding: 10px; /* 44px tap area around the 24px icon */
+  }
+  /* Hero: drop the fixed 720px height, the text sets the height.
+     !important is needed because the block editor writes min-height inline. */
+  .dv-hero {
+    min-height: 0 !important;
+  }
+
+  /* Price table: every row becomes a small card (name + price, then details).
+     Without this the Price column is hidden behind a sideways scroll. */
+  .wp-block-table.dv-prices {
+    overflow: visible;
+  }
+  .wp-block-table.dv-prices table,
+  .wp-block-table.dv-prices tbody {
+    display: block;
+  }
+  .wp-block-table.dv-prices thead {
+    /* visually hidden, still read by screen readers */
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .wp-block-table.dv-prices tr {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 6px 16px;
+    padding: 18px 0;
+    border-bottom: 1px solid #d5e6e2;
+  }
+  .wp-block-table.dv-prices td {
+    padding: 0;
+    border: 0;
+  }
+  .wp-block-table.dv-prices td:nth-child(1) { /* treatment name */
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .wp-block-table.dv-prices td:nth-child(4) { /* price, top right */
+    grid-column: 2;
+    grid-row: 1;
+    font-size: 18px;
+    font-weight: 700;
+    color: #13616b;
+    white-space: nowrap;
+  }
+  .wp-block-table.dv-prices td:nth-child(2),
+  .wp-block-table.dv-prices td:nth-child(3) { /* details and time, full width */
+    grid-column: 1 / -1;
+    font-size: 15px;
+    color: #5b7378;
+  }
+  .wp-block-table.dv-prices td:nth-child(3)::before {
+    content: "Time: ";
+  }
+}
