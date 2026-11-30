@@ -591,3 +591,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-30 14:18 Kyiv extra check: нових Squarespace-вакансій нема (Squarespace Design Fix AU вже 32 заявки за 45 хв); автовідправок 0
 - 2026-11-30 14:49 Kyiv main check: нових Squarespace-вакансій нема; інвайтів нема; автовідправок 0
 - 2026-11-30 15:21 Kyiv extra check: нових Squarespace-вакансій нема; автовідправок 0
+- 2026-11-30 15:49 Kyiv main check: нових Squarespace-вакансій нема; інвайтів нема; автовідправок 0
