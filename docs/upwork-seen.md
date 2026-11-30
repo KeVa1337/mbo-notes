@@ -619,3 +619,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-30 22:18 Kyiv (extra :17): нічого (smart most_recent — сайти з нуля, 10–50+ заявок). Інвайтів 0.
 - 2026-11-30 22:30 Kyiv (новий режим, ручний пошук): front end / website fix / wordpress / landing page до 20 заявок — нічого: Shopify Developer $50–80/год (лише US, $10k+ заробіток, JSS 90), Event landing $25 (уже найнято 1), PSD→WP $10 (ферма, 225 вакансій).
 - 2026-11-30 22:27 Kyiv: alerted 2126700638215533136 Junior Web Developer for Small Website (Martinique, новий клієнт 0 наймів, $15–25/год, 5 заявок/5 на інтерв'ю, 2 дні, 14 Connects) — показано Богдану.
+- 2026-11-30 22:31 Kyiv: APPLIED (Богдан «відправ») 2126700638215533136 Junior Web Developer for Small Website — $10/год, без бусту, 14 Connects (лишилось ~77), портфоліо LUMEX/BLADE/Dentavia + сертифікат Mate Academy. Proposal 2127500580992278529.
