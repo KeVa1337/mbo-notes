@@ -203,3 +203,21 @@ Bohdan asked to fix the portfolio first, then the profile text. Everything for m
 - 2026-11-30 03:00 Kyiv LUMEX-запрошення прийнято (Alina H., $10 fixed, заявка 2127158576889000737). Якщо прийде оффер — прийняти Богдан має на сайті; старт лише коли milestone «Funded». Далі: чек-лист перевірки lumex-ua.com (desktop+mobile: верстка, конфігуратор, кнопки замовлення, форми, посилання, швидкість), правки, звіт зі скрінами до/після через Submit Work. Відкрите питання: виправити в overview формулювання про LUMEX (зараз звучить як власний магазин).
 - 2026-11-30 03:05 Kyiv overview: речення про LUMEX → «I built LUMEX, a live online store for a small brand. Most of its customers buy from their phones.» (Богдан «так», підтверджено API). LUMEX — клієнтський сайт (Alina H.), не власний магазин Богдана.
 - 2026-11-30 Богдан: «використовуй потрібні скіли і надалі» → правило в CLAUDE.md (розділ Skills). Автоперевірки: листи писати через upwork-proposal-writer.
+
+## 30.11 ~13:45 Kyiv — розбір профілю від Самариної (Telegram) + відкриті рішення (Богдан: «поки все нотуй», нічого не застосовано)
+Самарина:
+1. Other experience порожній — заповнити (курс: будь-що справжнє, у неї «фотограф").
+2. Години на тиждень: не «More than 30 hrs/week», а «As much as needed» — інакше клієнт з фільтром «до 30 год» не бачить профіль.
+3. Вузька ніша «лише мобільні правки» — НЕКОРЕКТНА стратегія. Брати ширшу нішу по вебу: фронтенд-розробник, правки і мобільної, і десктоп-версії, а також сайти/продукти з нуля. Нішуватися — лише коли є досвід, відгуки, база клієнтів.
+4. Богдан спитав, чи додавати AI-автоматизацію — відповіді ще нема.
+Вона відповідає лише в межах курсу (з 16.11, дата покупки).
+
+Підготовлено, ЧЕКАЄ «так» Богдана (превʼю протерміновані, створити заново):
+- Години: update_availability capacity "notSure" (≈ «As needed – open to offers»; перевірити на сайті після зміни).
+- Other experience: «Auto service administrator» — Before freelancing I worked as an administrator at a car service in Lviv. Every day I booked customers, answered their questions and kept them updated on their cars. That job taught me to listen first, explain things simply and keep my promises on time. I use the same approach with my clients now. (Богдан має підтвердити факти: чи у Львові, чи такі обов'язки.)
+- Заголовок, варіанти: 1) Front-End Web Developer | Website Fixes, Landing Pages & Small Business Sites (рекомендовано); 2) Web Developer | Fix, Update or Build Your Website | HTML, CSS, WordPress; 3) Front-End Developer | WordPress, Squarespace & Custom Websites.
+- Опис: переписати ширше (правки на будь-якій платформі, мобільна+десктоп, лендінги й невеликі сайти з нуля; LUMEX, демо, кейси до/після; хобі і CTA лишити) — Богдан диктує 3–4 речення українською, Claude перекладає.
+- Фільтр вакансій: розширити на весь фронтенд-веб (правки, оновлення, лендінги, невеликі сайти: HTML, WordPress, Squarespace, Webflow, Shopify). AI — чекаємо відповіді Самариної.
+- АВТОВІДПРАВКА: рекомендовано вимкнути (курс: «без автоматизованої подачі» — правило блокування; плюс кавер має писати людина). Поки НЕ вимкнено — автоперевірки досі мають дозвіл на автовідправку Squarespace.
+- Процес каверів за курсом: Claude знаходить вакансію + підказки українською → Богдан диктує → Claude перекладає простою англійською → «відправ».
+Чекліст курсу, не зроблено: фото (обличчя 3/4 кружечка, посмішка), GitHub у профілі, ритм 5–7 заявок/день ~4 год увечері, без VPN, Get Paid метод виплат, ФОП 3 група, бейдж ветерана, щотижневі оновлення профілю.
