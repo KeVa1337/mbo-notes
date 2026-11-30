@@ -629,3 +629,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-30 23:03 Kyiv (scan :02): нічого (Landing Page skill — маркетинг/копірайт/старі). Інвайтів 0.
 - 2026-11-30 23:18 Kyiv (extra :17): нічого нового (smart most_recent, Front-End Development).
 - 2026-11-30 23:33 Kyiv (scan :32): нічого свіжого (CSS skill). Інвайтів 0.
+- 2026-11-30 23:48 Kyiv (main :47): нічого нового; нових повідомлень немає; сьогоднішні 5 заявок ще не переглянуті.
