@@ -20,7 +20,7 @@ English: writes via AI-assisted translation; prefers written communication. Neve
 - TIR Parts: truck parts store with a server back end (Docker).
 
 ## Real outcome (only claimable one)
-- LUMEX (lumex-ua.com): live website for a brand selling acrylic car prints with neon backlighting; configurator, order via Telegram/Instagram, mobile-first for Instagram traffic. Live and taking orders. No metrics available — don't invent numbers.
+- LUMEX (lumex-ua.com): CLIENT site (Alina H.), not owner's own store; live website for a brand selling acrylic car prints with neon backlighting; configurator, order via Telegram/Instagram, mobile-first for Instagram traffic. Live and taking orders. No metrics available — don't invent numbers.
 
 ## Portfolio (pick 3–5 matching the job)
 - Live store, LED car art: https://lumex-ua.com/
