@@ -615,3 +615,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-30 21:18 Kyiv (extra :17): нічого (squarespace, fix website — лише нерелевантне).
 - 2026-11-30 21:33 Kyiv (scan :32): нічого (squarespace, shopify fix — лише операційні/CS ролі).
 - 2026-11-30 21:48 Kyiv (main :47): нічого нового (squarespace). Інвайтів 0.
+- 2026-11-30 22:03 Kyiv (scan :02): нічого (свіжі WP за 7–8 хв уже 29–33 заявки, WooCommerce/Mindbody).
