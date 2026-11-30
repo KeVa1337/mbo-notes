@@ -602,3 +602,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-30 18:03 Kyiv (scan :02): нічого (squarespace, wordpress fix — свіжа Elementor-клонування 50+ заявок).
 - 2026-11-30 18:18 Kyiv (extra :17): нічого (squarespace, framer — свіжа «Two Simple Websites» з нуля, 43 заявки).
 - 2026-11-30 18:33 Kyiv (scan :32): нічого за 30 хв (squarespace, squarespace css).
+- 2026-11-30 18:48 Kyiv (main :47): нічого вартого (smart most_recent: Shopify Figma upgrade $200 — 20–50 заявок за 9 хв). Інвайтів 0.
