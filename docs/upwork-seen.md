@@ -606,3 +606,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-30 19:03 Kyiv (scan :02): 2127444643478775686 Squarespace 7.1 coaching — сайт з нуля, клієнт-ферма (17 вакансій/$227), 15–20 заявок → пропуск. fix website — SEO/Next.js/Laravel, пропуск.
 - 2026-11-30 19:18 Kyiv (extra :17): нічого нового (squarespace, elementor fix).
 - 2026-11-30 19:33 Kyiv (scan :32): нічого за 30 хв (squarespace, shopify fix).
+- 2026-11-30 19:48 Kyiv (main :47): нічого вартого (LCW Squarespace 11 сторінок з нуля, оплата не верифікована, 10–15 заявок; Wix rework; WP з нуля). Інвайтів 0.
