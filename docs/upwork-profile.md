@@ -150,3 +150,8 @@ Skills (20): Bug Fix, Responsive Design, CSS, CSS 3, HTML, HTML5, JavaScript, Fr
 ## Skills (updated 2026-11-28 ~23:25 Kyiv, Bohdan «так»)
 Squarespace, Wix, Responsive Design, Website Customization, Website Redesign, Bug Fix, CSS, HTML, JavaScript, Front-End Development, Web Design, Web Development, Landing Page, Figma, Website Builder, Website & CMS Bug Fix, Mobile UI Design, Custom Web Design, Telegram API, Google Sheets.
 Removed: CSS 3, HTML5, React, Next.js, TypeScript, Node.js (Jarvis stays in Other experience). Title/overview unchanged.
+
+
+## Skills (updated 2026-11-30 ~02:40 Kyiv, Bohdan «так міняй»)
+Squarespace, WordPress, Elementor, Wix, Responsive Design, Website Customization, Website Redesign, Bug Fix, CSS, HTML, JavaScript, Front-End Development, Web Design, Web Development, Landing Page, Figma, Website Builder, Website & CMS Bug Fix, Mobile UI Design, Custom Web Design.
+Removed: Telegram API, Google Sheets. Added: WordPress, Elementor (practice cases in docs/demo/wordpress-elementor-barber and docs/demo/wordpress-blocks-dental).
