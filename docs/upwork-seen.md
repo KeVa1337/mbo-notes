@@ -610,3 +610,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-30 20:03 Kyiv (scan :02): 2127460460869385645 Landing Page Video Update $20 — 12 хв, але 23 заявки → пропуск. Решта стара/з нуля.
 - 2026-11-30 20:18 Kyiv (extra :17): нічого (squarespace, html css — свіжих правок немає).
 - 2026-11-30 20:33 Kyiv (scan :32): 2127467507585318317 Rooted Wellness Squarespace 4–8 сторінок — лише Philippines-based → пропуск. Решта стара.
+- 2026-11-30 20:48 Kyiv (main :47): нічого (squarespace: VA-вакансія, решта бачені). Інвайтів 0.
