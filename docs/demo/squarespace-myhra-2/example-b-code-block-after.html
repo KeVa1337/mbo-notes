@@ -1,0 +1,72 @@
+<!-- Example B, AFTER: same content, responsive with CSS only. Paste the whole thing
+     (style + markup) into one Squarespace Code Block. All classes start with "cb-"
+     so nothing here touches the rest of the site. No scripts, no external files. -->
+<style>
+  .cb-box, .cb-box * { box-sizing: border-box; }
+  .cb-box { max-width: 100%; font: inherit; color: inherit; }          /* site font and text colour */
+  .cb-box h3 { margin: 0 0 0.8em; }                                     /* real h3: gets the site heading style */
+
+  /* Table: fluid width, hairlines in the current text colour */
+  .cb-table { width: 100%; border-collapse: collapse; font-size: 0.95em; line-height: 1.4; }
+  .cb-table th, .cb-table td {
+    padding: 0.85em 0.75em 0.85em 0; text-align: left; vertical-align: top;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.4);
+    border-bottom-color: color-mix(in srgb, currentColor 22%, transparent);
+  }
+  .cb-table th { font-size: 0.72em; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.75; }
+  .cb-table th:last-child, .cb-table td:last-child { padding-right: 0; text-align: right; white-space: nowrap; }
+
+  /* Under 640px every row reflows into a two-line card:
+     Service ........ Price
+     Days ........... Hours            (the header row is hidden visually, kept for screen readers) */
+  @media (max-width: 640px) {
+    .cb-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .cb-table, .cb-table tbody { display: block; width: 100%; }
+    .cb-table tr { display: grid; grid-template-columns: 1fr auto; gap: 0.3em 1em; padding: 0.95em 0;
+                   border-bottom: 1px solid rgba(128, 128, 128, 0.4);
+                   border-bottom-color: color-mix(in srgb, currentColor 22%, transparent); }
+    .cb-table td { display: block; padding: 0; border: 0; }
+    .cb-table td:nth-child(1) { grid-area: 1 / 1; font-size: 1.08em; font-weight: 600; }   /* service */
+    .cb-table td:nth-child(4) { grid-area: 1 / 2; font-weight: 600; }                       /* price   */
+    .cb-table td:nth-child(2) { grid-area: 2 / 1; opacity: 0.8; }                           /* days    */
+    .cb-table td:nth-child(3) { grid-area: 2 / 2; opacity: 0.8; text-align: right; }        /* hours   */
+  }
+
+  /* Embed: keeps its 3:2 shape and never gets wider than the column */
+  .cb-embed { position: relative; width: 100%; max-width: 600px; aspect-ratio: 3 / 2; margin-top: 1.75em;
+              overflow: hidden; border-radius: 14px; border: 1px solid rgba(128, 128, 128, 0.4);
+              border-color: color-mix(in srgb, currentColor 22%, transparent); }
+  .cb-embed > iframe, .cb-embed > .cb-placeholder { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .cb-placeholder { display: flex; flex-direction: column; background: color-mix(in srgb, currentColor 6%, transparent); }
+  .cb-placeholder-bar { padding: 0.8em 1em; font-size: 0.72em; letter-spacing: 0.16em; text-transform: uppercase;
+                        border-bottom: 1px solid color-mix(in srgb, currentColor 22%, transparent); }
+  .cb-slots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 0.9em 1em; }
+  .cb-slots span { padding: 0.45em 0; text-align: center; font-size: 0.8em; border-radius: 999px;
+                   border: 1px solid color-mix(in srgb, currentColor 35%, transparent); }
+</style>
+
+<div class="cb-box">
+  <h3>Opening hours &amp; prices</h3>
+  <table class="cb-table">
+    <thead>
+      <tr><th scope="col">Service</th><th scope="col">Days</th><th scope="col">Hours</th><th scope="col">Price</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Intro consultation</td><td>Mon to Fri</td><td>9:00 to 17:00</td><td>Free</td></tr>
+      <tr><td>1:1 coaching session</td><td>Mon to Thu</td><td>10:00 to 18:00</td><td>$90 / 60 min</td></tr>
+      <tr><td>Meal plan review</td><td>Tue, Thu</td><td>12:00 to 16:00</td><td>$45 / 30 min</td></tr>
+      <tr><td>Group workshop</td><td>Saturday</td><td>11:00 to 13:00</td><td>$30 / person</td></tr>
+    </tbody>
+  </table>
+
+  <!-- Put the real <iframe src="..."> here instead of the placeholder div; drop its width/height attributes. -->
+  <div class="cb-embed">
+    <div class="cb-placeholder">
+      <div class="cb-placeholder-bar">Book a time (placeholder)</div>
+      <div class="cb-slots">
+        <span>09:00</span><span>10:00</span><span>11:00</span><span>12:00</span>
+        <span>14:00</span><span>15:00</span><span>16:00</span><span>17:00</span>
+      </div>
+    </div>
+  </div>
+</div>
