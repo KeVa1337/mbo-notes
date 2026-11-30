@@ -20,7 +20,7 @@ English: writes via AI-assisted translation; prefers written communication. Neve
 - TIR Parts: truck parts store with a server back end (Docker).
 
 ## Real outcome (only claimable one)
-- LUMEX (lumex-ua.com): CLIENT site (Alina H.), not owner's own store; live website for a brand selling acrylic car prints with neon backlighting; configurator, order via Telegram/Instagram, mobile-first for Instagram traffic. Live and taking orders. No metrics available — don't invent numbers.
+- LUMEX (lumex-ua.com): BOHDAN'S OWN BUSINESS (confirmed 30.11 21:58), his first own site; Alina H. is his business partner. Selling was hard before the site; after launch and careful setup most sales come through the site; this is why he went into web dev/freelancing. Upwork job from Alina = self-hiring risk, do NOT take it; live website for a brand selling acrylic car prints with neon backlighting; configurator, order via Telegram/Instagram, mobile-first for Instagram traffic. Live and taking orders. No metrics available — don't invent numbers.
 
 ## Portfolio (pick 3–5 matching the job)
 - Live store, LED car art: https://lumex-ua.com/
