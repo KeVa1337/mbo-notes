@@ -587,3 +587,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-11-30 12:48 Kyiv main check: нових Squarespace-вакансій нема; інвайтів нема; автовідправок 0
 - 2026-11-30 13:18 Kyiv extra check: нових Squarespace-вакансій нема; автовідправок 0
 - 2026-11-30 13:45 Kyiv Самарина розібрала профіль: ширша веб-ніша, As much as needed, заповнити Other experience; усе занотовано в handoff, нічого не застосовано (Богдан: «поки все нотуй»).
+- 2026-11-30 13:49 Kyiv main check: нова Squarespace Website Design Fix (2127365713492786552, AU, новий клієнт, $12–24/год) — 22 заявки за 15 хв, поза фільтром (>10), skip; інвайтів нема; автовідправок 0
