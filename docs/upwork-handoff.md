@@ -256,3 +256,12 @@ Bohdan asked to fix the portfolio first, then the profile text. Everything for m
 - Ще за Самариною (Богдан сам): ≥5 заявок/день 18:00–24:00; скрін фільтрів з компʼютера; 5 папок на Google Drive; відповісти їй про AI-заявки.
 - 2026-11-30 22:27 Kyiv: пошук у тригерах переведено на фільтри Upwork: smart_search most_recent + search за скілами (Front-End Development, Responsive Design, WordPress, Landing Page, CSS, HTML, Squarespace, Shopify, Webflow, Elementor…), proposals_max=20; пріоритет вакансіям «для junior».
 - 2026-11-30 23:25 Kyiv: Богдан зберіг на Upwork 5 пошуків (website fix, front end, wordpress, landing page, squarespace OR shopify OR webflow; Web/Mobile&Software Dev, Entry+Intermediate, Hourly+Fixed, proposals <10, payment verified, newest) і скинув Самариній скрін Saved searches + посилання на Google Drive з 5 папками.
+
+## 01.12 07:33 — Самарина (голосові 1:30 + 0:18)
+- Кавери, написані з AI, вона не аналізує («це не ваші кавери, а AI-шні»). Сьогодні протягом дня вона подивиться вакансії, на які ти подавався, і профілі цих клієнтів.
+- Подаватися лише на вакансії під зареєстрований профіль (фронтенд).
+- Фільтри пошуку:
+  - зняти **Fixed price** і **Hourly** (тип оплати не фільтрувати), бо так губляться клієнти без форми оплати або з погодинною; форма оплати обговорюється в повідомленнях, а погодинну теж можна домовити як фікс;
+  - зняти **Entry Level** та **Intermediate**.
+- Надіслати їй скрін саме галочок (країни тощо) на кожне пошукове слово (збережений пошук).
+- Висновок для нас: приклади каверів від Claude більше не давати; лише підказки (бізнес клієнта, ключові слова, що показати), кавер Богдан пише сам, Claude тільки перекладає.
