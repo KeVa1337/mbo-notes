@@ -4,6 +4,13 @@
 
 Updated: Nov 12, 2026. Read together with `docs/upwork-profile.md` (profile facts, rules verified against the Help Center, proposals log).
 
+## ▶ ПОТОЧНІ ПРАВИЛА (діють з 01.12.2026 23:42, читати першими)
+- Режим: фронтенд-веб; БЕЗ автовідправки; БЕЗ AI-каверів (Богдан пише/диктує, Claude лише перекладає; чернетка лише якщо Богдан прямо просить).
+- Заявки: 0–20 основна ціль; 20–50 лише вакансії ≤2 год + точно фронтенд + хороший клієнт (≥4.5 або новий з verified); 50+ пропуск (виняток ≤30 хв і ідеальний збіг). Hire rate клієнта ≥50%. Тип оплати не фільтрувати. Усі країни.
+- Кавер (Самарина): слова з тексту вакансії; «You can see my portfolio here: https://mbo-solutions.com/examples/en/»; «Could you please clarify some details?» + 1/2/3 з нового рядка; коротко; кавер+вакансію Богдан шле Самариній.
+- Fixed-price: перед відправкою Dispute Assistance + «Do you understand?».
+- Ставка: обговорюється зниження до $12–15 (рішення Богдана).
+
 ## Status
 - Profile 100% complete: photo, title "Full-Stack Developer | AI Integrations, Chatbots, React & Node.js", overview, 10 portfolio items (LUMEX, Jarvis, MBO Leads, AURUM, Khmara, BLADE, Pivonia, Dentavia, TIREHUB, GLOSSLAB), 2 Mate Academy certificates, video intro, employment history, other experience, custom URL upwork.com/freelancers/bohdanmudryk.
 - Money: Payoneer withdrawal (switch schedule Quarterly -> Monthly, $100 threshold, if not done), W-8BEN valid to Dec 31, 2029 (name Mudryk Bohdan), 2FA on.
