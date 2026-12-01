@@ -294,3 +294,9 @@ Bohdan asked to fix the portfolio first, then the profile text. Everything for m
 - squarespace OR shopify OR webflow: https://www.upwork.com/nx/search/jobs/?q=squarespace+OR+shopify+OR+webflow&category2_uid=531770282580668418&payment_verified=1&proposals=0-4%2C5-9%2C10-14&sort=recency
 - 01.12 23:42 Kyiv: Богдан «робимо як радиш» → усі 4 автоперевірки оновлено: proposals_max=50; 0–20 основна ціль; 20–50 лише свіжі ≤2 год + точно фронтенд + хороший клієнт (позначка «конкуренція 20–50»); 50+ пропуск (виняток ≤30 хв ідеальний збіг); hire rate ≥50%; підказки за Самариною (слова з вакансії, «You can see my portfolio here», «Could you please clarify some details?» + 1/2/3).
 - 01.12 23:45 Kyiv: Богдан «шукай активно в робочий час США» → додано 4 тригери активного скану :09 (trig_01UwyQPmvNnYVwu8eGtyzMT3), :24 (trig_01Wa8DPDJhUr7E2vq7KzgTsZ), :39 (trig_01HaJ2NYU2TvXXa2GqdgpCHe), :54 (trig_01UVero3eEsqvLM5jLSTthWU), Kyiv 16:00–03:00; :02/:32 розширено до 03:00. Разом скан ~кожні 7–8 хв у робочий час США. Ручний скан 23:43: нічого нового (усе свіже вже 40+ заявок).
+
+## Приклади каверів від Самариної (01.12 15:36, скріни з Telegram)
+Два шаблони (її приклади з AI-відео, переносимо структуру на веб):
+1. **Бізнес клієнта відомий** (напр. вертикальні драми): старт з чесного особистого зв'язку з нішею клієнта (1–2 речення, живо, з емоцією) → «I specialize in [слова з вакансії]. You can see my portfolio here: [лінк]» → інструменти списком (ключові слова з вакансії) → одне питання («Could you please send me a few examples of ... you like?») → відповіді на screening-питання теж особисті.
+2. **Бізнес невідомий / загальна вакансія**: «Hi! Your job is a great fit for my skills - I specialize in [точні слова з вакансії].» → портфоліо-лінк(и) → інструменти → одне питання про приклади, що подобаються.
+Спільне: коротко (4–6 абзаців по 1–2 речення), без розповіді про роки досвіду, без «Dear Hiring Manager», одне питання в кінці.
