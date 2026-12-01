@@ -716,3 +716,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 01:18 Kyiv (scan :17): нічого нового, інвайтів 0.
 - 2026-12-02 01:25 Kyiv (scan :24): нічого класного (Business Analyst — не фронтенд), інвайтів 0.
 - 2026-12-02 01:33 Kyiv (scan :32): нічого класного (PR job — не веб), інвайтів 0.
+- 2026-12-02 01:40 Kyiv (scan :39): нічого нового, інвайтів 0.
