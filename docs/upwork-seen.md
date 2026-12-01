@@ -701,3 +701,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 23:39 Kyiv: APPLIED 2127878547769973713 Clean up website (Mike, CA; proposal 2127880029534281729, $100 by project, БУСТ 6, 14+6 Connects → ~109; highlights 2×Squarespace, WP fix, LUMEX; у кавері «bachelor's degree in Computer Applications» замість «диплом з кібербезпеки» — Богдан погодив «відправ»).
 - 2026-12-01 23:40 Kyiv (активний скан :39): нічого класного (Shopify Developer IN — ферма 477 вакансій, $5). Clean up website вже 15–20 заявок. Інвайтів немає.
 - 2026-12-01 23:48 Kyiv (main :47): нічого класного. 7 свіжих заявок не відкриті (Clean up — буст 6 активний, клієнт вже запросив 1 на співбесіду; 20–50 заявок). Інвайтів немає. Connects ~109.
+- 2026-12-01 23:55 Kyiv (активний скан :54): нічого класного (P2P tickets marketplace $12k — бекенд/повний стек, 38 заявок). Інвайтів немає.
