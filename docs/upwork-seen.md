@@ -671,3 +671,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 20:18 Kyiv (check :17): нічого вартого (Executive Coaching site — 17 заявок за 5 хв; Shopify designer — дизайн; решта старі/не профіль). Інвайтів немає. Connects=1.
 - 2026-12-01 20:32 Kyiv (scan :32): нічого (Shopify — дизайн/архітектор/дропшипінг/CRO, усе не профіль або 15–20 заявок). Інвайтів немає. Connects=1.
 - 2026-12-01 20:48 Kyiv (main :47): alerted 2127823903425354705 Build a Holland test ($600 fixed, 15 заявок, VN EdTech $14.8k 5.0, 14 Connects — у Богдана 1). Інвайтів немає, 6 свіжих заявок не відкриті.
+- 2026-12-01 21:03 Kyiv (scan :02): нічого нового (Webflow — старі/SEO/дизайн). Інвайтів немає. Connects=1.
