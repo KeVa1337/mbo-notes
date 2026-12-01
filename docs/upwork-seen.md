@@ -690,3 +690,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 23:08 Kyiv: APPLIED 2127786886346841242 AI Website Designer for Placeholder Website (proposal 2127872250710974465, $150 by project, без бусту, 18 Connects → ~164; highlights LUMEX, Khmara, AURUM, Dentavia; кавер — диктовка Богдана, переклад).
 - 2026-12-01 23:10 Kyiv (активний скан :09): нічого нового. Інвайтів немає.
 - 2026-12-01 23:13 Kyiv (ручний активний пошук): alerted 2127870890841214214 Website Development for Sports Intelligence Solution (US FL, Eric, 4.74/7, hire 100%, $1000 fixed, 1 заявка, 20 Connects, Squarespace редизайн, 3 screening). Також 2127872722304744178 Strikingly sites ($50, 0 заявок, 11 Connects) — вимагає досвід Strikingly, другорядно.
+- 2026-12-01 23:18 Kyiv (check :17): нічого нового понад Sports Intel (чекаємо ціну/«відправ»). Інвайтів немає.
