@@ -691,3 +691,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 23:10 Kyiv (активний скан :09): нічого нового. Інвайтів немає.
 - 2026-12-01 23:13 Kyiv (ручний активний пошук): alerted 2127870890841214214 Website Development for Sports Intelligence Solution (US FL, Eric, 4.74/7, hire 100%, $1000 fixed, 1 заявка, 20 Connects, Squarespace редизайн, 3 screening). Також 2127872722304744178 Strikingly sites ($50, 0 заявок, 11 Connects) — вимагає досвід Strikingly, другорядно.
 - 2026-12-01 23:18 Kyiv (check :17): нічого нового понад Sports Intel (чекаємо ціну/«відправ»). Інвайтів немає.
+- 2026-12-01 23:21 Kyiv: APPLIED 2127870890841214214 Sports Intel website (proposal 2127875301390327809, $1000 by project, 1–3 міс, без бусту, 20 Connects → ~144; highlights 2×Squarespace, LUMEX, Khmara; 3 screening; кавер — диктовка Богдана + 3 правки ключових слів). Особистий зв'язок: Богдан любить спорт і тренується.

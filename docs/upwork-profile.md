@@ -164,3 +164,5 @@ Removed: Telegram API, Google Sheets. Added: WordPress, Elementor (practice case
 - Overview (Bohdan's Ukrainian text, translated): client-first sentences; fix desktop+mobile, fully responsive; new landing/full site with admin panel, own domain+hosting; original design from scratch, all rights to client; HTML, CSS, JavaScript, WordPress, Squarespace, Node.js, React; over a year of web dev experience (since 2025); proof = own business LUMEX, most sales via site, see portfolio; CTA 'Write to me to discuss your task. Have a nice day, Bogdan.' No hobby line (Bohdan chose not to add).
 
 - SAMARINA 01.12: mirror words from the job text (e.g. 'portfolio', 'details'); 'You can see my portfolio here:'; questions block = 'Could you please clarify some details?' + numbered 1/2/3 lines; keep it short. Send her cover + job together.
+
+- Real personal link (Bohdan, 01.12.2026): LOVES SPORTS AND TRAINS HIMSELF; also has a dog and two rabbits (animals).
