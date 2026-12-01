@@ -662,3 +662,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 18:03 Kyiv (scan :02): нічого (CRO expert, GHL). Інвайтів немає.
 - 2026-12-01 18:18 Kyiv (scan :17): нічого. Squarespace NGA 2127782761788161400 — вже найнято (18 заявок). Пропуск: AI bot widget (AI). Інвайтів немає.
 - 2026-12-01 18:32 Kyiv (scan :32): нічого. Пропуск: WP hosting fix India (сервер/DNS/PHP), Local SEO, content moderation. Інвайтів немає.
+- 2026-12-01 18:48 Kyiv (main :47): нічого (JS — API/бекенд/блокчейн, $5 Vietnam-фейки). 6 свіжих заявок не відкриті, інвайтів немає.
