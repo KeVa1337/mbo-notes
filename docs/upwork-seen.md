@@ -713,3 +713,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 00:55 Kyiv (scan :54): нічого класного (Shopify pillows $20 — вже найняли; Amazon/Printful — не фронтенд), інвайтів 0.
 - 2026-12-02 01:03 Kyiv (scan :02): нічого нового (Webflow/Elementor — старі, 20–50), інвайтів 0.
 - 2026-12-02 01:10 Kyiv (scan :09): нічого класного (WP real estate $5–7/год, клієнт $27 — ні). Clean up website вже 50+ заявок. Інвайтів 0.
+- 2026-12-02 01:18 Kyiv (scan :17): нічого нового, інвайтів 0.
