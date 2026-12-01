@@ -300,3 +300,7 @@ Bohdan asked to fix the portfolio first, then the profile text. Everything for m
 1. **Бізнес клієнта відомий** (напр. вертикальні драми): старт з чесного особистого зв'язку з нішею клієнта (1–2 речення, живо, з емоцією) → «I specialize in [слова з вакансії]. You can see my portfolio here: [лінк]» → інструменти списком (ключові слова з вакансії) → одне питання («Could you please send me a few examples of ... you like?») → відповіді на screening-питання теж особисті.
 2. **Бізнес невідомий / загальна вакансія**: «Hi! Your job is a great fit for my skills - I specialize in [точні слова з вакансії].» → портфоліо-лінк(и) → інструменти → одне питання про приклади, що подобаються.
 Спільне: коротко (4–6 абзаців по 1–2 речення), без розповіді про роки досвіду, без «Dear Hiring Manager», одне питання в кінці.
+
+## Відкрите на 02.12 (Богдан 00:55)
+- Встановити плагін Context7 (нагадування 02.12 10:52 Kyiv, trig_01HaMXjY4ybdGj6ZVcVo3m8z).
+- Запропонувати Богдану покращення роботи Claude: аудит сайту клієнта Playwright перед кавером; Gmail як резерв для листів Upwork; 5 пошуків Самариної в UI + пуші; категорії профілю (прибрати AI Apps & Integration, Scripts & Utilities), Jarvis/MBO Leads у кінець портфоліо; React замість Mobile UI Design; підтвердити ставку $10/год.
