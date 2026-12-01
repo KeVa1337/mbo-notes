@@ -667,3 +667,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 19:18 Kyiv (scan :17): нічого нового (Webflow/Website Customization — старі). Інвайтів немає.
 - 2026-12-01 19:32 Kyiv (scan :32): нічого нового. Інвайтів немає.
 - 2026-12-01 19:48 Kyiv (main :47): нічого нового. 6 свіжих заявок не відкриті, інвайтів немає. Connects=1.
+- 2026-12-01 20:03 Kyiv (scan :02): нічого вартого (Figma→WP UK 50+ заявок, fintech лендінг 50+, решта не профіль/старі). Інвайтів немає. Connects=1.
