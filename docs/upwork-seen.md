@@ -695,3 +695,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 23:27 Kyiv (ручний пошук): кандидат 2127828083537052306 RowHome WordPress Web Designer (Chicago, новий клієнт, $25–50/год, ~29 заявок, 15 Connects; просять 3 живі сайти). Sports Intel вже 61 заявка за 20 хв. Strikingly 2127872722304744178 — 3 заявки.
 - 2026-12-01 23:25 Kyiv (активний скан :24): нічого нового. Інвайтів немає. Чекаємо ставку для RowHome.
 - 2026-12-01 23:26 Kyiv: APPLIED 2127828083537052306 RowHome WordPress Web Designer (proposal 2127876978586726401, $25/год, без бусту, 15 Connects → ~129; highlights LUMEX, AURUM, Khmara, WP fix; посилання лише /examples/en/jewelry.html, glamping.html).
+- 2026-12-01 23:28 Kyiv: Богдан — на сьогодні досить (5 заявок), алерт лише на дійсно класні (правило в handoff).
