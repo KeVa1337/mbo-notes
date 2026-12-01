@@ -162,3 +162,5 @@ Removed: Telegram API, Google Sheets. Added: WordPress, Elementor (practice case
 - Hours: As needed — open to offers
 - Other experience: Founder of LUMEX, neon wall art business (own business; site built by Bohdan; most sales via site)
 - Overview (Bohdan's Ukrainian text, translated): client-first sentences; fix desktop+mobile, fully responsive; new landing/full site with admin panel, own domain+hosting; original design from scratch, all rights to client; HTML, CSS, JavaScript, WordPress, Squarespace, Node.js, React; over a year of web dev experience (since 2025); proof = own business LUMEX, most sales via site, see portfolio; CTA 'Write to me to discuss your task. Have a nice day, Bogdan.' No hobby line (Bohdan chose not to add).
+
+- SAMARINA 01.12: mirror words from the job text (e.g. 'portfolio', 'details'); 'You can see my portfolio here:'; questions block = 'Could you please clarify some details?' + numbered 1/2/3 lines; keep it short. Send her cover + job together.
