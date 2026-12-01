@@ -682,3 +682,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 22:12 Kyiv: Богдан САМ подав Holland test 2127823903425354705 (proposal 2127858375579054081, $550, 18 Connects). Connects=182.
 - 2026-12-01 22:40 Kyiv: Богдан скинув 2127863091873034516 Help with Shopify Landing Page (US VA, pet-продукти, $29k, 4.97/160, hire rate 30%, entry, hourly, 14 Connects) — розбір з підказками.
 - 2026-12-01 22:50 Kyiv (ручний пошук на прохання Богдана: website, Website Customization, Web Design, fix, redesign): нічого вартого. Shopify Landing 2127863091873034516 вже 29 заявок за 20 хв — пізно.
+- 2026-12-01 23:43 Kyiv (ручний активний скан): нічого нового; свіжі вакансії 40–47 заявок (Website Redesign Needed, Ecommerce Web Designer).
