@@ -674,3 +674,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 21:03 Kyiv (scan :02): нічого нового (Webflow — старі/SEO/дизайн). Інвайтів немає. Connects=1.
 - 2026-12-01 21:18 Kyiv (check :17): нічого вартого (JS — бекенд/блокчейн/безпека; WP — Trustpilot/хостинг/LearnWorlds). Інвайтів немає. Connects=1.
 - 2026-12-01 21:33 Kyiv (scan :32): нічого нового (Front-End — senior/Next.js/країни). Інвайтів немає. Connects=1.
+- 2026-12-01 21:49 Kyiv (main :47): alerted 2127849310260167872 Restaurant Menu Website QR (IT, новий клієнт, $15, 5–10 заявок, 9 Connects). Connects=201 (Богдан докупив). Інвайтів немає, 6 свіжих заявок не відкриті.
