@@ -665,3 +665,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 18:48 Kyiv (main :47): нічого (JS — API/бекенд/блокчейн, $5 Vietnam-фейки). 6 свіжих заявок не відкриті, інвайтів немає.
 - 2026-12-01 19:03 Kyiv (scan :02): нічого. Пропуск: Dunwell/Cranbury ecommerce redesign (вимога «proven sales lift», 17 заявок), Shopify $5 (ферма 230 вак.). Інвайтів немає.
 - 2026-12-01 19:18 Kyiv (scan :17): нічого нового (Webflow/Website Customization — старі). Інвайтів немає.
+- 2026-12-01 19:32 Kyiv (scan :32): нічого нового. Інвайтів немає.
