@@ -704,3 +704,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 23:55 Kyiv (активний скан :54): нічого класного (P2P tickets marketplace $12k — бекенд/повний стек, 38 заявок). Інвайтів немає.
 - 2026-12-02 00:03 Kyiv (scan :02): нічого класного (Elementor — усе старе/20+). Інвайтів немає.
 - 2026-12-02 00:07 Kyiv: Богдан скинув AI Shopify Listing Automation (2127886264766956736, Expert, 20 Connects, клієнт $46k/5.0) — пропущено (бекенд/AI, не фронтенд).
+- 2026-12-02 00:10 Kyiv (scan :09): нічого класного (Strikingly $50 3 дні+Airtable — ні; інші старі/WooCommerce/50+), інвайтів 0.
