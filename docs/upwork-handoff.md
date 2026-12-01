@@ -276,3 +276,11 @@ Bohdan asked to fix the portfolio first, then the profile text. Everything for m
 - Фільтри: додати галочку 10–15 proposals (Upwork сортує за best match, не за чергою). Питала: країни не виставлені, тобто всі країни? — Богдану відповісти.
 - Прислала приклади каверів: бізнес клієнта відомий (особистий зв'язок) і невідомий (одразу скіли + портфоліо + питання).
 - Ринок ставок (пошук 01.12 22:25, WordPress/front-end): досвідчені 25–45$/год (UA 25–45), початківці ~10–15$ (напр. 2 jobs — $12). У Богдана $20 → варто 12–15$ до перших відгуків (рішення за Богданом).
+
+## 01.12 22:45 — 5 пошуків за Самариною (Богдан зберігає в UI; API не вміє)
+Фільтри: Web, Mobile & Software Dev; payment verified; proposals 0-4, 5-9, 10-14; БЕЗ рівня досвіду; БЕЗ типу оплати; країни не обмежені (усі); newest.
+- website fix: https://www.upwork.com/nx/search/jobs/?q=website+fix&category2_uid=531770282580668418&payment_verified=1&proposals=0-4%2C5-9%2C10-14&sort=recency
+- front end: https://www.upwork.com/nx/search/jobs/?q=front+end&category2_uid=531770282580668418&payment_verified=1&proposals=0-4%2C5-9%2C10-14&sort=recency
+- wordpress: https://www.upwork.com/nx/search/jobs/?q=wordpress&category2_uid=531770282580668418&payment_verified=1&proposals=0-4%2C5-9%2C10-14&sort=recency
+- landing page: https://www.upwork.com/nx/search/jobs/?q=landing+page&category2_uid=531770282580668418&payment_verified=1&proposals=0-4%2C5-9%2C10-14&sort=recency
+- squarespace OR shopify OR webflow: https://www.upwork.com/nx/search/jobs/?q=squarespace+OR+shopify+OR+webflow&category2_uid=531770282580668418&payment_verified=1&proposals=0-4%2C5-9%2C10-14&sort=recency
