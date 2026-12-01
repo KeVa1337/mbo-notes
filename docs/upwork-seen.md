@@ -693,3 +693,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 23:18 Kyiv (check :17): нічого нового понад Sports Intel (чекаємо ціну/«відправ»). Інвайтів немає.
 - 2026-12-01 23:21 Kyiv: APPLIED 2127870890841214214 Sports Intel website (proposal 2127875301390327809, $1000 by project, 1–3 міс, без бусту, 20 Connects → ~144; highlights 2×Squarespace, LUMEX, Khmara; 3 screening; кавер — диктовка Богдана + 3 правки ключових слів). Особистий зв'язок: Богдан любить спорт і тренується.
 - 2026-12-01 23:27 Kyiv (ручний пошук): кандидат 2127828083537052306 RowHome WordPress Web Designer (Chicago, новий клієнт, $25–50/год, ~29 заявок, 15 Connects; просять 3 живі сайти). Sports Intel вже 61 заявка за 20 хв. Strikingly 2127872722304744178 — 3 заявки.
+- 2026-12-01 23:25 Kyiv (активний скан :24): нічого нового. Інвайтів немає. Чекаємо ставку для RowHome.
