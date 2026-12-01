@@ -706,3 +706,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 00:07 Kyiv: Богдан скинув AI Shopify Listing Automation (2127886264766956736, Expert, 20 Connects, клієнт $46k/5.0) — пропущено (бекенд/AI, не фронтенд).
 - 2026-12-02 00:10 Kyiv (scan :09): нічого класного (Strikingly $50 3 дні+Airtable — ні; інші старі/WooCommerce/50+), інвайтів 0.
 - 2026-12-02 00:18 Kyiv (scan :17): нічого класного, інвайтів 0.
+- 2026-12-02 00:25 Kyiv (scan :24): нічого класного (Shopify $5 India — ні), інвайтів 0.
