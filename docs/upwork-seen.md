@@ -673,3 +673,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 20:48 Kyiv (main :47): alerted 2127823903425354705 Build a Holland test ($600 fixed, 15 заявок, VN EdTech $14.8k 5.0, 14 Connects — у Богдана 1). Інвайтів немає, 6 свіжих заявок не відкриті.
 - 2026-12-01 21:03 Kyiv (scan :02): нічого нового (Webflow — старі/SEO/дизайн). Інвайтів немає. Connects=1.
 - 2026-12-01 21:18 Kyiv (check :17): нічого вартого (JS — бекенд/блокчейн/безпека; WP — Trustpilot/хостинг/LearnWorlds). Інвайтів немає. Connects=1.
+- 2026-12-01 21:33 Kyiv (scan :32): нічого нового (Front-End — senior/Next.js/країни). Інвайтів немає. Connects=1.
