@@ -649,3 +649,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 14:48 Kyiv (main :47): нічого (UX/UI Figma portal — лише дизайн). 6 заявок не відкриті, інвайтів немає. Connects=1.
 - 2026-12-01 15:03 Kyiv (scan :02): нічого. Пропуск: 2127747976839642488 WP revenue-sharing (PHP/бекенд), 2127701358993612000 WP IT-сайт India (новий клієнт, 17 заявок). Інвайтів немає.
 - 2026-12-01 15:19 Kyiv (scan :17): нічого (GHL CRM, копірайт, старі Squarespace). Інвайтів немає.
+- 2026-12-01 15:32 Kyiv (scan :32): нічого нового. Інвайтів немає.
