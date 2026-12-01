@@ -687,3 +687,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 22:55 Kyiv (активний скан :54): нічого нового. Інвайтів немає.
 - 2026-12-01 23:00 Kyiv: Богдан скинув 2127786886346841242 AI Website Designer for Placeholder Website (US PA, $1.72M, 4.9/725, hire 99%, $150 fixed, 18 Connects, ~5,5 год, вже 2 оффери) — розбір.
 - 2026-12-01 23:03 Kyiv (scan :02): нічого вартого (нові: GoHighLevel лендінг $15 — не профіль; французька агенція лендінгів — французька/копірайт). Інвайтів немає.
+- 2026-12-01 23:08 Kyiv: APPLIED 2127786886346841242 AI Website Designer for Placeholder Website (proposal 2127872250710974465, $150 by project, без бусту, 18 Connects → ~164; highlights LUMEX, Khmara, AURUM, Dentavia; кавер — диктовка Богдана, переклад).
