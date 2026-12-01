@@ -710,3 +710,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 00:33 Kyiv (scan :32): нічого класного. Web Developer full-time agency (2127893163661122513, US 4.99, 0 заявок, Expert, full-time) — не для старту; axe bar WP (клієнт 3.78) — ні. Інвайтів 0.
 - 2026-12-02 00:40 Kyiv (scan :39): нічого нового класного, інвайтів 0.
 - 2026-12-02 00:48 Kyiv (main :47): нічого класного; інвайтів 0; заявки — жодна не переглянута (6 сьогоднішніх viewedByClient=false).
+- 2026-12-02 00:55 Kyiv (scan :54): нічого класного (Shopify pillows $20 — вже найняли; Amazon/Printful — не фронтенд), інвайтів 0.
