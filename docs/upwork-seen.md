@@ -711,3 +711,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 00:40 Kyiv (scan :39): нічого нового класного, інвайтів 0.
 - 2026-12-02 00:48 Kyiv (main :47): нічого класного; інвайтів 0; заявки — жодна не переглянута (6 сьогоднішніх viewedByClient=false).
 - 2026-12-02 00:55 Kyiv (scan :54): нічого класного (Shopify pillows $20 — вже найняли; Amazon/Printful — не фронтенд), інвайтів 0.
+- 2026-12-02 01:03 Kyiv (scan :02): нічого нового (Webflow/Elementor — старі, 20–50), інвайтів 0.
