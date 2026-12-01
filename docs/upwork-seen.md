@@ -715,3 +715,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 01:10 Kyiv (scan :09): нічого класного (WP real estate $5–7/год, клієнт $27 — ні). Clean up website вже 50+ заявок. Інвайтів 0.
 - 2026-12-02 01:18 Kyiv (scan :17): нічого нового, інвайтів 0.
 - 2026-12-02 01:25 Kyiv (scan :24): нічого класного (Business Analyst — не фронтенд), інвайтів 0.
+- 2026-12-02 01:33 Kyiv (scan :32): нічого класного (PR job — не веб), інвайтів 0.
