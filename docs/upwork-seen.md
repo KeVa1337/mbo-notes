@@ -658,3 +658,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 17:03 Kyiv (scan :02): нічого нового. Інвайтів немає.
 - 2026-12-01 17:18 Kyiv (scan :17): згадано без пушу (Connects=1): 2127782761788161400 Squarespace update + mobile responsiveness, Нігерія (7 вак., $180 — схоже на дрібну ферму), $10–15/год, 3 заявки. Інвайтів немає.
 - 2026-12-01 17:32 Kyiv (scan :32): нічого. Пропуск: 2127723000367087021 Elementor 2 сторінки Ізраїль (4 год, 15–20 заявок, 5 інтерв'ю). Інвайтів немає.
+- 2026-12-01 17:48 Kyiv (main :47): нічого. Пропуск: Senior WP/WooCommerce (20–50), Website Fix TQM Insurance NGA (20–50), German-speaking FE. 6 свіжих заявок не відкриті, інвайтів немає.
