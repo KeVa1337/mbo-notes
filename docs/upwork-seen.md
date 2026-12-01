@@ -679,3 +679,5 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 22:04 Kyiv (scan :02): нічого вартого. Пропущено 2127855303469882321 Update Existing Website (FR, travel guides/портфоліо, <5 заявок) — оплата НЕ верифікована. Інвайтів немає. Connects=201.
 - 2026-12-01 22:18 Kyiv (check :17): нічого нового (Squarespace — старі/країна/не профіль). Інвайтів немає. Holland test: кавер-чернетка (виняток, Богдан попросив) показана, чекаю ціну/«відправ».
 - 2026-12-01 22:33 Kyiv (scan :32): нічого нового (Landing Page — копірайт/дизайн/CRO/старі). Інвайтів немає. Connects=201.
+- 2026-12-01 22:12 Kyiv: Богдан САМ подав Holland test 2127823903425354705 (proposal 2127858375579054081, $550, 18 Connects). Connects=182.
+- 2026-12-01 22:40 Kyiv: Богдан скинув 2127863091873034516 Help with Shopify Landing Page (US VA, pet-продукти, $29k, 4.97/160, hire rate 30%, entry, hourly, 14 Connects) — розбір з підказками.
