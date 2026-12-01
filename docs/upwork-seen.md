@@ -698,3 +698,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 23:28 Kyiv: Богдан — на сьогодні досить (5 заявок), алерт лише на дійсно класні (правило в handoff).
 - 2026-12-01 23:33 Kyiv (scan :32): нічого дійсно класного (B2B door Ghana — оплата не верифікована, $7–10/год). Інвайтів немає.
 - 2026-12-01 23:36 Kyiv: Богдан скинув 2127878547769973713 Clean up website (CA BC, Mike, $102.8k, 4.97/39, hire 53%, $100 fixed, Entry, Squarespace + код, 14 Connects) — розбір, дуже підходить.
+- 2026-12-01 23:39 Kyiv: APPLIED 2127878547769973713 Clean up website (Mike, CA; proposal 2127880029534281729, $100 by project, БУСТ 6, 14+6 Connects → ~109; highlights 2×Squarespace, WP fix, LUMEX; у кавері «bachelor's degree in Computer Applications» замість «диплом з кібербезпеки» — Богдан погодив «відправ»).
