@@ -685,3 +685,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-01 23:43 Kyiv (ручний активний скан): нічого нового; свіжі вакансії 40–47 заявок (Website Redesign Needed, Ecommerce Web Designer).
 - 2026-12-01 22:48 Kyiv (main :47): нічого вартого (Responsive Design/HTML — усе >2 год і 20–47 заявок або не профіль). Holland test: 21 заявка, клієнт запросив 1 на співбесіду (не Богдана), заявка Богдана не відкрита. Інвайтів немає. Connects=182.
 - 2026-12-01 22:55 Kyiv (активний скан :54): нічого нового. Інвайтів немає.
+- 2026-12-01 23:00 Kyiv: Богдан скинув 2127786886346841242 AI Website Designer for Placeholder Website (US PA, $1.72M, 4.9/725, hire 99%, $150 fixed, 18 Connects, ~5,5 год, вже 2 оффери) — розбір.
