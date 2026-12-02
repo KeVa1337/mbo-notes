@@ -800,3 +800,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 22:55 Kyiv: SUBMITTED 2128229418726308594 Squarespace multi-author — $20/h, 18 Connects, без бусту (недоступний: JSS), портфоліо SQ 2127196489619935232+2127199917408841728, screening чесно; proposal 2128231089261076481
 - 2026-12-02 23:00 Kyiv (на запит): ALERTED 2128228518266275008 WP-Elementor update ($100 fixed, ~16 заявок, 15 хв, новий US verified, 7 Connects); інвайтів 0, переглядів 0
 - 2026-12-02 22:56 Kyiv (US :54): нічого нового (CSS: AI-автоматизація Shopify skip); WP-Elementor 2128228518266275008 вже 17 заявок; інвайтів 0
+- 2026-12-02 22:58 Kyiv: SUBMITTED 2128228518266275008 WP-Elementor update — $100 milestone, 7 Connects, без бусту, портфоліо WP; proposal 2128232235207770113
