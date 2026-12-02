@@ -786,3 +786,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 21:18 Kyiv (scan :17): нічого — Doris Rueggeberg (адресна вакансія 'as discussed') skip; інвайтів 0
 - 2026-12-02 21:25 Kyiv (US :24): нічого нового (Landing Page: копірайтинг/GHL/Unbounce 37 заявок — skip); інвайтів 0
 - 2026-12-02 21:33 Kyiv (scan :32): нічого — Shopify App Developer 2128204838756123282 (розробка аппу, 35 заявок) і Full Stack PA з AI-ботами 2128201455350187200 skip; інвайтів 0
+- 2026-12-02 21:41 Kyiv (US :39): ALERTED 2128211633580529271 WP Real Estate landing ($100 fixed, <5 заявок, клієнт 5.0/100% hire, $10.3k/251 найм ≈$41 — не ферма, але багато дрібних маркетингових задач); інвайтів 0
