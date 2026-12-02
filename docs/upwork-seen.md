@@ -768,3 +768,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 19:03 Kyiv (scan :02): нічого нового; інвайтів 0
 - 2026-12-02 19:11 Kyiv (US :09): нічого — Landing Page: Figma CRO дизайнер (лише дизайн, 20–50) skip; інвайтів 0
 - 2026-12-02 19:18 Kyiv (scan :17): нічого — WP міграція домену (PHP/MySQL, 33 заявки), Web3/NFT skip; інвайтів 0
+- 2026-12-02 19:25 Kyiv (US :24): нічого нового; інвайтів 0
