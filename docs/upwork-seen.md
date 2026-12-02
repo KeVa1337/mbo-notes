@@ -819,3 +819,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 00:04 Kyiv (scan :02): нічого — WP migration 5 сайтів $50 2128247486896374418 (сисадмін, expert) skip; Dan WP updates вже 34 заявки; інвайтів 0
 - 2026-12-03 00:11 Kyiv (US :09): нічого — Graphic Designer agency 2128248131252894450 (дизайн), Educational site US/Canada only 2128201912316319351 skip; інвайтів 0
 - 2026-12-03 00:18 Kyiv (scan :17): нічого нового; інвайтів 0
+- 2026-12-03 00:25 Kyiv (US :24): нічого (JS: Solidity/старі) ; інвайтів 0
