@@ -772,3 +772,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 19:33 Kyiv (scan :32): нічого — Shopify redesign AC3si (45 заявок за 15 хв), Klaviyo skip; інвайтів 0
 - 2026-12-02 19:40 Kyiv (US :39): нічого нового; інвайтів 0
 - 2026-12-02 19:48 Kyiv (main :47): нічого нового; 6 заявок не переглянуті, інвайтів 0
+- 2026-12-02 19:55 Kyiv (US :54): нічого — JS: full-stack/DevOps, React AUREN $20 (27 заявок, 1.7 год, новий клієнт Pakistan) skip; інвайтів 0
