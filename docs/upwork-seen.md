@@ -758,3 +758,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 17:49 Kyiv (main :47): нічого нового — Website Customization/CSS старі/ферми; 6 заявок не переглянуті, інвайтів 0
 - 2026-12-02 17:56 Kyiv (US :54): нічого — Shopify store $10 (ферма 12 вакансій/$250), WP FHIR (бекенд) skip; інвайтів 0
 - 2026-12-02 18:03 Kyiv (scan :02): нічого — Landing Page: GHL/копірайт/wedding (50+, вже офер); інвайтів 0
+- 2026-12-02 18:11 Kyiv (US :09): нічого — Website Designer UK $150 (лише дизайн, hire rate 44%) skip; інвайтів 0
