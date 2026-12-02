@@ -821,3 +821,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 00:18 Kyiv (scan :17): нічого нового; інвайтів 0
 - 2026-12-03 00:25 Kyiv (US :24): нічого (JS: Solidity/старі) ; інвайтів 0
 - 2026-12-03 00:33 Kyiv (scan :32): нічого — Linktree storefront 2128252828365084279 ($5–20/h, не код) і Instagram carousels skip; Dan 49 заявок; інвайтів 0
+- 2026-12-03 00:40 Kyiv (US :39): нічого нового; інвайтів 0
