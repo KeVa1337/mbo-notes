@@ -763,3 +763,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 18:25 Kyiv (US :24): нічого — Squarespace Nigeria (не verified), GoDaddy redesign+SEO skip; інвайтів 0
 - 2026-12-02 18:33 Kyiv (scan :32): нічого нового — Career website вже 50+; Responsive Design старі; інвайтів 0
 - 2026-12-02 18:40 Kyiv (US :39): нічого — QA tester Ukraine (не веб-розробка, 'post is a test'), Shopify CRO/менеджер skip; інвайтів 0
+- 2026-12-02 18:48 Kyiv (main :47): нічого нового — Front-End/Squarespace старі; 6 заявок не переглянуті, інвайтів 0
