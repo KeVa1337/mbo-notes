@@ -802,3 +802,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 22:56 Kyiv (US :54): нічого нового (CSS: AI-автоматизація Shopify skip); WP-Elementor 2128228518266275008 вже 17 заявок; інвайтів 0
 - 2026-12-02 22:58 Kyiv: SUBMITTED 2128228518266275008 WP-Elementor update — $100 milestone, 7 Connects, без бусту, портфоліо WP; proposal 2128232235207770113
 - 2026-12-02 23:06 Kyiv (на запит): ALERTED 2128231486550955639 Simple 3-Page Website ($500 fixed, <5 заявок, новий US verified, 9 Connects); інвайтів 0, переглядів 0
+- 2026-12-02 23:02 Kyiv: SUBMITTED 2128231486550955639 Simple 3-Page Website — $500 milestone, 9 Connects, без бусту, портфоліо 2126056806560780288; proposal 2128233183989596161
