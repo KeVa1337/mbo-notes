@@ -761,3 +761,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 18:11 Kyiv (US :09): нічого — Website Designer UK $150 (лише дизайн, hire rate 44%) skip; інвайтів 0
 - 2026-12-02 18:18 Kyiv (scan :17): нічого нового — Elementor старі/ферми; інвайтів 0
 - 2026-12-02 18:25 Kyiv (US :24): нічого — Squarespace Nigeria (не verified), GoDaddy redesign+SEO skip; інвайтів 0
+- 2026-12-02 18:33 Kyiv (scan :32): нічого нового — Career website вже 50+; Responsive Design старі; інвайтів 0
