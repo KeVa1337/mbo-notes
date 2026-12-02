@@ -751,3 +751,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 16:56 Kyiv (US :54): нічого — Landing Page: копірайтер sales page (не наш профіль), решта старі/GHL; інвайтів 0
 - 2026-12-02 17:03 Kyiv (scan :02): нічого — Squarespace Wonda Finance 3 стор. $70 (<5 заявок, але клієнт-ферма 33 вакансії/$351) skip; iPad web app eye clinic $1200 (20–50, не наш профіль) skip; інвайтів 0
 - 2026-12-02 17:11 Kyiv (US :09): alerted — 2128143888072891345 WP audit/bugs/redesign (клієнт Kyiv TZ, 5.0, 64%, $561, <5 заявок, 13 Connects); інвайтів 0
+- 2026-12-02 17:18 Kyiv (scan :17): alerted — 2128142211857101076 Career website (Україна, новий verified, 10–15, 10 Connects); WP audit Daria вже 20–50; інвайтів 0
