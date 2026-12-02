@@ -741,3 +741,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 15:18 Kyiv (scan :17): нічого — нова WP+WooCommerce редизайн $50 Malaysia (skip WooCommerce); Responsive Design: Wix/дизайн/старі; інвайтів 0
 - 2026-12-02 15:33 Kyiv (scan :32): нічого — WP: Irish manufacturer support (22 заявки, WooCommerce/PHP/плагіни — skip), WP agency hosting (skip); інвайтів 0
 - 2026-12-02 15:49 Kyiv (main :47): нічого для алерту — Unbounce 16 LP desktop/tablet (2128122884939778102, <5 заявок, клієнт 4.94/$10k, 20 Connects, але просить досвід саме в Unbounce — згадано в чаті без push); Hungary 'Dear Viktor' (адресно іншому, skip); Squarespace/Landing — старі/GHL; 6 заявок не переглянуті, інвайтів 0
+- 2026-12-02 16:04 Kyiv (scan :02): alerted — 2128124879935355634 Squarespace education consultancy UK (15–20, 13 Connects, клієнт 1 найм 100%/5.0, $21 витрат); skip Shopify Epica (Magento/PHP, 21), Viktor-адресна; інвайтів 0
