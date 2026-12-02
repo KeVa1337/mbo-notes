@@ -788,3 +788,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 21:33 Kyiv (scan :32): нічого — Shopify App Developer 2128204838756123282 (розробка аппу, 35 заявок) і Full Stack PA з AI-ботами 2128201455350187200 skip; інвайтів 0
 - 2026-12-02 21:41 Kyiv (US :39): ALERTED 2128211633580529271 WP Real Estate landing ($100 fixed, <5 заявок, клієнт 5.0/100% hire, $10.3k/251 найм ≈$41 — не ферма, але багато дрібних маркетингових задач); інвайтів 0
 - 2026-12-02 21:49 Kyiv (main :47): нічого нового; Real Estate 2128211633580529271 вже 20–50 заявок, чернетка заявки чекає підтвердження Богдана (Dispute/файли/буст); переглядів заявок 0, інвайтів 0
+- 2026-12-02 21:52 Kyiv: SUBMITTED 2128211633580529271 Real Estate WP landing — $100 by milestone, boost 12, 14 Connects, portfolio WP 2127204210811662336, proposal 2128214918434037761 (кавер Богдана, переклад)
