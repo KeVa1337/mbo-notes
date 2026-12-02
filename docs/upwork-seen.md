@@ -721,3 +721,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 01:55 Kyiv (scan :54): Shopify Car Flag City store setup $300 (2127908178744839430, Canada 4.98, 25 хв, 23 заявки) — не проходить нічне правило (>20 заявок, Shopify без досвіду); інвайтів 0.
 - 2026-12-02 02:03 Kyiv (scan :02): нічого нового, інвайтів 0.
 - 2026-12-02 02:10 Kyiv (scan :09): нічого нового, інвайтів 0.
+- 2026-12-02 02:18 Kyiv (scan :17): нічого класного (Yoga WP migration $20 Expert+WooCommerce — ні), інвайтів 0.
