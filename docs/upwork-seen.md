@@ -808,3 +808,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 23:11 Kyiv (US :09): нічого нового (Shopify: Meta Ads/VA/shipping skip); 3-Page Website вже 50+ заявок, Squarespace multi-author 20–50; інвайтів 0
 - 2026-12-02 23:18 Kyiv (scan :17): нічого нового (Elementor: старі/ферми); WP-Elementor уже 35 заявок; інвайтів 0
 - 2026-12-02 23:26 Kyiv (US :24): нічого нового (HTML: усе бачене); інвайтів 0
+- 2026-12-02 23:33 Kyiv (scan :32): нічого нового (Squarespace: усе бачене); multi-author 30 заявок; інвайтів 0
