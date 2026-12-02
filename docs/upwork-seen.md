@@ -776,3 +776,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 20:03 Kyiv (scan :02): нічого — Elementor: 'partner' реклама фрилансера, Nigeria WP generic (PHP/Woo) skip; інвайтів 0
 - 2026-12-02 20:10 Kyiv (US :09): нічого — Shopify updates US (66 заявок) skip; інвайтів 0
 - 2026-12-02 20:19 Kyiv (scan :17): нічого нового; Martinique junior (наша заявка) — клієнт запросив 6 на співбесіду, нас поки ні; інвайтів 0
+- 2026-12-02 20:25 Kyiv (US :24): нічого — Miamicafe Square (Ireland, не verified) skip; інвайтів 0
