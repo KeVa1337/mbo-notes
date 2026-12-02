@@ -766,3 +766,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 18:48 Kyiv (main :47): нічого нового — Front-End/Squarespace старі; 6 заявок не переглянуті, інвайтів 0
 - 2026-12-02 18:55 Kyiv (US :54): нічого — CSS: US-only bench skip; інвайтів 0
 - 2026-12-02 19:03 Kyiv (scan :02): нічого нового; інвайтів 0
+- 2026-12-02 19:11 Kyiv (US :09): нічого — Landing Page: Figma CRO дизайнер (лише дизайн, 20–50) skip; інвайтів 0
