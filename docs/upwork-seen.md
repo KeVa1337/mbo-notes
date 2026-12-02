@@ -798,3 +798,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 22:41 Kyiv (US :39): нічого нового (Website Customization: старі/Wix/WooCommerce/ферми); інвайтів 0
 - 2026-12-02 22:49 Kyiv (main :47): ALERTED 2128229418726308594 Squarespace 7.1 multi-author (hourly, <5 заявок, клієнт US 1 найм/$300/100%, 18 Connects, screening про досвід); Real Estate — найнято іншого; інвайтів 0, переглядів 0
 - 2026-12-02 22:55 Kyiv: SUBMITTED 2128229418726308594 Squarespace multi-author — $20/h, 18 Connects, без бусту (недоступний: JSS), портфоліо SQ 2127196489619935232+2127199917408841728, screening чесно; proposal 2128231089261076481
+- 2026-12-02 23:00 Kyiv (на запит): ALERTED 2128228518266275008 WP-Elementor update ($100 fixed, ~16 заявок, 15 хв, новий US verified, 7 Connects); інвайтів 0, переглядів 0
