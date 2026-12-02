@@ -746,3 +746,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 16:18 Kyiv (scan :17): нічого — Shopify theme UK $5 (4 заявки, клієнт-ферма 54 вакансії/$712) skip; furniture Albania не verified skip; інвайтів 0
 - 2026-12-02 16:25 Kyiv (US :24): нічого — JavaScript: AI/desktop/full-stack; інвайтів 0
 - 2026-12-02 16:33 Kyiv (scan :32): нічого — Webflow: Circle+Webflow (вже найнято), решта старі/SEO; інвайтів 0
+- 2026-12-02 16:41 Kyiv (US :39): нічого — handbag store Italy $80 (новий клієнт, повний магазин за $80, просить e-commerce приклади, 16 інвайтів) skip; Oman не verified; CSS: старі/ферма; інвайтів 0
