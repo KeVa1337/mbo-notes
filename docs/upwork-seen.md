@@ -816,3 +816,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 23:49 Kyiv (main :47): нічого — Squarespace nonprofit audit 2128243110122205460 (умовний, аудит/UX, expert) skip; Canva-вакансію клієнт перейменував (Health & Wellness coaching), 13 заявок; 6 заявок сьогодні не переглянуті; інвайтів 0
 - 2026-12-02 23:56 Kyiv (US :54): ALERTED 2128245202475921684 WP updates + login emails spam (hourly, 7 заявок, NZ Dan 5.0/100%/$6.5k, 14 Connects); skip PHP update 2128244339037667986 (бекенд)
 - 2026-12-02 23:58 Kyiv: SUBMITTED 2128245202475921684 WP updates + email spam (Dan NZ) — $20/h, 14 Connects, без бусту, портфоліо WP; proposal 2128247177276788737
+- 2026-12-03 00:04 Kyiv (scan :02): нічого — WP migration 5 сайтів $50 2128247486896374418 (сисадмін, expert) skip; Dan WP updates вже 34 заявки; інвайтів 0
