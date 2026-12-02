@@ -783,3 +783,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 20:55 Kyiv (US :54): нічого нового; інвайтів 0
 - 2026-12-02 21:03 Kyiv (scan :02): нічого нового; інвайтів 0
 - 2026-12-02 21:10 Kyiv (US :09): нічого нового; інвайтів 0
+- 2026-12-02 21:18 Kyiv (scan :17): нічого — Doris Rueggeberg (адресна вакансія 'as discussed') skip; інвайтів 0
