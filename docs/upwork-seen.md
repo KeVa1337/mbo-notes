@@ -823,3 +823,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 00:33 Kyiv (scan :32): нічого — Linktree storefront 2128252828365084279 ($5–20/h, не код) і Instagram carousels skip; Dan 49 заявок; інвайтів 0
 - 2026-12-03 00:40 Kyiv (US :39): нічого нового; інвайтів 0
 - 2026-12-03 00:49 Kyiv (main :47): нічого нового; 7 заявок за сьогодні — жодна не переглянута; інвайтів 0
+- 2026-12-03 00:56 Kyiv (US :54): ALERTED 2128259678868713748 Shopify holiday audit ($15–30/h, 3–5 год, 9 заявок, новий US verified, 9 Connects); skip AI full-stack 2128213940053464695
