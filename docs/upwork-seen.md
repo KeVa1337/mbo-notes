@@ -793,3 +793,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 22:04 Kyiv (scan :02): нічого нового (Front-End Development: старі/senior/German/Python) ; інвайтів 0
 - 2026-12-02 22:11 Kyiv (US :09): нічого нового (Squarespace: старі/ферми/маркетинг); Real Estate — клієнт уже запросив 1 на інтерв'ю (не нас); інвайтів 0
 - 2026-12-02 22:19 Kyiv (scan :17): нічого нового (Elementor: старі, ферми $10–25, WooCommerce, senior US) ; інвайтів 0
+- 2026-12-02 22:25 Kyiv (US :24): нічого — HTML: Shopify shipping 2128218267997756369 (не фронт, 35 заявок), 'Side Income' 2128172343755670720 (схоже на скам/оренду акаунта) skip; інвайтів 0
