@@ -813,3 +813,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 23:38 Kyiv: SUBMITTED 2128239702603690583 Park Seven — $20/h, у кавері Phase1 $250 / Phase2 $550, WordPress, 18 Connects, без бусту; proposal 2128242239147098113
 - 2026-12-02 23:42 Kyiv (US :39): ALERTED 2128242238012504818 Canva landing + payment ($100 fixed, 0 заявок, 2 хв, US FL 1 найм/$100/100%, 13 Connects); Park Seven вже 49 заявок; інвайтів 0
 - 2026-12-02 23:43 Kyiv: SUBMITTED 2128242238012504818 Canva landing + payment — $100 milestone, 13 Connects, без бусту; proposal 2128243419989905409
+- 2026-12-02 23:49 Kyiv (main :47): нічого — Squarespace nonprofit audit 2128243110122205460 (умовний, аудит/UX, expert) skip; Canva-вакансію клієнт перейменував (Health & Wellness coaching), 13 заявок; 6 заявок сьогодні не переглянуті; інвайтів 0
