@@ -747,3 +747,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 16:25 Kyiv (US :24): нічого — JavaScript: AI/desktop/full-stack; інвайтів 0
 - 2026-12-02 16:33 Kyiv (scan :32): нічого — Webflow: Circle+Webflow (вже найнято), решта старі/SEO; інвайтів 0
 - 2026-12-02 16:41 Kyiv (US :39): нічого — handbag store Italy $80 (новий клієнт, повний магазин за $80, просить e-commerce приклади, 16 інвайтів) skip; Oman не verified; CSS: старі/ферма; інвайтів 0
+- 2026-12-02 16:49 Kyiv (main :47): нічого — WP science news Stripe/paywall (бекенд) skip; Elementor/Front-End: старі/ферми; Squarespace education вже 31 заявка; 6 заявок не переглянуті, інвайтів 0
