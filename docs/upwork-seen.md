@@ -809,3 +809,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 23:18 Kyiv (scan :17): нічого нового (Elementor: старі/ферми); WP-Elementor уже 35 заявок; інвайтів 0
 - 2026-12-02 23:26 Kyiv (US :24): нічого нового (HTML: усе бачене); інвайтів 0
 - 2026-12-02 23:33 Kyiv (scan :32): нічого нового (Squarespace: усе бачене); multi-author 30 заявок; інвайтів 0
+- 2026-12-02 23:40 Kyiv (на запит): ALERTED 2128239702603690583 Park Seven luxury realty website (hourly, 22 заявки, 10 хв, US 50% hire $120, 18 Connects, PARKSEVEN); skip Wix bakery 2128238190677569812, Next.js courier 2128237070513189140 (full-stack), AI designer $4–5/h
