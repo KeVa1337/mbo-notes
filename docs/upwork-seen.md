@@ -754,3 +754,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 17:18 Kyiv (scan :17): alerted — 2128142211857101076 Career website (Україна, новий verified, 10–15, 10 Connects); WP audit Daria вже 20–50; інвайтів 0
 - 2026-12-02 17:25 Kyiv (US :24): нічого нового — Career website вже 20–50; Shopify: Mailchimp/Python/ads skip; інвайтів 0
 - 2026-12-02 17:33 Kyiv (scan :32): нічого нового — Squarespace: ферми/старі; інвайтів 0
+- 2026-12-02 17:40 Kyiv (US :39): нічого нового — Webflow старі; інвайтів 0
