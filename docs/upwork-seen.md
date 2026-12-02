@@ -755,3 +755,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 17:25 Kyiv (US :24): нічого нового — Career website вже 20–50; Shopify: Mailchimp/Python/ads skip; інвайтів 0
 - 2026-12-02 17:33 Kyiv (scan :32): нічого нового — Squarespace: ферми/старі; інвайтів 0
 - 2026-12-02 17:40 Kyiv (US :39): нічого нового — Webflow старі; інвайтів 0
+- 2026-12-02 17:49 Kyiv (main :47): нічого нового — Website Customization/CSS старі/ферми; 6 заявок не переглянуті, інвайтів 0
