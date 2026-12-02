@@ -739,3 +739,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 14:48 Kyiv (scan :47): нічого нового — Wix (skip), Shopify swiper $5 без історії клієнта, WP $10 з 20–50 пропозиціями; 6 пропозицій не переглянуті, інвайтів 0
 - 2026-12-02 15:03 Kyiv (scan :02): нічого — Front-End Development: старі/німецькомовні/бекенд; інвайтів 0
 - 2026-12-02 15:18 Kyiv (scan :17): нічого — нова WP+WooCommerce редизайн $50 Malaysia (skip WooCommerce); Responsive Design: Wix/дизайн/старі; інвайтів 0
+- 2026-12-02 15:33 Kyiv (scan :32): нічого — WP: Irish manufacturer support (22 заявки, WooCommerce/PHP/плагіни — skip), WP agency hosting (skip); інвайтів 0
