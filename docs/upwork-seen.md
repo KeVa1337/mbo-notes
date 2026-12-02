@@ -812,3 +812,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 23:40 Kyiv (на запит): ALERTED 2128239702603690583 Park Seven luxury realty website (hourly, 22 заявки, 10 хв, US 50% hire $120, 18 Connects, PARKSEVEN); skip Wix bakery 2128238190677569812, Next.js courier 2128237070513189140 (full-stack), AI designer $4–5/h
 - 2026-12-02 23:38 Kyiv: SUBMITTED 2128239702603690583 Park Seven — $20/h, у кавері Phase1 $250 / Phase2 $550, WordPress, 18 Connects, без бусту; proposal 2128242239147098113
 - 2026-12-02 23:42 Kyiv (US :39): ALERTED 2128242238012504818 Canva landing + payment ($100 fixed, 0 заявок, 2 хв, US FL 1 найм/$100/100%, 13 Connects); Park Seven вже 49 заявок; інвайтів 0
+- 2026-12-02 23:43 Kyiv: SUBMITTED 2128242238012504818 Canva landing + payment — $100 milestone, 13 Connects, без бусту; proposal 2128243419989905409
