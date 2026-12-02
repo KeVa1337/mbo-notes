@@ -722,3 +722,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 02:03 Kyiv (scan :02): нічого нового, інвайтів 0.
 - 2026-12-02 02:10 Kyiv (scan :09): нічого нового, інвайтів 0.
 - 2026-12-02 02:18 Kyiv (scan :17): нічого класного (Yoga WP migration $20 Expert+WooCommerce — ні), інвайтів 0.
+- 2026-12-02 02:25 Kyiv (scan :24): нічого нового, інвайтів 0.
