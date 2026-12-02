@@ -744,3 +744,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 16:04 Kyiv (scan :02): alerted — 2128124879935355634 Squarespace education consultancy UK (15–20, 13 Connects, клієнт 1 найм 100%/5.0, $21 витрат); skip Shopify Epica (Magento/PHP, 21), Viktor-адресна; інвайтів 0
 - 2026-12-02 16:11 Kyiv (US :09): нічого нового — Squarespace education вже 25 заявок; WP+Elementor Nigeria (19 заявок, клієнт-ферма 19 вакансій/$159) skip; інвайтів 0
 - 2026-12-02 16:18 Kyiv (scan :17): нічого — Shopify theme UK $5 (4 заявки, клієнт-ферма 54 вакансії/$712) skip; furniture Albania не verified skip; інвайтів 0
+- 2026-12-02 16:25 Kyiv (US :24): нічого — JavaScript: AI/desktop/full-stack; інвайтів 0
