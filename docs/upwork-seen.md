@@ -765,3 +765,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 18:40 Kyiv (US :39): нічого — QA tester Ukraine (не веб-розробка, 'post is a test'), Shopify CRO/менеджер skip; інвайтів 0
 - 2026-12-02 18:48 Kyiv (main :47): нічого нового — Front-End/Squarespace старі; 6 заявок не переглянуті, інвайтів 0
 - 2026-12-02 18:55 Kyiv (US :54): нічого — CSS: US-only bench skip; інвайтів 0
+- 2026-12-02 19:03 Kyiv (scan :02): нічого нового; інвайтів 0
