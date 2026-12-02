@@ -805,3 +805,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-02 23:02 Kyiv: SUBMITTED 2128231486550955639 Simple 3-Page Website — $500 milestone, 9 Connects, без бусту, портфоліо 2126056806560780288; proposal 2128233183989596161
 - 2026-12-02 23:06 Kyiv (на запит): нічого нового (Responsive Design: старі/Wix/дизайн); 4 заявки не переглянуті; інвайтів 0
 - 2026-12-02 23:04 Kyiv (scan :02): нічого нового (Front-End Development: старі); інвайтів 0
+- 2026-12-02 23:11 Kyiv (US :09): нічого нового (Shopify: Meta Ads/VA/shipping skip); 3-Page Website вже 50+ заявок, Squarespace multi-author 20–50; інвайтів 0
