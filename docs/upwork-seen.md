@@ -912,3 +912,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 22:40 Kyiv (US :39): нічого — WP Expert + Technical SEO 2128586544597685879 пропущено (PHP/SEO, Expert, рейтинг клієнта 4.46); Shopify — VA/SEO/сапорт, не фронтенд; інвайтів 0
 - 2026-12-03 22:48 Kyiv (main :47): нічого — WP Expert/SEO вже 50+; Front-End/Landing Page — старі або не фронтенд (IoT, копірайт, GHL, Circle.so); заявки 44, жодну не переглянуто; інвайтів 0
 - 2026-12-03 22:49 Kyiv (watch): Quick Squarespace Update 2128563388308107540 — клієнт найняв іншого (totalHired=1); нашу заявку 2128566402574946305 не переглянуто; стеження припинено
+- 2026-12-03 22:55 Kyiv (US :54): нічого — Squarespace: нових свіжих немає (Wix wedding 46 заявок, решта старі/20+); інвайтів 0
