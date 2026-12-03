@@ -906,3 +906,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 21:57 Kyiv (US :54): ALERTED 2128577128076259604 WP Elementor page add (US TX Lauren 5.0/7 наймів/$1.3k, $50 fixed, 15–20, 6 хв, 11 Connects, треба сьогодні); Squarespace Update: 1 на інтерв'ю (не ми); інвайтів 0
 - 2026-12-03 22:04 Kyiv (scan :02): WP Elementor page (alerted 21:57) — клієнтка вже зробила офер іншому, 35 заявок за 14 хв → не подаємось; Squarespace Update без змін (1 інтерв'ю, не ми); нових вакансій немає; інвайтів 0
 - 2026-12-03 22:11 Kyiv (US :09): нічого — нових немає; WP Elementor page — найнято іншого; Squarespace Update без змін; інвайтів 0
+- 2026-12-03 22:18 Kyiv (scan :17): нічого — Shopify Product Page Edits 2128581972890991346 пропущено (потрібен Meta Ads, бажані JSS90/$10k+/пенджабі); Squarespace Update без змін (1 інтерв'ю, 0 найму); інвайтів 0
