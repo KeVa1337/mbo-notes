@@ -866,3 +866,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 17:04 Kyiv (scan :02): нічого — Elementor web designer $5–10/h (Nate, MA, 68% hire; бажано Americas, ставки ~$9) skip; інвайтів 0
 - 2026-12-03 17:11 Kyiv (US :09): нічого нового; Robotics: клієнт запросив 2 на інтерв'ю (не нас, заявку не переглянуто); інвайтів 0
 - 2026-12-03 17:20 Kyiv (scan :17): NOTED 2128507572403270231 WP+front-end vacation rental villa (EGY, 0 заявок, $12–24/h; ідеальний збіг, АЛЕ 5 вакансій/0 наймів — правило hire rate) — сказав Богдану без push; Peakform agency FR (рекрутинг у мережу) skip; інвайтів 0
+- 2026-12-03 17:26 Kyiv (US :24): нічого нового; Robotics: 14 запрошено на інтерв'ю, наша заявка не переглянута; інвайтів 0
