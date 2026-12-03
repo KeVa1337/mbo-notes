@@ -873,3 +873,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 17:56 Kyiv (US :54): нічого — все вже бачене (WP EN+CN, Peakform 50+, Circle, GHL); Webflow landing тепер 20–50; інвайтів 0
 - 2026-12-03 18:04 Kyiv (scan :02): нічого — все вже бачене (Responsive Design: Shopify listing $10, UI/UX, Wix — skip); інвайтів 0
 - 2026-12-03 18:11 Kyiv (US :09): нічого — most_recent без нових; Website Customization: все старе (ферма 713 вакансій, Craft CMS, Woo, Wix) skip; інвайтів 0
+- 2026-12-03 18:20 Kyiv (scan :17): ALERTED 2128523003709752512 Framer template restaurant site + domain (SWE, $300, <5, 4.89★, hire rate 45% — виняток: справжній постійний клієнт); Shopify dev today (1688 вакансій, ферма), CRO designer full-time skip; інвайтів 0
