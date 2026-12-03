@@ -868,3 +868,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 17:20 Kyiv (scan :17): NOTED 2128507572403270231 WP+front-end vacation rental villa (EGY, 0 заявок, $12–24/h; ідеальний збіг, АЛЕ 5 вакансій/0 наймів — правило hire rate) — сказав Богдану без push; Peakform agency FR (рекрутинг у мережу) skip; інвайтів 0
 - 2026-12-03 17:26 Kyiv (US :24): нічого нового; Robotics: 14 запрошено на інтерв'ю, наша заявка не переглянута; інвайтів 0
 - 2026-12-03 17:35 Kyiv (scan :32): ALERTED 2128511767051896000 Webflow landing home remodeler $400 (3 заявки, US 4.69, 100% hire; ризик: Webflow без досвіду, бажані інші країни); інвайтів 0
+- 2026-12-03 17:41 Kyiv (US :39): нічого — WP business site $5 IND (дешево, Woo/PHP), Three.js 3D scene $1000 (expert 3D) skip; Robotics: 18 на інтерв'ю; інвайтів 0
