@@ -933,3 +933,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 01:10 Kyiv (US :09): ALERTED WordPress rebrand law firm 2128624647931823296 ($300, 16 заявок, AU 4.96/52%, 14 Connects, бажано JSS90/$10k+); інвайтів 0
 - 2026-12-04 01:18 Kyiv (scan :17): нічого — Landing Page: Kajabi/GHL/копірайт, не фронтенд; інвайтів 0
 - 2026-12-04 01:25 Kyiv (US :24): нічого нового (most_recent + Squarespace: старі/20+); інвайтів 0
+- 2026-12-04 01:33 Kyiv (scan :32): нічого нового (most_recent + Webflow: старі/SEO); інвайтів 0
