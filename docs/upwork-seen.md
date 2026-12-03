@@ -875,3 +875,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 18:11 Kyiv (US :09): нічого — most_recent без нових; Website Customization: все старе (ферма 713 вакансій, Craft CMS, Woo, Wix) skip; інвайтів 0
 - 2026-12-03 18:20 Kyiv (scan :17): ALERTED 2128523003709752512 Framer template restaurant site + domain (SWE, $300, <5, 4.89★, hire rate 45% — виняток: справжній постійний клієнт); Shopify dev today (1688 вакансій, ферма), CRO designer full-time skip; інвайтів 0
 - 2026-12-03 18:26 Kyiv (US :24): нічого нового — Framer (alerted) вже 10–15 заявок за 11 хв; React SaaS hero $5 UK (21, дешево/тестове) skip; JS: AI/3D/крипто skip; інвайтів 0
+- 2026-12-03 18:34 Kyiv (scan :32): нічого — New Squarespace site US (оплата НЕ верифікована, текст адресований іншому фрилансеру) skip; WP: $5 IND, домен-трансфер $10, тема PHP skip; Framer вже 20–50 за 20 хв; інвайтів 0
