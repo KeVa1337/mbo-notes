@@ -924,3 +924,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 00:04 Kyiv (scan :02): ALERTED WordPress Website Upgrades as Needed 2128609732229913553 ($12–24/год, 15 заявок, AU 4.97/$34k/73%, 20 Connects); Water Restoration Squarespace — найнято іншого; інвайтів 0
 - 2026-12-04 00:10 Kyiv (US :09): нічого нового (most_recent + Squarespace: старі/20+); інвайтів 0
 - 2026-12-04 00:18 Kyiv (scan :17): нічого нового (most_recent + Front-End Development: старі/не фронтенд); інвайтів 0
+- 2026-12-04 00:25 Kyiv (US :24): нічого — Dynamics 365 + Shopify агенція 2128615329897102066 пропущено (агенція, ERP/AI, Expert); інвайтів 0
