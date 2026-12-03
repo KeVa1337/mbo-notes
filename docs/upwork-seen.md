@@ -922,3 +922,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 23:48 Kyiv (main :47): ALERTED Shopify Kalles 5 build 2128592697812714688 ($300, 21 заявка, новий клієнт CA verified, 9 Connects); Shopify Stiletto tech issues 2128604914483968754 пропущено (Expert, PageSpeed/SEO/PHP); Water Restoration вже 20–50, 3 на інтерв'ю; заявки 44 — без переглядів; інвайтів 0
 - 2026-12-03 23:55 Kyiv (US :54): нічого — Landing Page: копірайт/дизайн/GHL, не фронтенд; інвайтів 0
 - 2026-12-04 00:04 Kyiv (scan :02): ALERTED WordPress Website Upgrades as Needed 2128609732229913553 ($12–24/год, 15 заявок, AU 4.97/$34k/73%, 20 Connects); Water Restoration Squarespace — найнято іншого; інвайтів 0
+- 2026-12-04 00:10 Kyiv (US :09): нічого нового (most_recent + Squarespace: старі/20+); інвайтів 0
