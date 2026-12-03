@@ -835,3 +835,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 02:03 Kyiv (scan :02): нічого — pricing brochure (дизайн) skip; інвайтів 0
 - 2026-12-03 02:11 Kyiv (US :09): нічого нового; інвайтів 0
 - 2026-12-03 02:19 Kyiv (scan :17): нічого нового; інвайтів 0
+- 2026-12-03 02:26 Kyiv (US :24): нічого — Premium redesign + brand direction 2128282034822953714 (дизайн/лого/Three.js), Full-stack WP + math assessments 2128281178155648192 (бекенд), WP tech audit (59 заявок) skip; інвайтів 0
