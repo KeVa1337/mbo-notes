@@ -898,3 +898,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 21:05 Kyiv (scan :02): ALERTED 2128563388308107540 Quick Squarespace Update Today (US, новий verified, <5, $12–24/h, 8 Connects, треба сьогодні); Elementor — старе; інвайтів 0
 - 2026-12-03 21:12 Kyiv: SUBMITTED 2128563388308107540 Quick Squarespace Update Today — $20/год, без бусту, 8 Connects (баланс ~35), кавер Богдана (перекладено), відповіді на screening погоджені, proposal 2128566402574946305
 - 2026-12-03 21:11 Kyiv (US :09): нічого — HTML email signature Outlook (26, expert, email-верстка) skip; Squarespace Update: 5–10 заявок, наша не переглянута; інвайтів 0
+- 2026-12-03 21:20 Kyiv (scan :17): нічого нового; Squarespace Update — 15–20 заявок, клієнт ще нікого не запросив/не найняв, нових кімнат немає; інвайтів 0
