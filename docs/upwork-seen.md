@@ -896,3 +896,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 20:50 Kyiv (scan :47): нічого — Wix redesign $300 (Wix) skip, sharemates app UI (дизайн/апп) skip; Front-End — старе; заявки: 0 переглянуто; інвайтів 0
 - 2026-12-03 20:56 Kyiv (US :54): нічого — нових немає (most_recent, Webflow — все бачене); інвайтів 0
 - 2026-12-03 21:05 Kyiv (scan :02): ALERTED 2128563388308107540 Quick Squarespace Update Today (US, новий verified, <5, $12–24/h, 8 Connects, треба сьогодні); Elementor — старе; інвайтів 0
+- 2026-12-03 21:12 Kyiv: SUBMITTED 2128563388308107540 Quick Squarespace Update Today — $20/год, без бусту, 8 Connects (баланс ~35), кавер Богдана (перекладено), відповіді на screening погоджені, proposal 2128566402574946305
