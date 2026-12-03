@@ -871,3 +871,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 17:41 Kyiv (US :39): нічого — WP business site $5 IND (дешево, Woo/PHP), Three.js 3D scene $1000 (expert 3D) skip; Robotics: 18 на інтерв'ю; інвайтів 0
 - 2026-12-03 17:50 Kyiv (scan :47): нічого нового — Woo→Shopify migration $2800 DE (Woo, expert), artist site FR (50+) skip; Vacation villa вже 20–50; заявки: 0 переглянуто; інвайтів 0
 - 2026-12-03 17:56 Kyiv (US :54): нічого — все вже бачене (WP EN+CN, Peakform 50+, Circle, GHL); Webflow landing тепер 20–50; інвайтів 0
+- 2026-12-03 18:04 Kyiv (scan :02): нічого — все вже бачене (Responsive Design: Shopify listing $10, UI/UX, Wix — skip); інвайтів 0
