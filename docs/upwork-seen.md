@@ -833,3 +833,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 01:49 Kyiv (main :47): нічого — product image creation, UI/UX designer, WP+AWS audit (senior) skip; заявки не переглянуті; інвайтів 0
 - 2026-12-03 01:56 Kyiv (US :54): нічого нового; інвайтів 0
 - 2026-12-03 02:03 Kyiv (scan :02): нічого — pricing brochure (дизайн) skip; інвайтів 0
+- 2026-12-03 02:11 Kyiv (US :09): нічого нового; інвайтів 0
