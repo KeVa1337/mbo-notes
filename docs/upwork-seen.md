@@ -851,3 +851,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 14:20 Kyiv (scan :17): нічого нового — Responsive/Elementor: усе старе/бачене; інвайтів 0
 - 2026-12-03 14:50 Kyiv (scan :47): нічого — WP fixes $70 USA (ферма ~$18/найм, 20–50, PHP), NanoChemical OpenCart PHP, SEO-копірайт FR skip; заявки: 0 переглянуто; інвайтів 0
 - 2026-12-03 15:04 Kyiv (scan :02): нічого — HTML5 padel game (41 заявка, геймдев), ambulance coding (не веб) skip; інвайтів 0
+- 2026-12-03 15:20 Kyiv (scan :17): нічого нового — Squarespace/Website Customization: старі, ферма $10 (713 вакансій); інвайтів 0
