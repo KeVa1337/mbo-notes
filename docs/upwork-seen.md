@@ -848,3 +848,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 12:50 Kyiv (scan :47): нічого нового — Fix 2 Claude-AI sites $15 CHE 4.21 (дешево) skip; Insa WP+shop вже 24 заявки; Squarespace 5-page — найнято; заявки: 0 переглянуто; інвайтів 0
 - 2026-12-03 13:20 Kyiv (scan :17): нічого — domain/email setup TUR (не фронтенд), Shopify listing/ads skip; Charlie CRO вже 27 заявок, Insa 26; інвайтів 0
 - 2026-12-03 13:50 Kyiv (scan :47): нічого — Website Designer $10 USA (ферма 273 вакансії), WP theme update PHP (26), WP designer PAK $500 (новий без історії, дизайн) skip; заявки: 0 переглянуто; інвайтів 0
+- 2026-12-03 14:20 Kyiv (scan :17): нічого нового — Responsive/Elementor: усе старе/бачене; інвайтів 0
