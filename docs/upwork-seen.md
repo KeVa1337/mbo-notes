@@ -864,3 +864,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 16:50 Kyiv (scan :47): нічого — WP EN+Chinese site $500 CHE (hire rate 40%, багато відкритих однакових вакансій, лого+китайська) skip; Senior Brand & Web Designer (бренд-дизайн), WP plugin audit PHP skip; заявки: 0 переглянуто; інвайтів 0
 - 2026-12-03 16:56 Kyiv (US :54): нічого — Shopify vintage store redesign $600 (20 заявок, вимагає 2–3 живі Shopify-магазини, JSS 90, native English), Shopify multi-location (35, AI/API), Ecommerce+email AUS (ферма 593) skip; інвайтів 0
 - 2026-12-03 17:04 Kyiv (scan :02): нічого — Elementor web designer $5–10/h (Nate, MA, 68% hire; бажано Americas, ставки ~$9) skip; інвайтів 0
+- 2026-12-03 17:11 Kyiv (US :09): нічого нового; Robotics: клієнт запросив 2 на інтерв'ю (не нас, заявку не переглянуто); інвайтів 0
