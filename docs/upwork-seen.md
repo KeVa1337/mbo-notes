@@ -916,3 +916,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 23:03 Kyiv (scan :02): нічого — нових немає (most_recent + Responsive Design: Wix/дизайн/старі); інвайтів 0
 - 2026-12-03 23:10 Kyiv (US :09): ALERTED B2B WordPress Builder 2128597067259951858 (0 заявок, клієнт 5.0/$94.8k/72%, $8–10/год FT, 21 Connects); інвайтів 0
 - 2026-12-03 23:18 Kyiv (scan :17): нічого — Debutant Singer 2128598001780896020 пропущено (оплата не верифікована, French); Website Developer 2128594670468690519 30 заявок + бекенд + вже офер; інвайтів 0
+- 2026-12-03 23:25 Kyiv (US :24): нічого — Water Restoration Squarespace 2128600020560893559 ($350, 5–10 заявок) пропущено: оплата не верифікована; інвайтів 0
