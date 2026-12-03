@@ -910,3 +910,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 22:25 Kyiv (US :24): нічого — нових немає (most_recent + CSS); інвайтів 0
 - 2026-12-03 22:33 Kyiv (scan :32): нічого — Visual Artists WP/Squarespace 2128581873762764854 вже 50 заявок (пропуск); інвайтів 0
 - 2026-12-03 22:40 Kyiv (US :39): нічого — WP Expert + Technical SEO 2128586544597685879 пропущено (PHP/SEO, Expert, рейтинг клієнта 4.46); Shopify — VA/SEO/сапорт, не фронтенд; інвайтів 0
+- 2026-12-03 22:48 Kyiv (main :47): нічого — WP Expert/SEO вже 50+; Front-End/Landing Page — старі або не фронтенд (IoT, копірайт, GHL, Circle.so); заявки 44, жодну не переглянуто; інвайтів 0
