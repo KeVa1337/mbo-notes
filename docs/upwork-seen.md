@@ -904,3 +904,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 21:41 Kyiv (US :39): нічого нового; Squarespace Update: 18 заявок, клієнт не відкрив жодної (0 opened), конкуренти в середньому 118 робіт/JSS 98%; інвайтів 0
 - 2026-12-03 21:50 Kyiv (scan :47): нічого — WP Developer long-term EGY (агенція набирає пул, PHP, 30+ год/тижд) skip, Wix header fix $25 skip; Squarespace Update 23 заявки, наша не переглянута; заявки: 0 переглянуто з 44; інвайтів 0
 - 2026-12-03 21:57 Kyiv (US :54): ALERTED 2128577128076259604 WP Elementor page add (US TX Lauren 5.0/7 наймів/$1.3k, $50 fixed, 15–20, 6 хв, 11 Connects, треба сьогодні); Squarespace Update: 1 на інтерв'ю (не ми); інвайтів 0
+- 2026-12-03 22:04 Kyiv (scan :02): WP Elementor page (alerted 21:57) — клієнтка вже зробила офер іншому, 35 заявок за 14 хв → не подаємось; Squarespace Update без змін (1 інтерв'ю, не ми); нових вакансій немає; інвайтів 0
