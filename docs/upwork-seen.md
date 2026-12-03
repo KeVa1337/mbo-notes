@@ -909,3 +909,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 22:18 Kyiv (scan :17): нічого — Shopify Product Page Edits 2128581972890991346 пропущено (потрібен Meta Ads, бажані JSS90/$10k+/пенджабі); Squarespace Update без змін (1 інтерв'ю, 0 найму); інвайтів 0
 - 2026-12-03 22:25 Kyiv (US :24): нічого — нових немає (most_recent + CSS); інвайтів 0
 - 2026-12-03 22:33 Kyiv (scan :32): нічого — Visual Artists WP/Squarespace 2128581873762764854 вже 50 заявок (пропуск); інвайтів 0
+- 2026-12-03 22:40 Kyiv (US :39): нічого — WP Expert + Technical SEO 2128586544597685879 пропущено (PHP/SEO, Expert, рейтинг клієнта 4.46); Shopify — VA/SEO/сапорт, не фронтенд; інвайтів 0
