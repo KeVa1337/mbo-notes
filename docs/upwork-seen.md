@@ -885,3 +885,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 19:26 Kyiv (US :24): нічого — WP: fashion assistant (не веб), Manus setup 49, Next.js+SEO $25 (29) skip; інвайтів 0
 - 2026-12-03 19:34 Kyiv (scan :32): нічого — WP fixes $70 US (ферма: 886 наймів/$25k, вже 20–50) skip; Responsive — старе; інвайтів 0
 - 2026-12-03 19:41 Kyiv (US :39): нічого — нових немає (most_recent, Squarespace — все бачене); інвайтів 0
+- 2026-12-03 19:50 Kyiv (scan :47): нічого — нових немає (HTML, Elementor — все бачене); Framer (alerted) вже 50+; заявки: 0 переглянуто; інвайтів 0
