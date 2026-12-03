@@ -894,3 +894,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 20:34 Kyiv (scan :32): нічого — нових немає (most_recent, Squarespace — все бачене); інвайтів 0
 - 2026-12-03 20:41 Kyiv (US :39): нічого — Shopify: SEO/AEO, CRO UK, підтримка клієнтів, D2C порада skip; інвайтів 0
 - 2026-12-03 20:50 Kyiv (scan :47): нічого — Wix redesign $300 (Wix) skip, sharemates app UI (дизайн/апп) skip; Front-End — старе; заявки: 0 переглянуто; інвайтів 0
+- 2026-12-03 20:56 Kyiv (US :54): нічого — нових немає (most_recent, Webflow — все бачене); інвайтів 0
