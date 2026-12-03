@@ -930,3 +930,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 00:48 Kyiv (main :47): нічого нового (most_recent + Responsive Design + HTML: старі/дизайн/Wix); заявки 44 без переглядів; інвайтів 0
 - 2026-12-04 00:55 Kyiv (US :54): нічого — GoHighLevel membership platform 2128619230312231511 пропущено (бекенд/PHP/MySQL, Expert, 32 заявки); інвайтів 0
 - 2026-12-04 01:03 Kyiv (scan :02): нічого — Shopify Store Aesthetic Update 2128617150284411156 пропущено ($8–10/год, бажано Філіппіни, 13 Connects; новий клієнт US verified, 5–10 заявок — лише згадка в чаті); Kalles 5 ще відкрита 15–20; інвайтів 0
+- 2026-12-04 01:10 Kyiv (US :09): ALERTED WordPress rebrand law firm 2128624647931823296 ($300, 16 заявок, AU 4.96/52%, 14 Connects, бажано JSS90/$10k+); інвайтів 0
