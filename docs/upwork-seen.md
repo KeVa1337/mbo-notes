@@ -879,3 +879,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 18:41 Kyiv (US :39): нічого — HTML: Freight TMS (Laravel/бекенд), React hero $5, Shopify ферма, 3D skip; інвайтів 0
 - 2026-12-03 18:50 Kyiv (scan :47): нічого — WP consultation UA $50 (<5, але експерт-консультація Woo/SEO, треба посилання на свій Elementor/Woo сайт, 11 інвайтів) skip; Framer cinematic $40 (експерт, 7 сторінок за $40) skip; Squarespace/Elementor — старе; Framer тепер 20–50; заявки: 0 переглянуто; інвайтів 0
 - 2026-12-03 18:56 Kyiv (US :54): нічого — все бачене; CSS: старе/дизайн/Wix skip; Robotics тепер 50+; інвайтів 0
+- 2026-12-03 19:04 Kyiv (scan :02): нічого — нових немає; Webflow landing вже 44 заявки, WP consult UA вже 20–50; інвайтів 0
