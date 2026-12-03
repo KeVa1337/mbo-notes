@@ -843,3 +843,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 10:20 Kyiv (scan :17): ALERTED 2128387501411381524 Squarespace 7.1 finish 5-page $200 (20–50, ~1 год, AUS 100% hire); інвайтів 0
 - 2026-12-03 10:50 Kyiv (scan :47): нічого нового — Squarespace 5-page вже 50+; WP ongoing $3–5/h AUT (43 заявки, PHP/SEO), n8n лід-форма, WP launch+SEO skip; заявки: 0 переглянуто; інвайтів 0
 - 2026-12-03 11:20 Kyiv (scan :17): нічого — CSS/Elementor: старі, ферми $10–25, fullstack/AI, Squarespace+GHL (31 заявка, інтеграції), digital menu (дизайн) skip; інвайтів 0
+- 2026-12-03 11:50 Kyiv (scan :47): ALERTED 2128422846241927767 Shopify CRO photo prints $50 (4 заявки, NZ 5.0x18, 95% hire); ALERTED 2128423931013607700 WP changes+shop integration (2 заявки, DE 5.0, адресовано «Maha»); заявки: 0 переглянуто; інвайтів 0
