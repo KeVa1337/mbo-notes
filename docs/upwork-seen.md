@@ -840,3 +840,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 02:41 Kyiv (US :39): нічого — FE React/Next.js full-time 2128285860367940338 (hire rate 25%, 22 заявки, вимога 2+ роки TS, погані відгуки) skip; Webflow-пошук нерелевантний; інвайтів 0
 - 2026-12-03 02:50 Kyiv (scan :47): нічого — FE/WP скіли: старі або не фронтенд (GHL blocking, WP+AWS аудит, Clio інтеграція, міграція WP, Next.js courier 47 заявок); заявки: 0 переглянуто; інвайтів 0
 - 2026-12-03 02:56 Kyiv (US :54): нічого — Squarespace-скіл: усе вже бачене/старе (ферми NGA, Wix, аудит-консультант); інвайтів 0
+- 2026-12-03 10:20 Kyiv (scan :17): ALERTED 2128387501411381524 Squarespace 7.1 finish 5-page $200 (20–50, ~1 год, AUS 100% hire); інвайтів 0
