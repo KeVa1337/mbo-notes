@@ -892,3 +892,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 20:20 Kyiv (scan :17): нічого — JS: full-stack/AI/Laravel/країна skip; Website Customization — старе; інвайтів 0
 - 2026-12-03 20:26 Kyiv (US :24): нічого — WP+Shopify AI-assisted full-time (ферма 1688 вакансій, вже найнято) skip; інше старе; vacation villa — клієнт зробив офер іншому; інвайтів 0
 - 2026-12-03 20:34 Kyiv (scan :32): нічого — нових немає (most_recent, Squarespace — все бачене); інвайтів 0
+- 2026-12-03 20:41 Kyiv (US :39): нічого — Shopify: SEO/AEO, CRO UK, підтримка клієнтів, D2C порада skip; інвайтів 0
