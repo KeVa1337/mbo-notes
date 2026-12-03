@@ -934,3 +934,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 01:18 Kyiv (scan :17): нічого — Landing Page: Kajabi/GHL/копірайт, не фронтенд; інвайтів 0
 - 2026-12-04 01:25 Kyiv (US :24): нічого нового (most_recent + Squarespace: старі/20+); інвайтів 0
 - 2026-12-04 01:33 Kyiv (scan :32): нічого нового (most_recent + Webflow: старі/SEO); інвайтів 0
+- 2026-12-04 01:40 Kyiv (US :39): нічого нового (most_recent + HTML: старі/email-хостинг); інвайтів 0
