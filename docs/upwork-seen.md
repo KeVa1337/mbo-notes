@@ -882,3 +882,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 19:04 Kyiv (scan :02): нічого — нових немає; Webflow landing вже 44 заявки, WP consult UA вже 20–50; інвайтів 0
 - 2026-12-03 19:11 Kyiv (US :09): нічого — нових вакансій немає (most_recent і Landing Page — все бачене); інвайтів 0
 - 2026-12-03 19:20 Kyiv (scan :17): нічого — PSD→WP homepage $10 (ферма: 119 наймів/$1.1k) skip; Shopify+AI $10 UK skip; Front-End — старе; інвайтів 0
+- 2026-12-03 19:26 Kyiv (US :24): нічого — WP: fashion assistant (не веб), Manus setup 49, Next.js+SEO $25 (29) skip; інвайтів 0
