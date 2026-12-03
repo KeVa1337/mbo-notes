@@ -929,3 +929,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 00:40 Kyiv (US :39): нічого нового (most_recent + Website Customization: старі); інвайтів 0
 - 2026-12-04 00:48 Kyiv (main :47): нічого нового (most_recent + Responsive Design + HTML: старі/дизайн/Wix); заявки 44 без переглядів; інвайтів 0
 - 2026-12-04 00:55 Kyiv (US :54): нічого — GoHighLevel membership platform 2128619230312231511 пропущено (бекенд/PHP/MySQL, Expert, 32 заявки); інвайтів 0
+- 2026-12-04 01:03 Kyiv (scan :02): нічого — Shopify Store Aesthetic Update 2128617150284411156 пропущено ($8–10/год, бажано Філіппіни, 13 Connects; новий клієнт US verified, 5–10 заявок — лише згадка в чаті); Kalles 5 ще відкрита 15–20; інвайтів 0
