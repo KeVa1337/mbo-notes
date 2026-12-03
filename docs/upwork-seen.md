@@ -861,3 +861,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 16:26 Kyiv (US :24): нічого нового; інвайтів 0
 - 2026-12-03 16:34 Kyiv (scan :32): нічого нового (Webflow — усе старе); інвайтів 0
 - 2026-12-03 16:41 Kyiv (US :39): нічого — WP migration+technical SEO $1000 (SEO, expert), build sites on own CMS IND $100 (20–50) skip; інвайтів 0
+- 2026-12-03 16:50 Kyiv (scan :47): нічого — WP EN+Chinese site $500 CHE (hire rate 40%, багато відкритих однакових вакансій, лого+китайська) skip; Senior Brand & Web Designer (бренд-дизайн), WP plugin audit PHP skip; заявки: 0 переглянуто; інвайтів 0
