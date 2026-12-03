@@ -860,3 +860,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 16:20 Kyiv (scan :17): нічого — Circle.so membership landing $150 (платформа спільноти+модерація), GHL landing+webinar $100 (19, GHL), UI/UX mobile app $1000 (45, дизайн) skip; інвайтів 0
 - 2026-12-03 16:26 Kyiv (US :24): нічого нового; інвайтів 0
 - 2026-12-03 16:34 Kyiv (scan :32): нічого нового (Webflow — усе старе); інвайтів 0
+- 2026-12-03 16:41 Kyiv (US :39): нічого — WP migration+technical SEO $1000 (SEO, expert), build sites on own CMS IND $100 (20–50) skip; інвайтів 0
