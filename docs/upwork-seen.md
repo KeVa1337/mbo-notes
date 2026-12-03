@@ -832,3 +832,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 01:40 Kyiv (US :39): нічого нового; Shopify audit вже 36 заявок; інвайтів 0
 - 2026-12-03 01:49 Kyiv (main :47): нічого — product image creation, UI/UX designer, WP+AWS audit (senior) skip; заявки не переглянуті; інвайтів 0
 - 2026-12-03 01:56 Kyiv (US :54): нічого нового; інвайтів 0
+- 2026-12-03 02:03 Kyiv (scan :02): нічого — pricing brochure (дизайн) skip; інвайтів 0
