@@ -887,3 +887,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 19:41 Kyiv (US :39): нічого — нових немає (most_recent, Squarespace — все бачене); інвайтів 0
 - 2026-12-03 19:50 Kyiv (scan :47): нічого — нових немає (HTML, Elementor — все бачене); Framer (alerted) вже 50+; заявки: 0 переглянуто; інвайтів 0
 - 2026-12-03 19:56 Kyiv (US :54): нічого — нових немає (most_recent, Webflow — все бачене); інвайтів 0
+- 2026-12-03 20:05 Kyiv (scan :02): нічого — Replicate Existing Website US (новий клієнт, опис розмитий «клон сайту», 20–50 вже за 10 хв) skip; Landing Page — старе; інвайтів 0
