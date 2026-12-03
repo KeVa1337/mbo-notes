@@ -857,3 +857,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 15:50 Kyiv (scan :47): нічого — Dental clinic Next.js+Payload $250 CAN (40 заявок, expert), ChatGPT/Google Ads skip; Robotics (наша заявка) вже 20–50; заявки: 0 переглянуто; інвайтів 0
 - 2026-12-03 16:04 Kyiv (scan :02): нічого нового; інвайтів 0
 - 2026-12-03 16:12 Kyiv (US :09): нічого — JS-скіл: AI-пайплайн, Next.js+Supabase аудит, open-source Rust skip; інвайтів 0
+- 2026-12-03 16:20 Kyiv (scan :17): нічого — Circle.so membership landing $150 (платформа спільноти+модерація), GHL landing+webinar $100 (19, GHL), UI/UX mobile app $1000 (45, дизайн) skip; інвайтів 0
