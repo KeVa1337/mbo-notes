@@ -901,3 +901,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 21:20 Kyiv (scan :17): нічого нового; Squarespace Update — 15–20 заявок, клієнт ще нікого не запросив/не найняв, нових кімнат немає; інвайтів 0
 - 2026-12-03 21:26 Kyiv (US :24): нічого — Vitalprint WP redesign BE (оплата НЕ верифікована) skip, Shopify ongoing $5 UAE (ферма 236 вакансій) skip; Squarespace Update вже 20–50, наша не переглянута; інвайтів 0
 - 2026-12-03 21:34 Kyiv (scan :32): нічого — Wix design update US (Wix, не верифікований) skip, WP SEO+hacked domain UK (SEO/безпека) skip; Squarespace Update: нікого не запрошено/найнято; інвайтів 0
+- 2026-12-03 21:41 Kyiv (US :39): нічого нового; Squarespace Update: 18 заявок, клієнт не відкрив жодної (0 opened), конкуренти в середньому 118 робіт/JSS 98%; інвайтів 0
