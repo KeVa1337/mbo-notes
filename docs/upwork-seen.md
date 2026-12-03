@@ -927,3 +927,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 00:25 Kyiv (US :24): нічого — Dynamics 365 + Shopify агенція 2128615329897102066 пропущено (агенція, ERP/AI, Expert); інвайтів 0
 - 2026-12-04 00:33 Kyiv (scan :32): нічого нового (most_recent + Elementor: старі/найняті/20+); інвайтів 0
 - 2026-12-04 00:40 Kyiv (US :39): нічого нового (most_recent + Website Customization: старі); інвайтів 0
+- 2026-12-04 00:48 Kyiv (main :47): нічого нового (most_recent + Responsive Design + HTML: старі/дизайн/Wix); заявки 44 без переглядів; інвайтів 0
