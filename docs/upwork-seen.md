@@ -869,3 +869,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 17:26 Kyiv (US :24): нічого нового; Robotics: 14 запрошено на інтерв'ю, наша заявка не переглянута; інвайтів 0
 - 2026-12-03 17:35 Kyiv (scan :32): ALERTED 2128511767051896000 Webflow landing home remodeler $400 (3 заявки, US 4.69, 100% hire; ризик: Webflow без досвіду, бажані інші країни); інвайтів 0
 - 2026-12-03 17:41 Kyiv (US :39): нічого — WP business site $5 IND (дешево, Woo/PHP), Three.js 3D scene $1000 (expert 3D) skip; Robotics: 18 на інтерв'ю; інвайтів 0
+- 2026-12-03 17:50 Kyiv (scan :47): нічого нового — Woo→Shopify migration $2800 DE (Woo, expert), artist site FR (50+) skip; Vacation villa вже 20–50; заявки: 0 переглянуто; інвайтів 0
