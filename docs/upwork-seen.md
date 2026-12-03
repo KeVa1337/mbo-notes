@@ -846,3 +846,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-03 11:50 Kyiv (scan :47): ALERTED 2128422846241927767 Shopify CRO photo prints $50 (4 заявки, NZ 5.0x18, 95% hire); ALERTED 2128423931013607700 WP changes+shop integration (2 заявки, DE 5.0, адресовано «Maha»); заявки: 0 переглянуто; інвайтів 0
 - 2026-12-03 12:20 Kyiv (scan :17): нічого нового — Website Customization/Webflow: старі, Wix, SEO, ферми; інвайтів 0
 - 2026-12-03 12:50 Kyiv (scan :47): нічого нового — Fix 2 Claude-AI sites $15 CHE 4.21 (дешево) skip; Insa WP+shop вже 24 заявки; Squarespace 5-page — найнято; заявки: 0 переглянуто; інвайтів 0
+- 2026-12-03 13:20 Kyiv (scan :17): нічого — domain/email setup TUR (не фронтенд), Shopify listing/ads skip; Charlie CRO вже 27 заявок, Insa 26; інвайтів 0
