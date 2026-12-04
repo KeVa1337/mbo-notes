@@ -972,3 +972,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 17:18 Kyiv (scan :17): нічого (GoHighLevel webinar — ферма 571 jobs/32 заявки; Creative Designer — лише дизайн; Peakform вже 49 заявок); інвайтів 0
 - 2026-12-04 17:25 Kyiv (US :24): нічого нового (Peakform вже 50+); інвайтів 0
 - 2026-12-04 17:33 Kyiv (scan :32): нічого нового; інвайтів 0
+- 2026-12-04 17:40 Kyiv (US :39): нічого нового; інвайтів 0
