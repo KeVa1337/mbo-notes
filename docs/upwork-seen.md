@@ -977,3 +977,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 17:55 Kyiv (US :54): нічого (Photography renovation — не верифікована; KBB Shopify email $15 — ферма/маркетинг); інвайтів 0
 - 2026-12-04 18:03 Kyiv (scan :02): нічого нового; інвайтів 0
 - 2026-12-04 18:11 Kyiv (US :09): ALERTED WordPress Designer Improve Existing Blog 2128882555239158765 (EG новий verified, skincare, ~21 заявка, 8 хв, 9 Connects; баланс 33); інвайтів 0
+- 2026-12-04 18:18 Kyiv (scan :17): нічого нового (skincare WP blog ще відкрита, 20–50); інвайтів 0
