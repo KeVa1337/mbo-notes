@@ -955,3 +955,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 13:48 Kyiv (main :47): нічого нового (WP Two Websites — WooCommerce, 20–50 заявок, skip; Elementor reproduce вже 20–50, 1 інтерв'ю); інвайтів 0; 44 заявки не переглянуті
 - 2026-12-04 14:18 Kyiv (scan :17): нічого (Framer waitlist $10 — ферма $405/31 job; Wix rework — Wix; Elementor reproduce вже 50+); інвайтів 0
 - 2026-12-04 14:49 Kyiv (main :47): ALERTED Wordpress Developer To build Wordpress page 2128828469310064694 (Figma→WP, $750, AT 5.0/88%/$8.7k, 20 хв але 50+ заявок, 3 інтерв'ю, 21 Connects; баланс 33); інвайтів 0; 44 заявки не переглянуті
+- 2026-12-04 15:03 Kyiv (scan :02): нічого нового; інвайтів 0
