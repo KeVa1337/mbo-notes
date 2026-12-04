@@ -988,3 +988,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 19:18 Kyiv (scan :17): нічого нового; інвайтів 0
 - 2026-12-04 19:25 Kyiv (US :24): нічого нового (Tutoring Squarespace вже 50+); інвайтів 0
 - 2026-12-04 19:33 Kyiv (scan :32): нічого нового; інвайтів 0
+- 2026-12-04 19:40 Kyiv (US :39): нічого нового; інвайтів 0
