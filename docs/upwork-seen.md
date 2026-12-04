@@ -941,3 +941,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 02:10 Kyiv (US :09): нічого — Shopify: сапорт/бекенд PHP+API; Kalles 5 вже 22 заявки + 1 інтерв'ю; інвайтів 0
 - 2026-12-04 02:18 Kyiv (scan :17): нічого — React Native + WordPress 2128641569469629632 пропущено (Expert, Angular/RN/PHP/S2Member, full-time); TG-бот пропуск; інвайтів 0
 - 2026-12-04 02:25 Kyiv (US :24): нічого нового (most_recent + Responsive Design: старі); інвайтів 0
+- 2026-12-04 02:33 Kyiv (scan :32): нічого нового (most_recent + Landing Page: старі/не фронтенд); інвайтів 0
