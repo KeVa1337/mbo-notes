@@ -1016,3 +1016,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 22:40 Kyiv (US :39): ALERTED Noetic Leads GR 2128895053502462896 ($350 фікс, 16 заявок, 48 хв, 11 Connects, новий клієнт, 2 на інтерв'ю); інвайтів 0
 - 2026-12-04 22:46 Kyiv: SUBMITTED Noetic Leads GR 2128895053502462896 — $350 фікс, 10–12 роб. днів, by project, LUMEX + MBO Solutions + Pivonia, без бусту, 11 Connects (баланс 10). Кавер написав Claude («напиши сам в моєму стилі»), Богдан підтвердив «ТАК».
 - 2026-12-04 22:49 Kyiv (main :47): нічого (Front-End/Elementor — старі, SaaS/IoT, німецька, дизайн-only); заявок 44, нові (One River, Noetic) не переглянуті; Connects 10; інвайтів 0
+- 2026-12-04 22:55 Kyiv (US :54): нічого (Responsive Design — старі/дизайн-only/Wix; Redevelop Squarespace вже 50+); інвайтів 0
