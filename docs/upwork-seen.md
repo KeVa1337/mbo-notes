@@ -982,3 +982,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 18:33 Kyiv (scan :32): нічого (hacked WP restore DE — безпека/PHP, не фронтенд); інвайтів 0
 - 2026-12-04 18:40 Kyiv (US :39): нічого нового; інвайтів 0
 - 2026-12-04 18:48 Kyiv (main :47): нічого нового; інвайтів 0; заявок 42, переглядів 0
+- 2026-12-04 18:55 Kyiv (US :54): нічого (full-stack inventory, AI lead-gen — не фронтенд); інвайтів 0
