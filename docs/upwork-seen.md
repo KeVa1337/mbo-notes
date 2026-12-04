@@ -962,3 +962,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 16:03 Kyiv (scan :02): ALERTED Peakform Agency Web Designer & Landing Page Developer 2128849540860664785 (FR, новий клієнт 0 наймів, $300/проєкт, ~10 заявок, 11 Connects; баланс 33); інвайтів 0
 - 2026-12-04 16:11 Kyiv (US :09): нічого нового (Peakform вже 20–50 заявок); інвайтів 0
 - 2026-12-04 16:18 Kyiv (scan :17): нічого (X Platform buildout — не веб; n8n AI — автоматизація; full-stack US hours — дзвінки); інвайтів 0
+- 2026-12-04 16:24 Kyiv (US :24): нічого нового; інвайтів 0
