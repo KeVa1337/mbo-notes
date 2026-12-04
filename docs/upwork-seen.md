@@ -963,3 +963,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 16:11 Kyiv (US :09): нічого нового (Peakform вже 20–50 заявок); інвайтів 0
 - 2026-12-04 16:18 Kyiv (scan :17): нічого (X Platform buildout — не веб; n8n AI — автоматизація; full-stack US hours — дзвінки); інвайтів 0
 - 2026-12-04 16:24 Kyiv (US :24): нічого нового; інвайтів 0
+- 2026-12-04 16:33 Kyiv (scan :32): нічого (Quick mobile update — Wix, skip); інвайтів 0
