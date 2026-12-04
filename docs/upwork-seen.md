@@ -942,3 +942,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 02:18 Kyiv (scan :17): нічого — React Native + WordPress 2128641569469629632 пропущено (Expert, Angular/RN/PHP/S2Member, full-time); TG-бот пропуск; інвайтів 0
 - 2026-12-04 02:25 Kyiv (US :24): нічого нового (most_recent + Responsive Design: старі); інвайтів 0
 - 2026-12-04 02:33 Kyiv (scan :32): нічого нового (most_recent + Landing Page: старі/не фронтенд); інвайтів 0
+- 2026-12-04 02:40 Kyiv (US :39): нічого — Nonprofit website 2128649680237855378 пропущено ($20 fixed, ферма: 32 вакансії/$315); Homepage feedback 51 заявка; інвайтів 0
