@@ -970,3 +970,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 17:03 Kyiv (scan :02): нічого (WP support — Philippines only; PHP 8.3 migration — бекенд); інвайтів 0
 - 2026-12-04 17:10 Kyiv (US :09): нічого нового; інвайтів 0
 - 2026-12-04 17:18 Kyiv (scan :17): нічого (GoHighLevel webinar — ферма 571 jobs/32 заявки; Creative Designer — лише дизайн; Peakform вже 49 заявок); інвайтів 0
+- 2026-12-04 17:25 Kyiv (US :24): нічого нового (Peakform вже 50+); інвайтів 0
