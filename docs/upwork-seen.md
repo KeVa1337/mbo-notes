@@ -1038,3 +1038,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 01:18 Kyiv (scan :17): нічого (Urgent Website Launch Assistant US 2128983141674877586/2128982100130859062 — data entry/товари сьогодні вночі, 13–28 заявок, пропуск); інвайтів 0
 - 2026-12-05 01:25 Kyiv (US :24): нічого (Shopify redesign US 2128981023526599600 $440 — 46 заявок, вже 1 найнятий; решта бачені); інвайтів 0
 - 2026-12-05 01:33 Kyiv (scan :32): нічого (Squarespace — усе старше доби; most_recent без нових); інвайтів 0
+- 2026-12-05 01:40 Kyiv (US :39): нічого (Webflow — усе старше доби; most_recent без нових); інвайтів 0
