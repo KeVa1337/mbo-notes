@@ -1033,3 +1033,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 00:40 Kyiv (US :39): нічого (Responsive — SaaS UI designer TH, Figma-only, 26 заявок, пропуск); інвайтів 0
 - 2026-12-05 00:49 Kyiv (main :47): нічого (Elementor/Website Customization — усе старше доби); заявок 44, нові не переглянуті; інвайтів 0
 - 2026-12-05 00:55 Kyiv (US :54): нічого (CSS — без нових; most_recent без нових); інвайтів 0
+- 2026-12-05 01:03 Kyiv (scan :02): нічого (Recreate Website on WordPress US 2128987785251410925 $250 — оплата НЕ верифікована, пропуск); інвайтів 0
