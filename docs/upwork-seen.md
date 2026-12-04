@@ -968,3 +968,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 16:48 Kyiv (main :47): нічого нового (Klaviyo/customer service/bookkeeping — не веб); інвайтів 0; активних заявок 42 (ще одна закрита), переглядів 0
 - 2026-12-04 16:55 Kyiv (US :54): нічого нового; інвайтів 0
 - 2026-12-04 17:03 Kyiv (scan :02): нічого (WP support — Philippines only; PHP 8.3 migration — бекенд); інвайтів 0
+- 2026-12-04 17:10 Kyiv (US :09): нічого нового; інвайтів 0
