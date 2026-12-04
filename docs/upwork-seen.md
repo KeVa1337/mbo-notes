@@ -1010,3 +1010,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 21:55 Kyiv (US :54): нічого (Website Customization — усе старше доби, Wix, ферми; most_recent без нових); інвайтів 0
 - 2026-12-04 22:03 Kyiv (scan :02): нічого (Responsive Design — старі, дизайн-only, Wix, ферми; most_recent без нових); інвайтів 0
 - 2026-12-04 22:10 Kyiv (US :09): нічого (Webflow — 47 заявок/старі/ферми, SEO); One River: клієнт уже запросив 1 кандидата на інтерв'ю (не нас); інвайтів 0
+- 2026-12-04 22:18 Kyiv (scan :17): нічого (WordPress — без нових; CVZUG CH уже 34 заявки); інвайтів 0
