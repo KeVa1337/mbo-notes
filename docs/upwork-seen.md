@@ -995,3 +995,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 20:10 Kyiv (US :09): нічого нового; інвайтів 0
 - 2026-12-04 20:18 Kyiv (scan :17): нічого нового; інвайтів 0
 - 2026-12-04 20:25 Kyiv (US :24): нічого нового; інвайтів 0
+- 2026-12-04 20:33 Kyiv (scan :32): нічого (Shopify product research, CRO designer full-time — не фронтенд); інвайтів 0
