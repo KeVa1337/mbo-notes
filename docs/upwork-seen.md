@@ -1023,3 +1023,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 23:25 Kyiv (US :24): нічого (Wix Design from Claude US 2128961994741103536 — Wix, пропуск; Shopify — аудит 20+ заявок, маркетинг); інвайтів 0
 - 2026-12-04 23:33 Kyiv (scan :32): нічого (Webflow — усе старше доби; most_recent без нових); інвайтів 0
 - 2026-12-04 23:40 Kyiv (US :39): нічого (Website Customization — усе старше доби; most_recent без нових); інвайтів 0
+- 2026-12-04 23:49 Kyiv (main :47): нічого (Landing Page/CSS — старі, GoHighLevel, Wix); заявок 44, обидві нові не переглянуті; інвайтів 0
