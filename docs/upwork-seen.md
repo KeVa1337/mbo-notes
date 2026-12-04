@@ -1011,3 +1011,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 22:03 Kyiv (scan :02): нічого (Responsive Design — старі, дизайн-only, Wix, ферми; most_recent без нових); інвайтів 0
 - 2026-12-04 22:10 Kyiv (US :09): нічого (Webflow — 47 заявок/старі/ферми, SEO); One River: клієнт уже запросив 1 кандидата на інтерв'ю (не нас); інвайтів 0
 - 2026-12-04 22:18 Kyiv (scan :17): нічого (WordPress — без нових; CVZUG CH уже 34 заявки); інвайтів 0
+- 2026-12-04 22:25 Kyiv (US :24): ALERTED Redevelop Outdated Squarespace US 2128946513199727250 (hourly, <5 заявок, 7 хв, 8 Connects, новий клієнт); інвайтів 0
