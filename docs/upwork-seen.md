@@ -938,3 +938,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 01:48 Kyiv (main :47): нічого нового (most_recent + Front-End Development + Elementor: старі/найняті); заявки 44 без переглядів; інвайтів 0
 - 2026-12-04 01:55 Kyiv (US :54): нічого нового (most_recent + CSS: старі); інвайтів 0
 - 2026-12-04 02:03 Kyiv (scan :02): нічого — Website Redesign for Sale Listings 2128632263059145362 пропущено ($8–12/год, 23 заявки, SEO, схоже на маркетплейс з бекендом); law firm rebrand вже 32, Website Upgrades 41; інвайтів 0
+- 2026-12-04 02:10 Kyiv (US :09): нічого — Shopify: сапорт/бекенд PHP+API; Kalles 5 вже 22 заявки + 1 інтерв'ю; інвайтів 0
