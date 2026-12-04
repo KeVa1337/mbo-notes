@@ -979,3 +979,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 18:11 Kyiv (US :09): ALERTED WordPress Designer Improve Existing Blog 2128882555239158765 (EG новий verified, skincare, ~21 заявка, 8 хв, 9 Connects; баланс 33); інвайтів 0
 - 2026-12-04 18:18 Kyiv (scan :17): нічого нового (skincare WP blog ще відкрита, 20–50); інвайтів 0
 - 2026-12-04 18:25 Kyiv (US :24): нічого нового (skincare WP blog вже 50+); інвайтів 0
+- 2026-12-04 18:33 Kyiv (scan :32): нічого (hacked WP restore DE — безпека/PHP, не фронтенд); інвайтів 0
