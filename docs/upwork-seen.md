@@ -984,3 +984,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 18:48 Kyiv (main :47): нічого нового; інвайтів 0; заявок 42, переглядів 0
 - 2026-12-04 18:55 Kyiv (US :54): нічого (full-stack inventory, AI lead-gen — не фронтенд); інвайтів 0
 - 2026-12-04 19:03 Kyiv (scan :02): ALERTED Tutoring Website Squarespace 2128894205635744749 (US новий verified, $15–40/год, 10–15 заявок, 9 хв, 10 Connects; anti-AI клієнт; баланс 33); інвайтів 0
+- 2026-12-04 19:10 Kyiv (US :09): нічого нового (Tutoring Squarespace вже 20–50); інвайтів 0
