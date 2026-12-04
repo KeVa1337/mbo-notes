@@ -953,3 +953,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 12:48 Kyiv (main :47): нічого — Wix one-page (Wix, не verified); Shopify GMC feed (ферма 915 вакансій, $20); HTML/Webflow старі/ферми; заявки 44 без переглядів; інвайтів 0
 - 2026-12-04 13:18 Kyiv (scan :17): ALERTED Reproduce WP Site with Elementor 2128809609259779264 (3 заявки, BE $13.4k/69%, рейтинг 3.1, 14 Connects; баланс 33); інвайтів 0
 - 2026-12-04 13:48 Kyiv (main :47): нічого нового (WP Two Websites — WooCommerce, 20–50 заявок, skip; Elementor reproduce вже 20–50, 1 інтерв'ю); інвайтів 0; 44 заявки не переглянуті
+- 2026-12-04 14:18 Kyiv (scan :17): нічого (Framer waitlist $10 — ферма $405/31 job; Wix rework — Wix; Elementor reproduce вже 50+); інвайтів 0
