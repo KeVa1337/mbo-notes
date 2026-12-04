@@ -1039,3 +1039,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 01:25 Kyiv (US :24): нічого (Shopify redesign US 2128981023526599600 $440 — 46 заявок, вже 1 найнятий; решта бачені); інвайтів 0
 - 2026-12-05 01:33 Kyiv (scan :32): нічого (Squarespace — усе старше доби; most_recent без нових); інвайтів 0
 - 2026-12-05 01:40 Kyiv (US :39): нічого (Webflow — усе старше доби; most_recent без нових); інвайтів 0
+- 2026-12-05 01:49 Kyiv (main :47): нічого (Front-End/Responsive — усе старше доби); заявок 44, нові не переглянуті; інвайтів 0
