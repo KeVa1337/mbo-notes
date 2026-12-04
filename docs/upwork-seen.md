@@ -959,3 +959,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 15:18 Kyiv (scan :17): нічого (Premium perfume redesign $12 — ферма 444 jobs/$6.8k; решта не фронтенд); інвайтів 0
 - 2026-12-04 15:32 Kyiv (scan :32): нічого нового; інвайтів 0
 - 2026-12-04 15:49 Kyiv (main :47): нічого (WP theme migration UAE — 48 заявок, 12 інтерв'ю; 2 brochure WP — 46 заявок); інвайтів 0; активних заявок 43 (було 44 — одна закрита/в архіві), переглядів 0
+- 2026-12-04 16:03 Kyiv (scan :02): ALERTED Peakform Agency Web Designer & Landing Page Developer 2128849540860664785 (FR, новий клієнт 0 наймів, $300/проєкт, ~10 заявок, 11 Connects; баланс 33); інвайтів 0
