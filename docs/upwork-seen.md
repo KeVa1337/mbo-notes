@@ -999,3 +999,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 20:40 Kyiv (US :39): нічого (GLP-1 funnel — рейтинг 3.85, дизайн/маркетинг); інвайтів 0
 - 2026-12-04 20:48 Kyiv (main :47): нічого (ES HTML з Claude AI — AI-інтеграція, 2 інтерв'ю); інвайтів 0; заявок 42, переглядів 0
 - 2026-12-04 20:55 Kyiv (US :54): нічого (Website Speed Optimisation AU — 35 заявок за 20 хв, PHP/SEO); інвайтів 0
+- 2026-12-04 21:05 Kyiv (scan :02): нічого (WP Developer & Designer US — $7–12/год, рейтинг клієнта 4.0, в історії оцінка 1, бажано Філіппіни; Website Speed AU — 37 заявок, SEO/PHP; HTML+Claude ES — AI); інвайтів 0
