@@ -975,3 +975,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 17:40 Kyiv (US :39): нічого нового; інвайтів 0
 - 2026-12-04 17:48 Kyiv (main :47): нічого (Convert Website Files — оплата не верифікована); інвайтів 0; заявок 42, переглядів 0
 - 2026-12-04 17:55 Kyiv (US :54): нічого (Photography renovation — не верифікована; KBB Shopify email $15 — ферма/маркетинг); інвайтів 0
+- 2026-12-04 18:03 Kyiv (scan :02): нічого нового; інвайтів 0
