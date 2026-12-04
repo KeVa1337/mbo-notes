@@ -1021,3 +1021,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 23:10 Kyiv (US :09): нічого (Squarespace — усе старше доби або 20–50 заявок; most_recent без нових); інвайтів 0
 - 2026-12-04 23:18 Kyiv (scan :17): нічого (WP migration 30 стор. US 2128961500507257586 — SEO/PHP/expert, пропуск; решта старі); інвайтів 0
 - 2026-12-04 23:25 Kyiv (US :24): нічого (Wix Design from Claude US 2128961994741103536 — Wix, пропуск; Shopify — аудит 20+ заявок, маркетинг); інвайтів 0
+- 2026-12-04 23:33 Kyiv (scan :32): нічого (Webflow — усе старше доби; most_recent без нових); інвайтів 0
