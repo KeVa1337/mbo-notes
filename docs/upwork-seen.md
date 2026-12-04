@@ -997,3 +997,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 20:25 Kyiv (US :24): нічого нового; інвайтів 0
 - 2026-12-04 20:33 Kyiv (scan :32): нічого (Shopify product research, CRO designer full-time — не фронтенд); інвайтів 0
 - 2026-12-04 20:40 Kyiv (US :39): нічого (GLP-1 funnel — рейтинг 3.85, дизайн/маркетинг); інвайтів 0
+- 2026-12-04 20:48 Kyiv (main :47): нічого (ES HTML з Claude AI — AI-інтеграція, 2 інтерв'ю); інвайтів 0; заявок 42, переглядів 0
