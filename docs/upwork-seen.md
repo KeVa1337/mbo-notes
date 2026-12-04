@@ -1002,3 +1002,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 21:05 Kyiv (scan :02): нічого (WP Developer & Designer US — $7–12/год, рейтинг клієнта 4.0, в історії оцінка 1, бажано Філіппіни; Website Speed AU — 37 заявок, SEO/PHP; HTML+Claude ES — AI); інвайтів 0
 - 2026-12-04 21:10 Kyiv (US :09): нічого (JavaScript — бекенд/мобайл/повний стек, Wix, cold caller; most_recent без нових); інвайтів 0
 - 2026-12-04 21:18 Kyiv (scan :17): нічого (Front-End Dev — Supabase/SaaS/німецька; Shopify — маркетинг/листинги, Premium E-commerce IN $12 фікс/WooCommerce); інвайтів 0
+- 2026-12-04 21:25 Kyiv (US :24): нічого (HTML — Shopify designer ID 38 заявок/2.7 год, рейтинги клієнтів 1–1.9, PHP-міграція, лістинги); інвайтів 0
