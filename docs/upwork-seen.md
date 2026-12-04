@@ -1013,3 +1013,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 22:18 Kyiv (scan :17): нічого (WordPress — без нових; CVZUG CH уже 34 заявки); інвайтів 0
 - 2026-12-04 22:25 Kyiv (US :24): ALERTED Redevelop Outdated Squarespace US 2128946513199727250 (hourly, <5 заявок, 7 хв, 8 Connects, новий клієнт); інвайтів 0
 - 2026-12-04 22:33 Kyiv (scan :32): нічого (Landing Page — старі/GoHighLevel/Wix/SEO); Redevelop Squarespace уже 20–50 заявок за 15 хв; інвайтів 0
+- 2026-12-04 22:40 Kyiv (US :39): ALERTED Noetic Leads GR 2128895053502462896 ($350 фікс, 16 заявок, 48 хв, 11 Connects, новий клієнт, 2 на інтерв'ю); інвайтів 0
