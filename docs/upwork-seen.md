@@ -1026,3 +1026,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 23:49 Kyiv (main :47): нічого (Landing Page/CSS — старі, GoHighLevel, Wix); заявок 44, обидві нові не переглянуті; інвайтів 0
 - 2026-12-04 23:55 Kyiv (US :54): нічого (JavaScript — AI/LLM, After Effects, Laravel+RN Пакистан, підробка дати на скріні транзакції — пропуск); інвайтів 0
 - 2026-12-05 00:03 Kyiv (scan :02): нічого (Squarespace — усе старше доби; most_recent без нових); інвайтів 0
+- 2026-12-05 00:13 Kyiv (US :09): нічого (HTML — hacked music site CA 2128973335622808151 security, пропуск); інвайтів 0
