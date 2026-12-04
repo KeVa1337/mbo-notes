@@ -949,3 +949,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 10:48 Kyiv (main :47): нічого — Web Developer for Website 2128721339866001684 (оплата не verified); Front-End/Shopify: $6–10/год, сапорт, бухгалтерія, інтеграції; заявки 44 без переглядів; інвайтів 0
 - 2026-12-04 11:18 Kyiv (scan :17): нічого нового (most_recent + Elementor: старі/найняті); інвайтів 0
 - 2026-12-04 11:48 Kyiv (main :47): нічого — Revamp of 2 websites 2128785830621107181 (оплата не verified, Node/SEO); Responsive/Squarespace — старі; заявки 44 без переглядів; інвайтів 0
+- 2026-12-04 12:18 Kyiv (scan :17): нічого — Framer waitlist landing 2128777831652394176 пропущено ($10, ферма NG: 31 вакансія/$405); інвайтів 0
