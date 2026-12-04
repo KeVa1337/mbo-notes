@@ -1004,3 +1004,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 21:18 Kyiv (scan :17): нічого (Front-End Dev — Supabase/SaaS/німецька; Shopify — маркетинг/листинги, Premium E-commerce IN $12 фікс/WooCommerce); інвайтів 0
 - 2026-12-04 21:25 Kyiv (US :24): нічого (HTML — Shopify designer ID 38 заявок/2.7 год, рейтинги клієнтів 1–1.9, PHP-міграція, лістинги); інвайтів 0
 - 2026-12-04 21:33 Kyiv (scan :32): нічого (Elementor — усе старше доби або 20–50 заявок, іконки, Craft CMS; most_recent без нових); інвайтів 0
+- 2026-12-04 21:41 Kyiv (US :39): ALERTED Squarespace One River US 2128936135124976832 ($500, 2 заявки, 4 хв, 11 Connects); також згадано WP one-page CVZUG CH 2128936431523857600 ($200, клієнт 5.0/$18k, 14 Connects); інвайтів 0
