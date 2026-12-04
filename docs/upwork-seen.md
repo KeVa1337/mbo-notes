@@ -947,3 +947,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-04 02:55 Kyiv (US :54): нічого — Full-Stack urgent bug fix 2128595518074614359 пропущено (Node.js, $10); інвайтів 0
 - 2026-12-04 10:18 Kyiv (scan :17): нічого — WP Designer \& Developer 2128763135364133463 (ферма AU: 222 вакансії/$4.3k, $5–10/год) і Speed Optimization joseb.co 2128756407963595028 (20–50, PHP/Mongo) пропущено; інвайтів 0
 - 2026-12-04 10:48 Kyiv (main :47): нічого — Web Developer for Website 2128721339866001684 (оплата не verified); Front-End/Shopify: $6–10/год, сапорт, бухгалтерія, інтеграції; заявки 44 без переглядів; інвайтів 0
+- 2026-12-04 11:18 Kyiv (scan :17): нічого нового (most_recent + Elementor: старі/найняті); інвайтів 0
