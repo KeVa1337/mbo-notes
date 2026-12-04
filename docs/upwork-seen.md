@@ -1029,3 +1029,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 00:13 Kyiv (US :09): нічого (HTML — hacked music site CA 2128973335622808151 security, пропуск); інвайтів 0
 - 2026-12-05 00:18 Kyiv (scan :17): нічого (Front-End — усе старше доби; most_recent без нових); інвайтів 0
 - 2026-12-05 00:25 Kyiv (US :24): нічого (Real estate WP US 2128970175252492887 — 44 заявки за 34 хв; решта бачені); інвайтів 0
+- 2026-12-05 00:33 Kyiv (scan :32): нічого (Shopify — без нових; most_recent без нових); інвайтів 0
