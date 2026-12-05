@@ -1047,3 +1047,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 02:25 Kyiv (US :24): нічого (WP banner plugin UK 2129000155391591616 — клієнт 2.57 рейтинг, ферма 408 вакансій, $6–12; решта бачені); інвайтів 0
 - 2026-12-05 02:33 Kyiv (scan :32): нічого (Shopify — sales/commission, Amazon storefront, checkout error AU вже офер, dropshipping manager); інвайтів 0
 - 2026-12-05 02:40 Kyiv (US :39): нічого (Squarespace — усе старше доби; most_recent без нових); інвайтів 0
+- 2026-12-05 02:49 Kyiv (main :47): Shopify design from mockup TX 2129010961732274230 ($100, 17 заявок, 15 хв, клієнт 4.32/68%) — потрібно 14 Connects, баланс 10 → подати неможливо; решта нічого; заявок 44, нові не переглянуті; інвайтів 0
