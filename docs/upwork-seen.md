@@ -1116,3 +1116,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 22:04 Kyiv (quick :02): ALERTED 2129303462441349719 Need help with wordpress site (minor edits, entry, 5-10 заявок, клієнт 4.82/71%); інвайтів 0
 - 2026-12-05 22:10 Kyiv (US :09): нічого нового; Swiss Claude-site deploy $10 2129306010241980222 — дешево/ферма; WP Nicolle вже 20-50; інвайтів 0
 - 2026-12-05 22:18 Kyiv (extra :17): нічого нового; Elementor — старі; car detailing 50+; інвайтів 0
+- 2026-12-05 22:25 Kyiv (US :24): нічого нового; WP Nicolle 2129303462441349719 — вже найняли; інвайтів 0
