@@ -1074,3 +1074,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 17:04 Kyiv (scan :02): alerted Shopify Expert for Conversion & Product Pages US 2129218422843557929 ($100, 27 заявок, 45 хв, клієнт 5.0/100%, 14 Connects); Connects баланс тепер 209; інвайтів 0
 - 2026-12-05 17:10 Kyiv (US :09): нічого нового (усе бачене); інвайтів 0
 - 2026-12-05 17:16 Kyiv: SUBMITTED Shopify Expert for Conversion & Product Pages (Land of Misk, US) job 2129218422843557929, proposal 2129233196717981697 — $100 by project, <1 month, LUMEX + MBO Solutions, 14 Connects, без бусту (кавер «пиши сам» за дозволом Богдана)
+- 2026-12-05 17:18 Kyiv (scan :17): нічого (усе бачене); інвайтів 0
