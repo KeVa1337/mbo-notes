@@ -1056,3 +1056,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 12:18 Kyiv (scan :17): нічого (most_recent — без нових; Squarespace — усе старше доби/ферми; JavaScript — mobile app, scraping, eSIM, pest control вимагає 3+ кейси); інвайтів 0
 - 2026-12-05 12:49 Kyiv (main :47): нічого (most_recent — без нових; Website Customization/WordPress — старі, Wix, ферми, не веб); заявок 43, не переглянуті; інвайтів 0
 - 2026-12-05 13:18 Kyiv (scan :17): нічого (most_recent — без нових; Front-End Development — старі; Responsive Design — Jabaa Creative ET 2129162090421506976 фулстек Next/Node/Postgres, 26 заявок); інвайтів 0
+- 2026-12-05 13:50 Kyiv (main :47): нічого (Shopify brand IN 2129159565486786614 — hire rate 28%, 14 Connects при балансі 9; Shopify 404 fix HK — ферма 222 вакансії $10; Senior Shopify UAE — бекенд/платежі; Landing Page — копірайт/GHL); Connects 9; заявок 43, не переглянуті; інвайтів 0
