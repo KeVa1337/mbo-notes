@@ -1122,3 +1122,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 22:48 Kyiv (main :47): нічого вартого; Squarespace Automations 2129315737028246258 — оплата не verified + SEO/email, пропуск; інвайтів 0, переглядів 0
 - 2026-12-05 22:55 Kyiv (US :54): нічого нового; інвайтів 0
 - 2026-12-05 23:03 Kyiv (quick :02): нічого нового; інвайтів 0
+- 2026-12-05 23:10 Kyiv (US :09): нічого нового; JavaScript — AI/QA/fullstack; інвайтів 0
