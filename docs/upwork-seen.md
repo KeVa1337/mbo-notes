@@ -1065,3 +1065,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 15:49 Kyiv (main :47): нічого (most_recent — Web Dev UK 50+, решта бачені; Front-End Development — старі; Shopify — CS-агент $4/год, ферми, SEO); заявок 43, не переглянуті; інвайтів 0
 - 2026-12-05 16:03 Kyiv (scan :02): нічого (Wedding website CH 2129213919416157376 — оплата не верифікована, Canva, $30; Responsive Design — старі); інвайтів 0
 - 2026-12-05 16:10 Kyiv (US :09): нічого (most_recent без нових; Website Customization — старі); інвайтів 0
+- 2026-12-05 16:18 Kyiv (scan :17): нічого (CSS — Workflow troubleshooting US ферма 104 вакансії ~$12, решта бачені); інвайтів 0
