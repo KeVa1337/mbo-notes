@@ -1099,3 +1099,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 19:55 Kyiv (US :54): нічого (WIX fixes US — Wix; решта бачені); інвайтів 0
 - 2026-12-05 20:03 Kyiv (scan :02): нічого (Website Design/Shopify podcast US 2129274077671813719 — 4 вакансії, 0 наймів = hire 0%; Bricks SaaS $5k — senior/expert; PickPro React — AI, 21 заявка); інвайтів 0
 - 2026-12-05 20:10 Kyiv (US :09): alerted ТОП Squarespace redesign Nine to Eleven Club US 2129276385526623759 ($400, 48 год, <5 заявок, 2 хв, 5.0/100%/$27.7k, 14 Connects); інвайтів 0
+- 2026-12-05 20:18 Kyiv (scan :17): нічого нового; Nine to Eleven Club Squarespace вже 5–10 заявок, чекає рішення Богдана; інвайтів 0
