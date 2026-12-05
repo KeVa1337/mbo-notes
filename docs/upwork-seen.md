@@ -1049,3 +1049,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 02:40 Kyiv (US :39): нічого (Squarespace — усе старше доби; most_recent без нових); інвайтів 0
 - 2026-12-05 02:49 Kyiv (main :47): Shopify design from mockup TX 2129010961732274230 ($100, 17 заявок, 15 хв, клієнт 4.32/68%) — потрібно 14 Connects, баланс 10 → подати неможливо; решта нічого; заявок 44, нові не переглянуті; інвайтів 0
 - 2026-12-05 02:56 Kyiv (US :54): нічого (most_recent — усе бачене/Wix/50+/AI; Responsive Design — Framer waitlist NG $10 ферма 31 вакансія, решта дизайн/старі); інвайтів 0
+- 2026-12-05 10:18 Kyiv (scan :17): нічого (most_recent — неверифіковані One-Page NJ/Turkey, Squarespace law 50+, решта 20–50 і старше 2 год; Front-End Development — старі/фулстек; WordPress — Cloudflare/Magento, Wix, WP→React 29 заявок 7 год, не фронтенд-ціль); інвайтів 0
