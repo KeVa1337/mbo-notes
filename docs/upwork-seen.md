@@ -1097,3 +1097,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 19:40 Kyiv (US :39): нічого (усе бачене); інвайтів 0
 - 2026-12-05 19:49 Kyiv (main :47): нічого (Shopify — Google tracking UK ферма 68 вакансій $11/вак., дизайн картинок, email; Elementor — старі); заявок 45, не переглянуті; інвайтів 0
 - 2026-12-05 19:55 Kyiv (US :54): нічого (WIX fixes US — Wix; решта бачені); інвайтів 0
+- 2026-12-05 20:03 Kyiv (scan :02): нічого (Website Design/Shopify podcast US 2129274077671813719 — 4 вакансії, 0 наймів = hire 0%; Bricks SaaS $5k — senior/expert; PickPro React — AI, 21 заявка); інвайтів 0
