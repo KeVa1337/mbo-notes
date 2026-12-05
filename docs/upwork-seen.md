@@ -1105,3 +1105,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 20:40 Kyiv (US :39): нічого нового; Nine to Eleven — 31 заявка; інвайтів 0
 - 2026-12-05 20:50 Kyiv (main :47): нічого вартого; Shopify Fragrances 2129280642772595287 ($125, 29 заявок) — вимагає дзвінок+dropshipping, пропуск; BigCommerce $50 — ферма; Liferay/Moodle/Perl — не профіль; інвайтів 0, переглядів заявок 0
 - 2026-12-05 20:55 Kyiv (US :54): нічого нового; Website Customization — старі/Wix/ферми; інвайтів 0
+- 2026-12-05 21:03 Kyiv (quick :02): нічого нового; Elementor — старі/хакнутий сайт/міграція; інвайтів 0
