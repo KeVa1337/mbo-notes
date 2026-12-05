@@ -1083,3 +1083,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 18:03 Kyiv (scan :02): нічого (HTML — Liferay DXP CSS UK 2129240984784819104 потрібен Liferay-спеціаліст; Direct mail designer — друк; решта бачені); чернетка Full Moon ще чекає; інвайтів 0
 - 2026-12-05 18:10 Kyiv (US :09): нічого нового; preview Full Moon прострочено (18:07), не відправлено — чекає «відправ»; інвайтів 0
 - 2026-12-05 18:18 Kyiv (scan :17): нічого нового (Shopify listing ARE — ферма 238 вакансій $10); Full Moon вже 26 заявок, 1 запрошена на співбесіду — не відправлено; інвайтів 0
+- 2026-12-05 18:26 Kyiv (US :24): alerted UI/UX + Webflow SEO agency AM 2129248900149498784 (hourly, 5 заявок, 7 хв, 5.0/50%, 14 Connects); інвайтів 0
