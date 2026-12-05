@@ -1109,3 +1109,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 21:10 Kyiv (US :09): нічого нового; JavaScript — C#/fullstack/AI/ферма; інвайтів 0
 - 2026-12-05 21:18 Kyiv (extra :17): ALERTED 2129292713715291966 Website Redesign/Update car detailing (hourly, 9 заявок, 5 хв, новий клієнт); інвайтів 0
 - 2026-12-05 21:25 Kyiv (US :24): нічого нового; car detailing вже 29 заявок; Webflow UK 2129294148333189874 — senior/expert, 22 інвайти, PDF, пропуск; інвайтів 0
+- 2026-12-05 21:33 Kyiv (quick :32): нічого нового; Front-End Development — старі/full-time/дешеві; інвайтів 0
