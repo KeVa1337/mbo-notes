@@ -1081,3 +1081,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 17:49 Kyiv (main :47): alerted Shopify store set up — Full Moon Sound Healing US 2129239727129308687 (hourly, 8 заявок, 6 хв, новий verified, 9 Connects); заявок 44 (+Land of Misk), не переглянуті; інвайтів 0
 - 2026-12-05 17:55 Kyiv (US :54): нічого нового; чернетка заявки Full Moon Sound Healing ($20/год, 9 Connects) чекає «відправ» до 18:07; інвайтів 0
 - 2026-12-05 18:03 Kyiv (scan :02): нічого (HTML — Liferay DXP CSS UK 2129240984784819104 потрібен Liferay-спеціаліст; Direct mail designer — друк; решта бачені); чернетка Full Moon ще чекає; інвайтів 0
+- 2026-12-05 18:10 Kyiv (US :09): нічого нового; preview Full Moon прострочено (18:07), не відправлено — чекає «відправ»; інвайтів 0
