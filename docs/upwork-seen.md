@@ -1129,3 +1129,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 23:40 Kyiv (US :39): нічого вартого; Christian nonprofit $1400 2129324430702069801 — expert, 5 screening (3 живі сайти), Fluent English, 23 заявки, пропуск; інвайтів 0
 - 2026-12-05 23:48 Kyiv (main :47): нічого нового; інвайтів 0, переглядів 0
 - 2026-12-05 23:55 Kyiv (US :54): нічого нового; інвайтів 0
+- 2026-12-06 00:03 Kyiv (quick :02): нічого нового; інвайтів 0
