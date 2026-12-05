@@ -1102,3 +1102,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 20:18 Kyiv (scan :17): нічого нового; Nine to Eleven Club Squarespace вже 5–10 заявок, чекає рішення Богдана; інвайтів 0
 - 2026-12-05 20:25 Kyiv (US :24): нічого (Peak Eterna Shopify — приватна домовленість з конкретним фрилансером, уже 1 найнятий); Nine to Eleven вже 20–50 заявок; інвайтів 0
 - 2026-12-05 20:33 Kyiv (scan :32): нічого нового; SEO agency Webflow (наша) — 30 заявок; інвайтів 0
+- 2026-12-05 20:40 Kyiv (US :39): нічого нового; Nine to Eleven — 31 заявка; інвайтів 0
