@@ -1062,3 +1062,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 15:03 Kyiv (scan :02): нічого (most_recent без нових; Elementor — усе старше доби); інвайтів 0
 - 2026-12-05 15:19 Kyiv (scan :17): alerted Website Redesign for Publishing Business US 2129199786855630016 (WP, $10–15/год, 21 заявка, 8 хв, новий клієнт 100% hire) — 15 Connects при балансі 9; решта нічого; інвайтів 0
 - 2026-12-05 15:33 Kyiv (scan :32): нічого (most_recent без нових; Landing Page — копірайт/GHL/старі); інвайтів 0
+- 2026-12-05 15:49 Kyiv (main :47): нічого (most_recent — Web Dev UK 50+, решта бачені; Front-End Development — старі; Shopify — CS-агент $4/год, ферми, SEO); заявок 43, не переглянуті; інвайтів 0
