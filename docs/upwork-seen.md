@@ -1111,3 +1111,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 21:25 Kyiv (US :24): нічого нового; car detailing вже 29 заявок; Webflow UK 2129294148333189874 — senior/expert, 22 інвайти, PDF, пропуск; інвайтів 0
 - 2026-12-05 21:33 Kyiv (quick :32): нічого нового; Front-End Development — старі/full-time/дешеві; інвайтів 0
 - 2026-12-05 21:40 Kyiv (US :39): нічого нового; Responsive Design — вже бачені/senior/fullstack; інвайтів 0
+- 2026-12-05 21:48 Kyiv (main :47): нічого вартого; WP architectural 2129291403580652274 — 48 заявок за 40 хв, пропуск; Shopify $7 — ферма; car detailing вже 42; інвайтів 0, переглядів 0
