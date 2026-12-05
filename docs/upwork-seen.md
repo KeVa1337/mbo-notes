@@ -1079,3 +1079,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 17:33 Kyiv (scan :32): нічого (WP filmmaker FR 2129235054219318176 — оплата не верифікована; решта бачені); інвайтів 0
 - 2026-12-05 17:40 Kyiv (US :39): нічого (усе бачене); інвайтів 0
 - 2026-12-05 17:49 Kyiv (main :47): alerted Shopify store set up — Full Moon Sound Healing US 2129239727129308687 (hourly, 8 заявок, 6 хв, новий verified, 9 Connects); заявок 44 (+Land of Misk), не переглянуті; інвайтів 0
+- 2026-12-05 17:55 Kyiv (US :54): нічого нового; чернетка заявки Full Moon Sound Healing ($20/год, 9 Connects) чекає «відправ» до 18:07; інвайтів 0
