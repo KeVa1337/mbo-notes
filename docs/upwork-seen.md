@@ -1054,3 +1054,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 11:18 Kyiv (scan :17): нічого (most_recent — без нових; CSS — Trustpilot/відгуки, browser extension IRL 3.91, Shopify mockup вже 36 заявок; Webflow — усе старше доби); інвайтів 0
 - 2026-12-05 11:49 Kyiv (main :47): нічого (Static Website TH 2129144845633312574 — оплата не верифікована, 20–50; Salon Symmetry AU 2129133082002769961 — 32 заявки, $6–10/год, дизайн+лого+тексти; HTML/Elementor — старі/безпека/дизайн); заявок 43, не переглянуті; інвайтів 0
 - 2026-12-05 12:18 Kyiv (scan :17): нічого (most_recent — без нових; Squarespace — усе старше доби/ферми; JavaScript — mobile app, scraping, eSIM, pest control вимагає 3+ кейси); інвайтів 0
+- 2026-12-05 12:49 Kyiv (main :47): нічого (most_recent — без нових; Website Customization/WordPress — старі, Wix, ферми, не веб); заявок 43, не переглянуті; інвайтів 0
