@@ -1087,3 +1087,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 18:33 Kyiv (scan :32): нічого нового; чернетка заявки SEO agency Webflow ($20/год, 14 Connects) чекає «відправ» до 18:47; інвайтів 0
 - 2026-12-05 18:35 Kyiv: SUBMITTED UI/UX Designer + Webflow Developer for an SEO Agency Website (Armenia) job 2129248900149498784, proposal 2129252873167831041 — $20/год, MBO Solutions + LUMEX, 14 Connects, без бусту (кавер «пиши сам» за дозволом Богдана)
 - 2026-12-05 18:40 Kyiv (US :39): нічого (Wix photos page DE — Wix; решта бачені); інвайтів 0
+- 2026-12-05 18:49 Kyiv (main :47): нічого (Front-End HTML agency US 2129248318568400064 — $8–10/год full-time, 364 вакансії, 24 заявки; Moodle LMS — PHP; решта бачені); заявок 45, нові не переглянуті; інвайтів 0
