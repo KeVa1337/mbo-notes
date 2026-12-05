@@ -1119,3 +1119,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 22:25 Kyiv (US :24): нічого нового; WP Nicolle 2129303462441349719 — вже найняли; інвайтів 0
 - 2026-12-05 22:33 Kyiv (quick :32): нічого нового; інвайтів 0
 - 2026-12-05 22:40 Kyiv (US :39): нічого нового; інвайтів 0
+- 2026-12-05 22:48 Kyiv (main :47): нічого вартого; Squarespace Automations 2129315737028246258 — оплата не verified + SEO/email, пропуск; інвайтів 0, переглядів 0
