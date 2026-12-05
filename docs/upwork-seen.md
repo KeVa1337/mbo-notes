@@ -1103,3 +1103,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 20:25 Kyiv (US :24): нічого (Peak Eterna Shopify — приватна домовленість з конкретним фрилансером, уже 1 найнятий); Nine to Eleven вже 20–50 заявок; інвайтів 0
 - 2026-12-05 20:33 Kyiv (scan :32): нічого нового; SEO agency Webflow (наша) — 30 заявок; інвайтів 0
 - 2026-12-05 20:40 Kyiv (US :39): нічого нового; Nine to Eleven — 31 заявка; інвайтів 0
+- 2026-12-05 20:50 Kyiv (main :47): нічого вартого; Shopify Fragrances 2129280642772595287 ($125, 29 заявок) — вимагає дзвінок+dropshipping, пропуск; BigCommerce $50 — ферма; Liferay/Moodle/Perl — не профіль; інвайтів 0, переглядів заявок 0
