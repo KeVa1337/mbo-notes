@@ -1125,3 +1125,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 23:10 Kyiv (US :09): нічого нового; JavaScript — AI/QA/fullstack; інвайтів 0
 - 2026-12-05 23:18 Kyiv (extra :17): нічого нового; Shopify AI $6-7/hr — дешево/AI; інвайтів 0
 - 2026-12-05 23:25 Kyiv (US :24): нічого нового; інвайтів 0
+- 2026-12-05 23:33 Kyiv (quick :32): нічого нового; інвайтів 0
