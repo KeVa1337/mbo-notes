@@ -1067,3 +1067,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 16:10 Kyiv (US :09): нічого (most_recent без нових; Website Customization — старі); інвайтів 0
 - 2026-12-05 16:18 Kyiv (scan :17): нічого (CSS — Workflow troubleshooting US ферма 104 вакансії ~$12, решта бачені); інвайтів 0
 - 2026-12-05 16:25 Kyiv (US :24): нічого (JavaScript — blockchain, meme-coin бот, решта бачені); інвайтів 0
+- 2026-12-05 16:33 Kyiv (scan :32): нічого (Publishing redesign вже 44 заявки; E-Commerce Manager WooCommerce/Etsy — не фронтенд); інвайтів 0
