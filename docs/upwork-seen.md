@@ -1045,3 +1045,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 02:10 Kyiv (US :09): нічого (CSS — без нових; most_recent без нових); інвайтів 0
 - 2026-12-05 02:18 Kyiv (scan :17): нічого (Recreate WP тепер verified, але 20–50 заявок і вже є офер; Landing Page — старі); інвайтів 0
 - 2026-12-05 02:25 Kyiv (US :24): нічого (WP banner plugin UK 2129000155391591616 — клієнт 2.57 рейтинг, ферма 408 вакансій, $6–12; решта бачені); інвайтів 0
+- 2026-12-05 02:33 Kyiv (scan :32): нічого (Shopify — sales/commission, Amazon storefront, checkout error AU вже офер, dropshipping manager); інвайтів 0
