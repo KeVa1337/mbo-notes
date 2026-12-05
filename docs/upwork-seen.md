@@ -1107,3 +1107,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 20:55 Kyiv (US :54): нічого нового; Website Customization — старі/Wix/ферми; інвайтів 0
 - 2026-12-05 21:03 Kyiv (quick :02): нічого нового; Elementor — старі/хакнутий сайт/міграція; інвайтів 0
 - 2026-12-05 21:10 Kyiv (US :09): нічого нового; JavaScript — C#/fullstack/AI/ферма; інвайтів 0
+- 2026-12-05 21:18 Kyiv (extra :17): ALERTED 2129292713715291966 Website Redesign/Update car detailing (hourly, 9 заявок, 5 хв, новий клієнт); інвайтів 0
