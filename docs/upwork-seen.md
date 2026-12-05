@@ -1126,3 +1126,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 23:18 Kyiv (extra :17): нічого нового; Shopify AI $6-7/hr — дешево/AI; інвайтів 0
 - 2026-12-05 23:25 Kyiv (US :24): нічого нового; інвайтів 0
 - 2026-12-05 23:33 Kyiv (quick :32): нічого нового; інвайтів 0
+- 2026-12-05 23:40 Kyiv (US :39): нічого вартого; Christian nonprofit $1400 2129324430702069801 — expert, 5 screening (3 живі сайти), Fluent English, 23 заявки, пропуск; інвайтів 0
