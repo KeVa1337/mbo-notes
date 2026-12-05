@@ -1118,3 +1118,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 22:18 Kyiv (extra :17): нічого нового; Elementor — старі; car detailing 50+; інвайтів 0
 - 2026-12-05 22:25 Kyiv (US :24): нічого нового; WP Nicolle 2129303462441349719 — вже найняли; інвайтів 0
 - 2026-12-05 22:33 Kyiv (quick :32): нічого нового; інвайтів 0
+- 2026-12-05 22:40 Kyiv (US :39): нічого нового; інвайтів 0
