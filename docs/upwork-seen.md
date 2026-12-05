@@ -1059,3 +1059,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 13:50 Kyiv (main :47): нічого (Shopify brand IN 2129159565486786614 — hire rate 28%, 14 Connects при балансі 9; Shopify 404 fix HK — ферма 222 вакансії $10; Senior Shopify UAE — бекенд/платежі; Landing Page — копірайт/GHL); Connects 9; заявок 43, не переглянуті; інвайтів 0
 - 2026-12-05 14:18 Kyiv (scan :17): нічого (most_recent — без нових; CSS — .NET $3/год, Senior Shopify бекенд, решта бачені; Webflow — старі); інвайтів 0
 - 2026-12-05 14:49 Kyiv (main :47): нічого (HTML — Shopify App dev UK 2129190083047019424 бекенд/апка, 27 заявок; E-commerce clothing BR 39 заявок PHP вже найнято; Squarespace — старі); заявок 43, не переглянуті; інвайтів 0
+- 2026-12-05 15:03 Kyiv (scan :02): нічого (most_recent без нових; Elementor — усе старше доби); інвайтів 0
