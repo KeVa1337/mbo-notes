@@ -1093,3 +1093,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 19:10 Kyiv (US :09): alerted Web Developer for Quality Control — Stedastra US 2129257226753102752 ($15–35/год, 14 заявок, 19 хв, 4.93/78%, 20 Connects, скринінг); Wix blog — Wix; інвайтів 0
 - 2026-12-05 19:18 Kyiv (scan :17): нічого нового; Stedastra QA чекає рішення Богдана; інвайтів 0
 - 2026-12-05 19:25 Kyiv (US :24): нічого (усе бачене); інвайтів 0
+- 2026-12-05 19:33 Kyiv (scan :32): нічого (усе бачене); інвайтів 0
