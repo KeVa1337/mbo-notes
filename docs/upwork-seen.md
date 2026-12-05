@@ -1089,3 +1089,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-05 18:40 Kyiv (US :39): нічого (Wix photos page DE — Wix; решта бачені); інвайтів 0
 - 2026-12-05 18:49 Kyiv (main :47): нічого (Front-End HTML agency US 2129248318568400064 — $8–10/год full-time, 364 вакансії, 24 заявки; Moodle LMS — PHP; решта бачені); заявок 45, нові не переглянуті; інвайтів 0
 - 2026-12-05 18:55 Kyiv (US :54): нічого (усе бачене); інвайтів 0
+- 2026-12-05 19:03 Kyiv (scan :02): нічого (WP plugin config UK — ферма 2281 вакансія $15, плагін; решта бачені); інвайтів 0
