@@ -1205,3 +1205,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 20:19 Kyiv (extra :17): alerted 2129635258941036350 CPA firm redesign $300, 22 заявки, новий клієнт US; інвайтів 0
 - 2026-12-06 20:25 Kyiv (US :24): нічого; WP blog styling PAK $5 — ферма (1476 наймів, ~$23); Poland tech — не verified; інвайтів 0
 - 2026-12-06 20:33 Kyiv (quick :32): нічого; WP trainer US $20 — 5 год Zoom-дзвінків англ., skip; інвайтів 0
+- 2026-12-06 20:40 Kyiv (US :39): нічого; Full Stack AI US $1200 — AI/бекенд, skip; інвайтів 0
