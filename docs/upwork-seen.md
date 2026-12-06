@@ -1180,3 +1180,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 17:10 Kyiv (US :09): нічого нового; Firebase/SwiftUI — мобільне, skip; інвайтів 0
 - 2026-12-06 17:18 Kyiv (extra :17): нічого нового; інвайтів 0
 - 2026-12-06 17:25 Kyiv (US :24): нічого нового; інвайтів 0
+- 2026-12-06 17:33 Kyiv (quick :32): нічого нового; Shopify site+ads US — маркетинг/реклама, skip; інвайтів 0
