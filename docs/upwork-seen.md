@@ -1182,3 +1182,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 17:25 Kyiv (US :24): нічого нового; інвайтів 0
 - 2026-12-06 17:33 Kyiv (quick :32): нічого нового; Shopify site+ads US — маркетинг/реклама, skip; інвайтів 0
 - 2026-12-06 17:40 Kyiv (US :39): нічого вартого; Elementor Patchup — найнято; WP Developer SA $5 — ферма; WP ecommerce cart US $300 24 заявки — WooCommerce, skip; інвайтів 0
+- 2026-12-06 17:48 Kyiv (main :47): нічого нового вартого; full-stack rebuild UK $700 — full-stack, 20–50, 4 год, skip; інвайтів 0, переглядів без змін
