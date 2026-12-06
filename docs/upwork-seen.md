@@ -1220,3 +1220,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 22:10 Kyiv (US :09): нічого нового; інвайтів 0
 - 2026-12-06 22:18 Kyiv (extra :17): нічого вартого; Hair&Beauty WP+WooCommerce US $305 — WooCommerce, skip; Bug Fixing вже 8 заявок, 1 на співбесіді; інвайтів 0
 - 2026-12-06 22:25 Kyiv (US :24): нічого; Sahlbuy e-com+apps PAK — PHP/сервер/апки, skip; інвайтів 0
+- 2026-12-06 22:33 Kyiv (quick :32): нічого нового; Bug Fixing вже 10 заявок; інвайтів 0
