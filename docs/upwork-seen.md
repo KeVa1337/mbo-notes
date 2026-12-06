@@ -1246,3 +1246,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 00:52 Kyiv: SUBMITTED proposal 2129710035113197569 на «Website» (Michael, US) 2129708134475001984, $25/h, 11 Connects (баланс ~155), без бусту (лише 1 буст 29 — топ-слот за 3 Connects), портфоліо HTML 2126056806560780288; кавер Claude («пиши і відправляй»)
 - 2026-12-07 00:55 Kyiv (US :54): нічого нового; інвайтів 0; Michael «Website» вже 5-10 заявок
 - 2026-12-07 01:03 Kyiv (quick :02): нічого нового; інвайтів 0; Michael вже 10-15 заявок
+- 2026-12-07 01:10 Kyiv (US :09): нічого нового (Squarespace — старі/ферми/Wix); інвайтів 0
