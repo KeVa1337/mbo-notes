@@ -1249,3 +1249,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 01:10 Kyiv (US :09): нічого нового (Squarespace — старі/ферми/Wix); інвайтів 0
 - 2026-12-07 01:18 Kyiv: SUBMITTED proposal 2129716582981959681 на Beauty & Hair App website (CA, 4.97, $7.5k) 2129377267423204256, $20/h (бюджет клієнта $80-150), 18 Connects (баланс ~137), без бусту (топ-бусти 76/75/72/31); кавер Claude («пиши і подавайся»), чесно: Bluehost не використовував. Також переглянуто Skylight Forestry 2129702878535157814 ($500 WP/WPBakery, вже 1 offer) — не подавались.
 - 2026-12-07 01:19 Kyiv (extra :17): нічого нового (Elementor — старі, 25-48 заявок); інвайтів 0
+- 2026-12-07 01:25 Kyiv (US :24): нічого нового (US Webflow+GoHighLevel $1500 2129717486455489728 — expert, GHL/Stripe/CRM, клон чужого сайту — пропуск); інвайтів 0; Michael 18 заявок
