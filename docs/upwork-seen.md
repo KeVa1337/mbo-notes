@@ -1251,3 +1251,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 01:19 Kyiv (extra :17): нічого нового (Elementor — старі, 25-48 заявок); інвайтів 0
 - 2026-12-07 01:25 Kyiv (US :24): нічого нового (US Webflow+GoHighLevel $1500 2129717486455489728 — expert, GHL/Stripe/CRM, клон чужого сайту — пропуск); інвайтів 0; Michael 18 заявок
 - 2026-12-07 01:33 Kyiv (quick :32): нічого нового (AU Forminator→Brevo webhook $20 2129717305362641024 — інтеграція/автоматизація, не фронтенд); інвайтів 0; Michael: 20-50 заявок, 1 invited to interview (не ми)
+- 2026-12-07 01:40 Kyiv (US :39): нічого нового; інвайтів 0
