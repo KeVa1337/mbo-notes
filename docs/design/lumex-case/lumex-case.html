@@ -1,0 +1,172 @@
+<title>LUMEX Case Study</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;500;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed and premium, like a studio case study
+   IDEA the product is the light in a dark room
+   PICTURE full-bleed photo of the glowing acrylic panel, giant LUMEX cropped by the bottom edge
+   COLOUR black ground, white ink, one magenta accent taken from the photo
+   TYPE Inter Tight 200/800 display + Inter text
+   LAYOUT laptop: photo fills the screen, micro text in corners, title bottom-left; phone: photo band, title under it */
+:root{color-scheme:dark;--bg:#050506;--ink:#f4f4f6;--mute:#8d8d96;--line:#232328;--neon:#ff2a9a}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(48px,7vw,120px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.disp{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.03em;line-height:1.02}
+.micro{font-size:13px;line-height:1.35;color:var(--mute)}
+.micro b{color:var(--ink);font-weight:500;display:block}
+/* hero */
+.hero{position:relative;height:min(100svh,940px);min-height:620px;overflow:hidden;background:#000}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%;transform:scale(1.04);animation:drift 14s ease-out forwards}
+@keyframes drift{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.75) 0%,rgba(0,0,0,.2) 45%,transparent 70%),linear-gradient(0deg,#050506 0%,transparent 35%)}
+.hero .top{position:absolute;z-index:2;top:calc(env(safe-area-inset-top,0px) + 24px);left:0;right:0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.hero .lede{position:absolute;z-index:2;left:0;right:0;bottom:clamp(110px,17vw,250px)}
+.hero h1{font-weight:300;font-size:clamp(34px,4.4vw,60px);max-width:9.5em}
+.hero .lede p{margin-top:18px;max-width:28em;color:#c9c9d0}
+.giant{position:absolute;z-index:1;left:-.04em;right:0;bottom:-.2em;font-family:"Inter Tight",sans-serif;font-weight:800;font-size:clamp(120px,27vw,420px);letter-spacing:-.07em;line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.28);white-space:nowrap;user-select:none;pointer-events:none}
+/* facts */
+.facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,96px);align-items:start}
+.facts h2{font-weight:300;font-size:clamp(28px,3.6vw,48px)}
+.facts h2 span{color:var(--mute)}
+table{width:100%;border-collapse:collapse}
+td{padding:18px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--mute);width:36%}
+/* story */
+.story{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,96px);align-items:center}
+.shot{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:2/3;max-height:760px}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot .micro{position:absolute;left:18px;bottom:16px;color:#fff;opacity:.75}
+.big{font-weight:300;font-size:clamp(38px,5vw,68px);margin-bottom:44px}
+.story h3{font-size:20px;font-weight:500;margin-bottom:8px}
+.story .txt>div+div{margin-top:36px}
+.story .txt p{color:#b6b6be;max-width:30em}
+/* phone */
+.cfg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,6vw,96px);align-items:center}
+.cfg h2{font-weight:300;font-size:clamp(34px,4.4vw,58px)}
+.cfg p{color:#b6b6be;max-width:28em;margin-top:18px}
+.phonewrap{display:grid;place-items:center;background:radial-gradient(60% 50% at 50% 50%,#2a0718,#0d0d10);border-radius:28px;padding:clamp(28px,4vw,56px)}
+.phone{width:min(270px,100%);aspect-ratio:9/19;border-radius:42px;background:#0b0b0d;border:9px solid #2a2a30;box-shadow:0 30px 80px -20px rgba(255,42,154,.4),inset 0 0 0 1px #3a3a42;padding:16px 13px;display:flex;flex-direction:column;gap:12px}
+.notch{width:36%;height:18px;background:#000;border-radius:12px;margin:0 auto 2px}
+.ph-prev{flex:1;border-radius:18px;overflow:hidden;position:relative;background:#000}
+.ph-prev img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 45%;transition:filter .3s}
+.ph-t{font:500 13px Inter;color:#fff;display:flex;justify-content:space-between}
+.ph-row{display:flex;gap:8px;justify-content:center}
+.chip{width:28px;height:28px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0}
+.chip[aria-pressed=true]{border-color:#fff}
+.sz{flex:1;font:500 12px Inter;color:#ddd;background:#1a1a1e;border:1px solid #2c2c33;border-radius:10px;padding:9px 0;cursor:pointer}
+.sz[aria-pressed=true]{background:#fff;color:#000}
+.buy{background:var(--neon);color:#fff;border:0;border-radius:14px;padding:12px 14px;font:500 14px Inter;display:flex;justify-content:space-between}
+/* timeline */
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:48px}
+.tl>div{border-top:1px solid var(--line);padding-top:18px;position:relative}
+.tl>div::before{content:"";position:absolute;top:-1px;left:0;width:36%;height:1px;background:var(--neon)}
+.tl h4{font-weight:500;font-size:18px;margin:6px 0 10px}
+.tl p{color:#9d9da6;font-size:15px}
+.end{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:48px}
+.end .disp{font-weight:200;font-size:clamp(44px,8vw,120px)}
+.note{color:var(--mute);font-size:13px;max-width:26em}
+@media(max-width:860px){.facts,.story,.cfg{grid-template-columns:1fr}.tl{grid-template-columns:repeat(2,minmax(0,1fr))}.shot{aspect-ratio:4/5}}
+@media(max-width:600px){.hero{height:auto;min-height:0;padding-bottom:40px}.hero img{position:relative;height:62svh;object-position:74% 50%}.hero::after{background:linear-gradient(0deg,#050506 2%,transparent 30%)}.hero .lede{position:relative;bottom:auto;margin-top:-90px}.giant{bottom:auto;top:calc(62svh - .62em);font-size:30vw}.tl{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.hero img{animation:none;transform:none}}
+</style>
+
+<header class="hero">
+  <img src="hero.jpg" alt="Acrylic wall panel with a car drawing glowing magenta on a dark concrete wall">
+  <div class="top pad"><div class="wrap" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;width:100%">
+    <div class="micro"><b>Project</b>LUMEX</div>
+    <div class="micro"><b>Type</b>Own business, live store</div>
+    <div class="micro"><b>Built by</b>Bogdan M.</div>
+    <div class="micro"><b>Year</b>2024 to now</div>
+  </div></div>
+  <div class="giant" aria-hidden="true">LUMEX</div>
+  <div class="lede pad"><div class="wrap">
+    <h1 class="disp">Light you hang on the wall.</h1>
+    <p>A store website for my own brand of acrylic car art with LED backlight. Built for the phone, because almost every buyer comes from Instagram.</p>
+  </div></div>
+</header>
+
+<section class="band pad">
+  <div class="wrap facts">
+    <h2 class="disp">The site that turned messages into orders. <span>Most sales now come through it.</span></h2>
+    <table>
+      <tr><td>Client</td><td>LUMEX, my own business</td></tr>
+      <tr><td>Category</td><td>LED wall art, car culture</td></tr>
+      <tr><td>Scope</td><td>Website, product configurator, order flow</td></tr>
+      <tr><td>Stack</td><td>HTML, CSS, JavaScript, mobile-first</td></tr>
+      <tr><td>Status</td><td>Live at lumex-ua.com</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="band pad" style="padding-top:0">
+  <div class="wrap story">
+    <figure class="shot"><img src="edge.jpg" alt="Close-up of a glowing acrylic edge with a car engraving"><figcaption class="micro">Detail: LED light through 8 mm acrylic</figcaption></figure>
+    <div class="txt">
+      <h2 class="disp big">Designed around<br>the buyer's phone.</h2>
+      <div><h3>Problem</h3><p>Selling through direct messages was slow. People asked the same questions about sizes, colours and price, and many left before ordering.</p></div>
+      <div><h3>Solution</h3><p>One page where a buyer picks the car, the glow colour and the size, sees the price at once and sends the order to Telegram or Instagram in one tap.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band pad" style="padding-top:0">
+  <div class="wrap cfg">
+    <div>
+      <h2 class="disp">Pick a colour.<br>See the price.<br>Order.</h2>
+      <p>The configurator answers the three questions buyers asked most, before they need to ask. Try it on the phone.</p>
+    </div>
+    <div class="phonewrap">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="ph-prev"><img id="pv" src="hero.jpg" alt=""></div>
+        <div class="ph-t"><span id="cname"></span><span id="sname"></span></div>
+        <div class="ph-row" id="chips"></div>
+        <div class="ph-row" id="sizes"></div>
+        <button class="buy" type="button"><span>Order in Telegram</span><span id="price"></span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band pad" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="disp big" style="margin-bottom:0">How it was built</h2>
+    <div class="tl">
+      <div><span class="micro">Phase 01</span><h4>Listen</h4><p>Collected the questions buyers asked most in direct messages.</p></div>
+      <div><span class="micro">Phase 02</span><h4>Structure</h4><p>Turned those answers into one short page: product, options, price, order.</p></div>
+      <div><span class="micro">Phase 03</span><h4>Build</h4><p>Mobile-first layout, live configurator, fast loading in Instagram's browser.</p></div>
+      <div><span class="micro">Phase 04</span><h4>Tune</h4><p>Adjusted texts and buttons after watching how real customers ordered.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band pad" style="padding-top:0">
+  <div class="wrap end">
+    <div class="disp">Your site next.</div>
+    <p class="note">Presentation concept for the LUMEX case. Photos are generated visuals; prices in the phone are sample values.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const colors=[["#ff2a9a","Magenta",0],["#2ee6ff","Ice",-128],["#ffcf3e","Gold",-212],["#8b5cff","Violet",-50]];
+  const sizes=[["S","60 cm",49],["M","90 cm",69],["L","120 cm",99]];
+  let c=0,z=1;
+  const $=id=>document.getElementById(id);
+  function render(){
+    $("chips").innerHTML=colors.map((k,i)=>`<button class="chip" type="button" aria-label="${k[1]}" aria-pressed="${i===c}" data-c="${i}" style="background:${k[0]}"></button>`).join("");
+    $("sizes").innerHTML=sizes.map((k,i)=>`<button class="sz" type="button" aria-pressed="${i===z}" data-z="${i}">${k[0]}</button>`).join("");
+    $("price").textContent="$"+sizes[z][2];
+    $("cname").textContent=colors[c][1];
+    $("sname").textContent=sizes[z][1];
+    $("pv").style.filter=`hue-rotate(${colors[c][2]}deg) saturate(1.1)`;
+  }
+  $("chips").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(b){c=+b.dataset.c;render()}});
+  $("sizes").addEventListener("click",e=>{const b=e.target.closest("[data-z]");if(b){z=+b.dataset.z;render()}});
+  render();
+}
+</script>
