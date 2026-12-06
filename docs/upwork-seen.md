@@ -1243,3 +1243,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 00:34 Kyiv (quick :32): нічого нового (Webflow — старі, 21-43 заявки); інвайтів 0; NL WhatsApp вже 15-20 заявок
 - 2026-12-07 00:40 Kyiv (US :39): нічого нового (JS — бекенд/PHP/софт, не фронтенд); інвайтів 0
 - 2026-12-07 00:49 Kyiv (main :47): ALERTED 2129708134475001984 «Website» US — полірування HTML/CSS/JS сайту відеомонтажера (speed, animations, mobile), hourly, <5 заявок, 11 Connects, клієнт новий 50% hire; лист адресований «Garrett» (1 інвайт). Інвайтів 0; заявки без змін (NL і Canada не переглянуті)
+- 2026-12-07 00:52 Kyiv: SUBMITTED proposal 2129710035113197569 на «Website» (Michael, US) 2129708134475001984, $25/h, 11 Connects (баланс ~155), без бусту (лише 1 буст 29 — топ-слот за 3 Connects), портфоліо HTML 2126056806560780288; кавер Claude («пиши і відправляй»)
