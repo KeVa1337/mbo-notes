@@ -1192,3 +1192,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 18:40 Kyiv (US :39): нічого нового; інвайтів 0
 - 2026-12-06 18:48 Kyiv (main :47): нічого вартого; WooCommerce dev UK (3.69) — skip; інвайтів 0, переглядів без змін
 - 2026-12-06 18:55 Kyiv (US :54): нічого; QA tester Ukraine Cyprus $5 — не фронтенд, вимога країни, ферма (468 наймів); інвайтів 0
+- 2026-12-06 19:03 Kyiv (quick :02): нічого нового; інвайтів 0
