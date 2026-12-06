@@ -1187,3 +1187,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 18:03 Kyiv (quick :02): нічого нового; інвайтів 0
 - 2026-12-06 18:10 Kyiv (US :09): нічого нового; інвайтів 0
 - 2026-12-06 18:18 Kyiv (extra :17): нічого вартого; Dashboard UI Designer $20 — лише дизайн, skip; інвайтів 0
+- 2026-12-06 18:25 Kyiv (US :24): нічого нового; інвайтів 0
