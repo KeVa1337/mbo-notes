@@ -1248,3 +1248,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 01:03 Kyiv (quick :02): нічого нового; інвайтів 0; Michael вже 10-15 заявок
 - 2026-12-07 01:10 Kyiv (US :09): нічого нового (Squarespace — старі/ферми/Wix); інвайтів 0
 - 2026-12-07 01:18 Kyiv: SUBMITTED proposal 2129716582981959681 на Beauty & Hair App website (CA, 4.97, $7.5k) 2129377267423204256, $20/h (бюджет клієнта $80-150), 18 Connects (баланс ~137), без бусту (топ-бусти 76/75/72/31); кавер Claude («пиши і подавайся»), чесно: Bluehost не використовував. Також переглянуто Skylight Forestry 2129702878535157814 ($500 WP/WPBakery, вже 1 offer) — не подавались.
+- 2026-12-07 01:19 Kyiv (extra :17): нічого нового (Elementor — старі, 25-48 заявок); інвайтів 0
