@@ -1236,3 +1236,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 00:03 Kyiv (quick :02): нічого нового (US Wix kids — Wix/SEO, пропуск); інвайтів 0
 - 2026-12-07 00:10 Kyiv (US :09): нічого нового (US Shopify Assistance 2129684203738198615 — інвентар/доставка, клієнт 3.46, 24 заявки); інвайтів 0; Canada WP 39 заявок
 - 2026-12-07 00:18 Kyiv (extra :17): NL Website Redesign + WhatsApp 2129699968860254807 (WP, $8-18/h, 5-10 заявок, 7 хв) — пропуск: hire rate 38% (<50%), 18 Connects, останній найм 2021; інвайтів 0
+- 2026-12-07 00:25 Kyiv (US :24): нічого нового (US Fitness Superstore Figma UI/UX 2129702885488095360 — лише дизайн; DE e-com manager; Cartie sales — не веб); інвайтів 0. NL WhatsApp redesign — Богдан розглядає, підказки дано
