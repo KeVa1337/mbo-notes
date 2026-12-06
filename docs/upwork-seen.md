@@ -1166,3 +1166,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 14:48 Kyiv (main :47): нічого вартого; WP Belgium $30 — вже найнято; інвайтів 0, переглядів без змін
 - 2026-12-06 15:03 Kyiv (quick :02): нічого нового; інвайтів 0
 - 2026-12-06 15:18 Kyiv (extra :17): нічого нового; Swiss Claude-deploy $10 — повтор (ферма); Shopify — VA/маркетинг; інвайтів 0
+- 2026-12-06 15:33 Kyiv (quick :32): нічого нового; інвайтів 0
