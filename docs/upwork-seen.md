@@ -1186,3 +1186,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 17:55 Kyiv (US :54): нічого вартого; Shopify GA4/GTM tracking AU $50 (29 заявок) — аналітика, skip; COO e-com — не веб; інвайтів 0
 - 2026-12-06 18:03 Kyiv (quick :02): нічого нового; інвайтів 0
 - 2026-12-06 18:10 Kyiv (US :09): нічого нового; інвайтів 0
+- 2026-12-06 18:18 Kyiv (extra :17): нічого вартого; Dashboard UI Designer $20 — лише дизайн, skip; інвайтів 0
