@@ -1157,3 +1157,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 10:18 Kyiv (extra :17): ALERTED 2129483225468746482 ReBuild PSD→HTML one page boat ($60, 15-20 заявок, клієнт Lasse 4.89/91%, screening: валюта — лише kr./DKK); інвайтів 0
 - 2026-12-06 10:48 Kyiv (main :47): нічого нового; PSD→HTML Данія вже 31 заявка; Payhip — найнято; NextJS-ферма; інвайтів 0, змін у переглядах немає
 - 2026-12-06 11:18 Kyiv (extra :17): нічого вартого; VIZCORE Hi-Vis 2129499169330638351 — WooCommerce+SEO, 23 заявки, пропуск; інвайтів 0
+- 2026-12-06 11:48 Kyiv (main :47): нічого вартого; jewelry Shopify templates 2129507961636204047 — Figma-дизайн, пропуск; інвайтів 0, переглядів без змін
