@@ -1224,3 +1224,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 22:40 Kyiv (US :39): нічого; Marketing Coordinator US — Google Ads/SEO/VA мікс, skip; інвайтів 0
 - 2026-12-06 22:48 Kyiv (main :47): нічого нового вартого (Cartie — sales, не веб); інвайтів 0, переглядів без змін (44 заявки)
 - 2026-12-06 22:55 Kyiv (US :54): alerted 2129678256266151104 WP 1-page Canada $15–30/h, 5 заявок, новий verified; інвайтів 0
+- 2026-12-06 23:10 Kyiv: SUBMITTED proposal 2129682038564954113 на 2129678256266151104 (WP 1–2 page, Canada) — $20/h, 8 Connects, без бусту, highlight WP 2127204210811662336; кавер написав Claude («пиши сам»), Богдан сказав «відправ». Connects ~184
