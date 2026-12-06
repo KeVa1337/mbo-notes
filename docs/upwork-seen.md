@@ -1149,3 +1149,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 02:10 Kyiv (US :09): нічого нового; Webflow $10 — 12 заявок; інвайтів 0
 - 2026-12-06 02:18 Kyiv (extra :17): нічого нового; інвайтів 0
 - 2026-12-06 02:25 Kyiv (US :24): нічого нового; інвайтів 0
+- 2026-12-06 02:33 Kyiv (quick :32): нічого вартого; Template Cloning Snapps.ai $2500 2129371602537501600 — hire rate 33%, 20 Connects, пропуск; інвайтів 0
