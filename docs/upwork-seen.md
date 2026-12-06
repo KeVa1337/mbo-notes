@@ -1214,3 +1214,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 21:25 Kyiv (US :24): нічого; Kajabi NG — не наш стек/маркетинг; CPA вже 34 заявки; інвайтів 0
 - 2026-12-06 21:33 Kyiv (quick :32): нічого нового; інвайтів 0
 - 2026-12-06 21:40 Kyiv (US :39): alerted 2129660407205837554 WP German news page $8–16/h, 3 заявки, новий DE; Shopify Atelier restyle KW 2129656476495254380 — вимагає live Shopify-лінки, skip; інвайтів 0
+- 2026-12-06 21:48 Kyiv (main :47): нічого нового; German WP вже 10–15 заявок; активних заявок 44 (було 45 — одна закрилась/архів); інвайтів 0, переглядів без змін
