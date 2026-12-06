@@ -1200,3 +1200,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 19:40 Kyiv (US :39): нічого; WP SEO keyword research India — SEO, skip; інвайтів 0
 - 2026-12-06 19:48 Kyiv (main :47): нічого вартого; UI/UX audit SaaS UK — дизайн/аудит, Wix Polished Kids — Wix+SEO, QA Ukraine — ферма; інвайтів 0, переглядів без змін
 - 2026-12-06 19:55 Kyiv (US :54): нічого; Software Dev data-driven UA — бекенд/Python, skip; інвайтів 0
+- 2026-12-06 20:03 Kyiv (quick :02): нічого нового; інвайтів 0
