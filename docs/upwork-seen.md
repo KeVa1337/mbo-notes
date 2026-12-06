@@ -1168,3 +1168,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 15:18 Kyiv (extra :17): нічого нового; Swiss Claude-deploy $10 — повтор (ферма); Shopify — VA/маркетинг; інвайтів 0
 - 2026-12-06 15:33 Kyiv (quick :32): нічого нового; інвайтів 0
 - 2026-12-06 15:48 Kyiv (main :47): нічого нового вартого (Elementor UK $25 — 36 заявок і 9 год; решта — бекенд/лонг-терм/50+); інвайтів 0, переглядів без змін
+- 2026-12-06 16:03 Kyiv (quick :02): alerted 2129573823137010592 Landing Online School $10, 20–50, US 5.0/95%; інвайтів 0
