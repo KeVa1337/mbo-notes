@@ -1196,3 +1196,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 19:10 Kyiv (US :09): нічого нового; інвайтів 0
 - 2026-12-06 19:18 Kyiv (extra :17): нічого вартого; Shopify Loop Subscriptions AU $50 — налаштування апки, skip; dropshipping research — не веб; інвайтів 0
 - 2026-12-06 19:25 Kyiv (US :24): нічого нового; інвайтів 0
+- 2026-12-06 19:33 Kyiv (quick :32): нічого вартого; Junior Full-Stack PH 2129609946123432535 — PHP/Node бекенд, skip; інвайтів 0
