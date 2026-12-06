@@ -1170,3 +1170,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 15:48 Kyiv (main :47): нічого нового вартого (Elementor UK $25 — 36 заявок і 9 год; решта — бекенд/лонг-терм/50+); інвайтів 0, переглядів без змін
 - 2026-12-06 16:03 Kyiv (quick :02): alerted 2129573823137010592 Landing Online School $10, 20–50, US 5.0/95%; інвайтів 0
 - 2026-12-06 16:10 Kyiv (US :09): нічого нового; Online School вже alerted, Squarespace Nigeria — ферма (повтор); інвайтів 0
+- 2026-12-06 16:19 Kyiv (extra :17): alerted 2129579546076501822 Elementor Patchup $75, 5–10, UK 4.98/98% (Adam); інвайтів 0
