@@ -1206,3 +1206,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 20:25 Kyiv (US :24): нічого; WP blog styling PAK $5 — ферма (1476 наймів, ~$23); Poland tech — не verified; інвайтів 0
 - 2026-12-06 20:33 Kyiv (quick :32): нічого; WP trainer US $20 — 5 год Zoom-дзвінків англ., skip; інвайтів 0
 - 2026-12-06 20:40 Kyiv (US :39): нічого; Full Stack AI US $1200 — AI/бекенд, skip; інвайтів 0
+- 2026-12-06 20:49 Kyiv (main :47): нічого вартого; FOMO Finds Shopify DTC 2129633065832837248 — вимагає досвід Amazon MCF + 3 Shopify-магазини, 20 Connects, skip; Shopify setup NG $30 2129589667737899884 — тиждень роботи + листинг за $30, вимагає приклади Shopify, skip; Meta Ads — маркетинг; інвайтів 0, переглядів без змін
