@@ -1173,3 +1173,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 16:19 Kyiv (extra :17): alerted 2129579546076501822 Elementor Patchup $75, 5–10, UK 4.98/98% (Adam); інвайтів 0
 - 2026-12-06 16:25 Kyiv (US :24): нічого нового; Elementor Patchup вже 10–15 заявок (alerted раніше); інвайтів 0
 - 2026-12-06 16:33 Kyiv (quick :32): нічого нового; Elementor Patchup вже 26 заявок, Online School 39; WP image upload fix UK $30 — PHP/плагіни, skip; інвайтів 0
+- 2026-12-06 16:40 Kyiv (US :39): нічого нового; Shopify+AI automation, Omnisend email design — skip; інвайтів 0
