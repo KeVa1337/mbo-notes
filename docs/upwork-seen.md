@@ -1211,3 +1211,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 21:03 Kyiv (quick :02): нічого нового; інвайтів 0
 - 2026-12-06 21:10 Kyiv (US :09): нічого; Shopify 2.0 Theme Dev UAE 2129653021763523488 — expert Liquid, вимагає 2–3 Shopify-магазини, 20 Connects, skip (чесність); інвайтів 0
 - 2026-12-06 21:19 Kyiv (extra :17): alerted 2129655150616474199 Website Bug Fixing $5, 1 заявка, PAK 5.0/100%; інвайтів 0
+- 2026-12-06 21:25 Kyiv (US :24): нічого; Kajabi NG — не наш стек/маркетинг; CPA вже 34 заявки; інвайтів 0
