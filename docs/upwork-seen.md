@@ -1222,3 +1222,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 22:25 Kyiv (US :24): нічого; Sahlbuy e-com+apps PAK — PHP/сервер/апки, skip; інвайтів 0
 - 2026-12-06 22:33 Kyiv (quick :32): нічого нового; Bug Fixing вже 10 заявок; інвайтів 0
 - 2026-12-06 22:40 Kyiv (US :39): нічого; Marketing Coordinator US — Google Ads/SEO/VA мікс, skip; інвайтів 0
+- 2026-12-06 22:48 Kyiv (main :47): нічого нового вартого (Cartie — sales, не веб); інвайтів 0, переглядів без змін (44 заявки)
