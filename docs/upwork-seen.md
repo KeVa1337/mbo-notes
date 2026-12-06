@@ -1176,3 +1176,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 16:40 Kyiv (US :39): нічого нового; Shopify+AI automation, Omnisend email design — skip; інвайтів 0
 - 2026-12-06 16:48 Kyiv (main :47): нічого нового вартого (Shopify — маркетинг/VA/AI; Squarespace — SEO/Wix/ферми); інвайтів 0, переглядів без змін (45 заявок)
 - 2026-12-06 16:55 Kyiv (US :54): нічого нового; Elementor Patchup — клієнт уже запросив 2 на співбесіду; інвайтів 0
+- 2026-12-06 17:03 Kyiv (quick :02): нічого нового; Elementor Patchup — 46 заявок, 3 на співбесіді; інвайтів 0
