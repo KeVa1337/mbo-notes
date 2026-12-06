@@ -1233,3 +1233,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 23:40 Kyiv (US :39): нічого нового (US Marketing Coordinator 2129672543466358838 $7-15/h — Google Ads/VA, не фронтенд); інвайтів 0
 - 2026-12-06 23:48 Kyiv (main :47): нічого нового (Front-End/Elementor — старі або 39-48 заявок); інвайтів 0; заявки без змін (Canada WP не переглянута)
 - 2026-12-06 23:55 Kyiv (US :54): нічого нового (Kenya job website 2129645150465295552 — розмито, PHP/SEO, без історії); інвайтів 0; Canada WP вже 36 заявок
+- 2026-12-07 00:03 Kyiv (quick :02): нічого нового (US Wix kids — Wix/SEO, пропуск); інвайтів 0
