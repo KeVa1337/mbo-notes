@@ -1178,3 +1178,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 16:55 Kyiv (US :54): нічого нового; Elementor Patchup — клієнт уже запросив 2 на співбесіду; інвайтів 0
 - 2026-12-06 17:03 Kyiv (quick :02): нічого нового; Elementor Patchup — 46 заявок, 3 на співбесіді; інвайтів 0
 - 2026-12-06 17:10 Kyiv (US :09): нічого нового; Firebase/SwiftUI — мобільне, skip; інвайтів 0
+- 2026-12-06 17:18 Kyiv (extra :17): нічого нового; інвайтів 0
