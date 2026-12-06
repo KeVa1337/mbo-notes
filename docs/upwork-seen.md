@@ -1209,3 +1209,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-06 20:49 Kyiv (main :47): нічого вартого; FOMO Finds Shopify DTC 2129633065832837248 — вимагає досвід Amazon MCF + 3 Shopify-магазини, 20 Connects, skip; Shopify setup NG $30 2129589667737899884 — тиждень роботи + листинг за $30, вимагає приклади Shopify, skip; Meta Ads — маркетинг; інвайтів 0, переглядів без змін
 - 2026-12-06 20:55 Kyiv (US :54): нічого; IMXAL e-com — вже найнято; AI SaaS — бекенд/AI; інвайтів 0
 - 2026-12-06 21:03 Kyiv (quick :02): нічого нового; інвайтів 0
+- 2026-12-06 21:10 Kyiv (US :09): нічого; Shopify 2.0 Theme Dev UAE 2129653021763523488 — expert Liquid, вимагає 2–3 Shopify-магазини, 20 Connects, skip (чесність); інвайтів 0
