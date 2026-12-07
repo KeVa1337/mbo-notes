@@ -1358,3 +1358,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 23:39 Kyiv (US): нічого (ActiveCampaign→MailerLite — автоматизації, пропуск); інвайтів 0
 - 2026-12-07 23:47 Kyiv (main): ALERTED 2130049436042359383 Shopify Social Media Integration (UK, $60, 18, hire 81%, 4.86★, 14 Connects); заявки: змін немає (переглянуто лише Beauty app); інвайтів 0
 - 2026-12-07 23:53 Kyiv: SUBMITTED 2130049436042359383 Shopify Social Media Integration (UK) $60 fixed, 14 Connects, no boost, короткий кавер (proposal 2130057919736446977); Connects 71
+- 2026-12-07 23:54 Kyiv (US): нічого (Webflow — старі/DACH/наймали); інвайтів 0
