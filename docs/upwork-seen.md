@@ -1258,3 +1258,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 02:10 Kyiv (US :09): нічого нового (Web Design — архітектура/UI-дизайнер/full-time; NL-клієнт нашої WhatsApp-заявки має ще вакансію Wall-Panel Sales 2129701711533030130 — там вже 1 найм); інвайтів 0
 - 2026-12-07 02:32 Kyiv: ПОРТФОЛІО 17→7 (Богдан «так»), 10 робіт знято з публікації; правила кавера (бренд+LUMEX вперед) і рівномірна подача додані в handoff
 - 2026-12-07 02:18 Kyiv (extra :17): нічого нового (US Automation Expert AI bots — AI/автоматизація, пропуск); інвайтів 0
+- 2026-12-07 02:35 Kyiv: порядок портфоліо (Богдан «так, порядок»): LUMEX 3D → MBO Solutions → GLOSSLAB → Dentavia → BLADE → WP-фікс → Mobile fix
