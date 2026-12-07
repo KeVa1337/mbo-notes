@@ -1290,3 +1290,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 15:33 Kyiv (:32): nothing. CZ upholstery WP one-page $100 2129930488362856576 — payment not verified. BorderHaul: 1 offer already made (likely not us). Invites 0.
 - 2026-12-07 15:49 Kyiv (:47 main): nothing. CZ upholstery 2129930488362856576 now verified but 20–50 prop + 3 interviewed in 23 min — skip. No proposal changes (50 total, views: Beauty, Shopify). Invites 0.
 - 2026-12-07 16:04 Kyiv (:02): nothing new. Invites 0.
+- 2026-12-07 16:11 Kyiv (:09): nothing. Shopify results = product listing/data entry/marketing — skip. Invites 0.
