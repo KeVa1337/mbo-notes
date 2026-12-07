@@ -1281,3 +1281,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 14:25 Kyiv: SUBMITTED proposal 2129914273907208193 на Vinyl Sign Studio 2129908312694417676, $100 fixed by project, <1 міс, 11 Connects (~125), без бусту (топ 41/40/37/36), портфоліо WP+Mobile; кавер за схемою Самариної, без зовнішнього лінка; Dispute Assistance підтверджено Богданом
 - 2026-12-07 14:49 Kyiv (main :47): нічого нового для автоподачі; Vinyl вже 50+ заявок (наша не переглянута); інвайтів 0
 - 2026-12-07 15:00 Kyiv: фільтр автоподачі розширено (Богдан «так, розширюй»): ≤2 год, ≤20 заявок, ≤18 Connects, ціль ~5/день
+- 2026-12-07 15:25 Kyiv (manual): BorderHaul 2129921485171880064 WP rebuild EN/ES+AWS $500 fixed, 3 prop, 14 Connects — preview $450 ready, waiting Dispute Assistance ack
