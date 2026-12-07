@@ -18,4 +18,5 @@ Use the relevant skill every time instead of improvising (skills live in `.claud
 - Multi-step work (5+ tool calls, research, building cases): `planning-with-files`.
 - Any code or CSS change: `ponytail` (smallest change that fully solves the task).
 - Unclear plan or a big decision: offer `/grill-me` (it only runs when the owner calls it).
+- UI work: `ui-ux-pro-max` before designing, `unslop` before showing a page (no AI look). English text for clients/profile/covers: `humanizer` after translating. Diagrams: `diagram-design`. Trend research: `last30days`. Code review: `ponytail-review`.
 - Also use the built-in skills where they fit (deep-research, copywriting/copy-editing, impeccable/ui-ux-pro-max for UI, artifact skills for pages).
