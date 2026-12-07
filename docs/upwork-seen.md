@@ -1340,3 +1340,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 21:49 Kyiv (:47 main): nothing new. No proposal changes. Invites 0.
 - 2026-12-07 21:55 Kyiv (:54): nothing new. Invites 0.
 - 2026-12-07 22:03 Kyiv (:02): nothing new. Invites 0.
+- 2026-12-07 22:10 Kyiv (:09): CA 'WP redesign + maintenance — RFP attached' 2130028333565983474 (new client, 8 prop, HubSpot/AI SEO, formal RFP doc) — doubtful, mention only. Invites 0.
