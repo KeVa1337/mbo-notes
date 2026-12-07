@@ -1352,3 +1352,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 23:02 Kyiv (quick): ALERTED 2130043034019916044 Web Developer for Website Revamp (UK, $100, 10-15, hire 100%, 5★, 14 Connects); інвайтів 0
 - 2026-12-07 23:12 Kyiv: SUBMITTED 2130043034019916044 Website Revamp (UK) $100 fixed, 14 Connects, no boost (proposal 2130046599195234305); Connects 85
 - 2026-12-07 23:09 Kyiv (US): нічого нового; інвайтів 0; Website Revamp: total_offered=1 (клієнт зробив оффер іншому, ймовірно запрошеному)
+- 2026-12-07 23:17 Kyiv (extra): нічого; Shopify High-Ticket (AU, $50 за преміум-магазин 1-3 міс, 13) — пропуск, бюджет нереальний; інвайтів 0
