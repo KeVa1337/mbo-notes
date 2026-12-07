@@ -1303,3 +1303,5 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 17:25 Kyiv (:24): nothing. ISR WooCommerce site 2129958619839878802 — WooCommerce excluded. Invites 0.
 - 2026-12-07 17:33 Kyiv (:32): nothing new. Invites 0.
 - 2026-12-07 17:40 Kyiv (:39): nothing new. Invites 0.
+- 2026-12-07 17:49 Kyiv (:47 main): Quick Fix IIN 2129965153361160460 $20 passed filter; create preview twice interrupted (approval prompt unanswered, worker restart) — by 18:03 already hired. No proposal changes.
+- 2026-12-07 18:03 Kyiv (:02): ALERTED (not submitted): FR agency Framer designer 2129968856160261950 $120, <5 prop, new verified client — Framer not in profile. Invites 0.
