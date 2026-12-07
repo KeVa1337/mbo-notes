@@ -1317,3 +1317,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 19:19 Kyiv (:17): nothing new. Invites 0.
 - 2026-12-07 19:25 Kyiv (:24): nothing new. Invites 0.
 - 2026-12-07 19:33 Kyiv (:32): nothing (Wix only). Invites 0.
+- 2026-12-07 19:40 Kyiv (:39): nothing. US webmaster 2129992301413230860 — preferred location Africa + 20 Connects, skip. Invites 0.
