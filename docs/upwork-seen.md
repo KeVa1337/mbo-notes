@@ -1359,3 +1359,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 23:47 Kyiv (main): ALERTED 2130049436042359383 Shopify Social Media Integration (UK, $60, 18, hire 81%, 4.86★, 14 Connects); заявки: змін немає (переглянуто лише Beauty app); інвайтів 0
 - 2026-12-07 23:53 Kyiv: SUBMITTED 2130049436042359383 Shopify Social Media Integration (UK) $60 fixed, 14 Connects, no boost, короткий кавер (proposal 2130057919736446977); Connects 71
 - 2026-12-07 23:54 Kyiv (US): нічого (Webflow — старі/DACH/наймали); інвайтів 0
+- 2026-12-08 00:02 Kyiv (quick): ALERTED (виняток, 20 Connects) 2130059957842197234 Claude Artifacts → hosted apps (US, $15-30/h, <5, hire 68%, 4.98★); інвайтів 0
