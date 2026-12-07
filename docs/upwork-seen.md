@@ -1283,3 +1283,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 15:00 Kyiv: фільтр автоподачі розширено (Богдан «так, розширюй»): ≤2 год, ≤20 заявок, ≤18 Connects, ціль ~5/день
 - 2026-12-07 15:25 Kyiv (manual): BorderHaul 2129921485171880064 WP rebuild EN/ES+AWS $500 fixed, 3 prop, 14 Connects — preview $450 ready, waiting Dispute Assistance ack
 - 2026-12-07 15:35 Kyiv SUBMITTED: BorderHaul 2129921485171880064 → proposal 2129922889482825729, $450 fixed, no boost, 14 Connects (Bohdan ack DA)
+- 2026-12-07 15:40 Kyiv PROFILE: skills — Graphic Design → HTML5 (Bohdan ok). Skill #20 now HTML5.
