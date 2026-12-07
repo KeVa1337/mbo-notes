@@ -1353,3 +1353,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 23:12 Kyiv: SUBMITTED 2130043034019916044 Website Revamp (UK) $100 fixed, 14 Connects, no boost (proposal 2130046599195234305); Connects 85
 - 2026-12-07 23:09 Kyiv (US): нічого нового; інвайтів 0; Website Revamp: total_offered=1 (клієнт зробив оффер іншому, ймовірно запрошеному)
 - 2026-12-07 23:17 Kyiv (extra): нічого; Shopify High-Ticket (AU, $50 за преміум-магазин 1-3 міс, 13) — пропуск, бюджет нереальний; інвайтів 0
+- 2026-12-07 23:24 Kyiv (US): нічого; CA WP Redesign + SEO/AEO/HubSpot (RFP PDF, 11) — пропуск, SEO/HubSpot; інвайтів 0
