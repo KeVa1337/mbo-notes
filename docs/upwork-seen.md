@@ -1364,3 +1364,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 00:09 Kyiv (US): нічого (бекенд/AI/ColdFusion); Claude Artifacts уже 10-15 заявок; інвайтів 0
 - 2026-12-08 00:17 Kyiv (extra): нічого; Claude Artifacts вже 62 заявки за 17 хв; інвайтів 0
 - 2026-12-08 00:24 Kyiv (US): нічого (SEO/Meta/дизайн); інвайтів 0
+- 2026-12-08 00:32 Kyiv (quick): нічого; інвайтів 0
