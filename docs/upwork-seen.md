@@ -1363,3 +1363,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 00:06 Kyiv: SUBMITTED 2130059957842197234 Claude Artifacts (US) $25/h, 20 Connects, no boost (proposal 2130061610776756225); Connects 51
 - 2026-12-08 00:09 Kyiv (US): нічого (бекенд/AI/ColdFusion); Claude Artifacts уже 10-15 заявок; інвайтів 0
 - 2026-12-08 00:17 Kyiv (extra): нічого; Claude Artifacts вже 62 заявки за 17 хв; інвайтів 0
+- 2026-12-08 00:24 Kyiv (US): нічого (SEO/Meta/дизайн); інвайтів 0
