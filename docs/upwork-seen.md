@@ -1347,3 +1347,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 22:25 Kyiv (:24): nothing new (YouTube thumbnails = design only). Invites 0.
 - 2026-12-07 22:33 Kyiv (:32): nothing new. Invites 0.
 - 2026-12-07 22:40 Kyiv (:39): nothing new. Invites 0.
+- 2026-12-07 22:49 Kyiv (:47 main): nothing new. Chosen Family already 50+ in 30 min (we were early). No views on today's proposals. Invites 0.
