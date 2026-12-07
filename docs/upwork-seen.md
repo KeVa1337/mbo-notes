@@ -1275,3 +1275,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 12:18 Kyiv (extra :17): нічого, що проходить фільтр автоподачі (нові: SEO copywriter ET not verified; решта старі/вже бачені); інвайтів 0
 - 2026-12-07 12:22 Kyiv: запис досвіду «Workday, Freelancer» видалено (Богдан «прибери»); лишився MBO Solutions
 - 2026-12-07 12:49 Kyiv (main :47): нічого, що проходить фільтр автоподачі (нових немає; Squarespace — старі/ферми); інвайтів 0; заявки без змін
+- 2026-12-07 13:18 Kyiv (extra :17): нічого для автоподачі (NG Pilates Squarespace $5 — ферма 37 вакансій/$390; UK HTML-ads hosting — 20-50, клієнт 4.24; UK UI designer — лише дизайн, 19 заявок); інвайтів 0
