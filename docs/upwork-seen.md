@@ -1276,3 +1276,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 12:22 Kyiv: запис досвіду «Workday, Freelancer» видалено (Богдан «прибери»); лишився MBO Solutions
 - 2026-12-07 12:49 Kyiv (main :47): нічого, що проходить фільтр автоподачі (нових немає; Squarespace — старі/ферми); інвайтів 0; заявки без змін
 - 2026-12-07 13:18 Kyiv (extra :17): нічого для автоподачі (NG Pilates Squarespace $5 — ферма 37 вакансій/$390; UK HTML-ads hosting — 20-50, клієнт 4.24; UK UI designer — лише дизайн, 19 заявок); інвайтів 0
+- 2026-12-07 13:49 Kyiv (main :47): нічого для автоподачі. UA Astro+Sanity 2129903577426450066 (клієнт 4.99, $17.8k, 60% hire, <5 заявок) — пропуск: вимагає живий Astro+headless CMS проєкт, expert, 20 Connects, AWS Amplify. Інвайтів 0; заявки без змін
