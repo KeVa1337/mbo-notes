@@ -166,3 +166,6 @@ Removed: Telegram API, Google Sheets. Added: WordPress, Elementor (practice case
 - SAMARINA 01.12: mirror words from the job text (e.g. 'portfolio', 'details'); 'You can see my portfolio here:'; questions block = 'Could you please clarify some details?' + numbered 1/2/3 lines; keep it short. Send her cover + job together.
 
 - Real personal link (Bohdan, 01.12.2026): LOVES SPORTS AND TRAINS HIMSELF; also has a dog and two rabbits (animals).
+
+## Cover rule (7.12.2026, owner approved)
+First 2 lines: client brand/task + one LUMEX proof. Do not put "everything except LUMEX is a demo" or "I have not used X" up front; never lie, clarify in chat if asked.
