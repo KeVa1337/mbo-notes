@@ -1361,3 +1361,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 23:54 Kyiv (US): нічого (Webflow — старі/DACH/наймали); інвайтів 0
 - 2026-12-08 00:02 Kyiv (quick): ALERTED (виняток, 20 Connects) 2130059957842197234 Claude Artifacts → hosted apps (US, $15-30/h, <5, hire 68%, 4.98★); інвайтів 0
 - 2026-12-08 00:06 Kyiv: SUBMITTED 2130059957842197234 Claude Artifacts (US) $25/h, 20 Connects, no boost (proposal 2130061610776756225); Connects 51
+- 2026-12-08 00:09 Kyiv (US): нічого (бекенд/AI/ColdFusion); Claude Artifacts уже 10-15 заявок; інвайтів 0
