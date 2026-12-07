@@ -1324,3 +1324,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 20:10 Kyiv (:09): nothing new. Pixieset 2129998027087376983 now 21 prop (still waiting Bohdan). Invites 0.
 - 2026-12-07 20:18 Kyiv (:17): nothing new. Invites 0.
 - 2026-12-07 20:25 Kyiv (:24): nothing new. Invites 0.
+- 2026-12-07 20:33 Kyiv (:32): nothing. UK WP Kadence designer $500 2130005864932930135 — payment not verified. Invites 0.
