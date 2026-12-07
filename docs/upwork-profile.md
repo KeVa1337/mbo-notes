@@ -175,3 +175,6 @@ Never lie, but do not volunteer weaknesses: no "demo/practice", "never used X", 
 
 ## Portfolio link rule (7.12.2026, owner approved) — OVERRIDES older notes
 Do NOT put https://mbo-solutions.com/examples/en/ (or any mbo-solutions.com link) in covers/messages: the page has "Hire me on Fiverr" buttons and the logo links to a page with phone/Telegram/Viber/email (Upwork off-platform risk). Use: "You can see my work in my Upwork portfolio." Attach Upwork portfolio items instead.
+
+## Cover template (7.12.2026, Samarina real examples) — use this
+See mbo-notes docs/samarina-covers/README.md. Shape: (A) "Hi! Your job is a great fit for my skills - I specialize in [job words]." or (B) one honest personal line linking Bogdan to the client product as a user. Then "You can see my work in my Upwork portfolio." Then tools in one sentence (only those in the job). Then ONE question CTA, e.g. "Could you please send me a few examples of websites you like?". Answer screening questions personally. Short, no self-praise.
