@@ -1321,3 +1321,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 19:49 Kyiv (:47 main): nothing. India WP performance 2129984696167961452 (expert, PHP, full-time, 17 prop) — skip. No proposal changes. Invites 0.
 - 2026-12-07 19:55 Kyiv (:54): nothing new. Invites 0.
 - 2026-12-07 20:04 Kyiv (:02): ALERTED (passes filter, waiting Bohdan): US Pixieset site finish 2129998027087376983 $50, 5–10 prop, 11 Connects, client 4.99/81%. Invites 0.
+- 2026-12-07 20:10 Kyiv (:09): nothing new. Pixieset 2129998027087376983 now 21 prop (still waiting Bohdan). Invites 0.
