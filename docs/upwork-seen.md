@@ -1337,3 +1337,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 21:37 Kyiv PENDING SUBMIT (Bohdan ok + DA ack): CA WP rebrand 2130021994271757970 — submit $2,200 fixed with prepared cover as soon as job opens, if description is front-end (owner login = link/button) and no country/backend requirements; otherwise ask Bohdan.
 - 2026-12-07 21:45 Kyiv: CA WP rebrand 2130021994271757970 — vanished from search, get() PERMISSION (closed/private/removed). Pending submit cancelled.
 - 2026-12-07 21:40 Kyiv (:39): nothing (AI/Python web services, old). Invites 0.
+- 2026-12-07 21:49 Kyiv (:47 main): nothing new. No proposal changes. Invites 0.
