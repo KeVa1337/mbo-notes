@@ -1366,3 +1366,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 00:24 Kyiv (US): нічого (SEO/Meta/дизайн); інвайтів 0
 - 2026-12-08 00:32 Kyiv (quick): нічого; інвайтів 0
 - 2026-12-08 00:39 Kyiv (US): нічого (Shopify — продажі/операції/підтримка); інвайтів 0
+- 2026-12-08 00:47 Kyiv (main): ALERTED 2130069152182571884 Landing Page UK Locksmith ($200, 24, hire 50%, 14 Connects); заявки без змін; інвайтів 0
