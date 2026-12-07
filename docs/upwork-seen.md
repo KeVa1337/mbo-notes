@@ -1262,3 +1262,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 02:37 Kyiv: назви портфоліо без «(concept)/(Practice)/(demo)» (Богдан «так, назви»): GLOSSLAB, Dentavia, BLADE, WP-фікс, Mobile fix. Описи не мінялись (у WP і Mobile в описі є «Practice site/Demo project»).
 - 2026-12-07 02:39 Kyiv: описи портфоліо (Богдан «так, описи»): прибрано «Practice site, not a paid client.» (WP-фікс) і «Demo project.» (Mobile fix); «on real jobs» → «to clients»
 - 2026-12-07 02:25 Kyiv (US :24): нічого нового; інвайтів 0
+- 2026-12-07 02:42 Kyiv: порядок скілів (Богдан): Front-End Development, Web Design, Responsive Design, Landing Page, HTML, CSS, JavaScript, WordPress, WordPress Development, Website Redesign, Website Customization, Web Development, Elementor, Squarespace, React, Website & CMS Bug Fix, Figma, Custom Web Design, Adobe Photoshop, Graphic Design
