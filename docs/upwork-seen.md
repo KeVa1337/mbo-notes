@@ -1355,3 +1355,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 23:17 Kyiv (extra): нічого; Shopify High-Ticket (AU, $50 за преміум-магазин 1-3 міс, 13) — пропуск, бюджет нереальний; інвайтів 0
 - 2026-12-07 23:24 Kyiv (US): нічого; CA WP Redesign + SEO/AEO/HubSpot (RFP PDF, 11) — пропуск, SEO/HubSpot; інвайтів 0
 - 2026-12-07 23:32 Kyiv (quick): нічого (свіже — UI/UX дизайн, 20+); інвайтів 0
+- 2026-12-07 23:39 Kyiv (US): нічого (ActiveCampaign→MailerLite — автоматизації, пропуск); інвайтів 0
