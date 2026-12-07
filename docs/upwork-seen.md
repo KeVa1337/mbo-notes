@@ -1370,3 +1370,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 00:55 Kyiv: SUBMITTED 2130069152182571884 UK Locksmith landing $200 fixed, 14 Connects, no boost (proposal 2130072557156794369), кавер з посиланням на нове портфоліо, humanizer; Connects 37
 - 2026-12-08 00:54 Kyiv (US): нічого; інвайтів 0
 - 2026-12-08 01:02 Kyiv (quick): нічого (Lovable design-only Sudan realty — пропуск); Locksmith вже 37 заявок; інвайтів 0
+- 2026-12-08 01:09 Kyiv (US): нічого (Nu-Tech Floors — платіж не verified, 20–50; решта 50+/SEO/Power Apps/бекенд); інвайтів 0
