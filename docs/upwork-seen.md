@@ -1259,3 +1259,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 02:32 Kyiv: ПОРТФОЛІО 17→7 (Богдан «так»), 10 робіт знято з публікації; правила кавера (бренд+LUMEX вперед) і рівномірна подача додані в handoff
 - 2026-12-07 02:18 Kyiv (extra :17): нічого нового (US Automation Expert AI bots — AI/автоматизація, пропуск); інвайтів 0
 - 2026-12-07 02:35 Kyiv: порядок портфоліо (Богдан «так, порядок»): LUMEX 3D → MBO Solutions → GLOSSLAB → Dentavia → BLADE → WP-фікс → Mobile fix
+- 2026-12-07 02:37 Kyiv: назви портфоліо без «(concept)/(Practice)/(demo)» (Богдан «так, назви»): GLOSSLAB, Dentavia, BLADE, WP-фікс, Mobile fix. Описи не мінялись (у WP і Mobile в описі є «Practice site/Demo project»).
