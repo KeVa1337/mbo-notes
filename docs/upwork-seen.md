@@ -1269,3 +1269,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 02:49 Kyiv (main :47): ПЕРЕГЛЯД — Beauty app заявку 2129716582981959681 клієнт переглянув (~02:05 Kyiv), чату нема; Canada WP: 1 invited to interview (не ми). Нових вакансій нема; інвайтів 0
 - 2026-12-07 02:55 Kyiv (US :54): нічого нового; інвайтів 0
 - 2026-12-07 10:18 Kyiv (extra :17): нічого для алерту. SG Figma+HTML $617 2129799959375493874 (4.89, 55% hire, <5 заявок) — пропуск: preferred region Asia (Україна не підходить), 27 Connects, expert, потрібні живі сайти + Figma-файл. IN fitness landing — not verified. Michael: вже 1 offer (не нам). Інвайтів 0
+- 2026-12-07 10:49 Kyiv (main :47): нічого нового (US DTC AI tools — AI/Python; Wix copy — Wix, вже найм; forex copywriter — не веб); інвайтів 0; заявки без змін
