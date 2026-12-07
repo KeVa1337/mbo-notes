@@ -169,3 +169,6 @@ Removed: Telegram API, Google Sheets. Added: WordPress, Elementor (practice case
 
 ## Cover rule (7.12.2026, owner approved)
 First 2 lines: client brand/task + one LUMEX proof. Do not put "everything except LUMEX is a demo" or "I have not used X" up front; never lie, clarify in chat if asked.
+
+## Honesty nuance (7.12.2026, owner)
+Never lie, but do not volunteer weaknesses: no "demo/practice", "never used X", "beginner" in covers. If the client asks directly, answer truthfully with a positive frame. Never invent experience, clients or numbers.
