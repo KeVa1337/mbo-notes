@@ -1375,3 +1375,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 01:24 Kyiv (US): нічого (dating full-stack, Laravel, Power Apps, Sage — не фронтенд; решта старі); інвайтів 0
 - 2026-12-08 01:32 Kyiv (quick): нічого (2130053277359042688 Shopify cart — ~2 год, 29 заявок, опис з одного рядка — пропуск; решта старі/Wix/копірайт); інвайтів 0
 - 2026-12-08 01:39 Kyiv (US): нічого нового (Website Customization — усе старше 12 год/Wix/Craft); інвайтів 0
+- 2026-12-08 01:47 Kyiv (main): нічого (GoHighLevel, Airbnb ops, SEO, Shopify продажі/операції/Zoho — не фронтенд); заявки без змін (55, нових переглядів немає); інвайтів 0
