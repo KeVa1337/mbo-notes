@@ -1371,3 +1371,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 00:54 Kyiv (US): нічого; інвайтів 0
 - 2026-12-08 01:02 Kyiv (quick): нічого (Lovable design-only Sudan realty — пропуск); Locksmith вже 37 заявок; інвайтів 0
 - 2026-12-08 01:09 Kyiv (US): нічого (Nu-Tech Floors — платіж не verified, 20–50; решта 50+/SEO/Power Apps/бекенд); інвайтів 0
+- 2026-12-08 01:17 Kyiv (extra): нічого (2130074251118380224 Next.js на Cloudflare — вимоги native English і $10k+ заробітку, потрібні власні сайти на Cloudflare, 34 заявки — пропуск; решта старі/50+); інвайтів 0
