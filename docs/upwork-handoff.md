@@ -320,3 +320,4 @@ Bohdan asked to fix the portfolio first, then the profile text. Everything for m
 - Оцінка 15–25 год. Ціна: Богдан «візьму скільки заплатять» — радимо все одно домовитись про суму/етапи до старту.
 - Доступ: окремий адмін-користувач, робота на локальній копії (All-in-One WP Migration / Duplicator → LocalWP).
 - 7.12: скіл Graphic Design замінено на HTML5 (20/20).
+- 8.12 00:50: нове англійське портфоліо викладено на https://mbo-solutions.com/examples/en/ (3D-карусель демо, нові демо Ostra — меблі з 3D-кріслом, Strand — лендінг застосунку з 3D-айфоном; англ. скріншоти; без Fiverr і без шляху до Telegram, «All work» у демо веде на /examples/en/). Тепер у каверах можна давати це посилання (рядок «You can see my portfolio here: https://mbo-solutions.com/examples/en/»), для app-лендінгів — /examples/en/strand.html, для магазинів — /examples/en/ostra.html. Код: репо mbo-solutions, гілка злита в main.
