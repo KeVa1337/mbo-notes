@@ -1263,3 +1263,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 02:39 Kyiv: описи портфоліо (Богдан «так, описи»): прибрано «Practice site, not a paid client.» (WP-фікс) і «Demo project.» (Mobile fix); «on real jobs» → «to clients»
 - 2026-12-07 02:25 Kyiv (US :24): нічого нового; інвайтів 0
 - 2026-12-07 02:42 Kyiv: порядок скілів (Богдан): Front-End Development, Web Design, Responsive Design, Landing Page, HTML, CSS, JavaScript, WordPress, WordPress Development, Website Redesign, Website Customization, Web Development, Elementor, Squarespace, React, Website & CMS Bug Fix, Figma, Custom Web Design, Adobe Photoshop, Graphic Design
+- 2026-12-07 02:45 Kyiv: буст Michael — не зроблено (мін. 4, топ 30/29/20/3); Богдан: без бусту
