@@ -1299,3 +1299,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 16:55 Kyiv (:54): ALERTED (not submitted): NL painting WP 7 pages Astra 2129951029428712023 $150, 20–50 prop in 7 min, 14 Connects; client 4.91/100% hire but recent 1★ 'abusive/threatening' review.
 - 2026-12-07 17:03 Kyiv (:02): nothing new. Invites 0.
 - 2026-12-07 17:11 Kyiv (:09): nothing new. NL painting now 50+. Invites 0.
+- 2026-12-07 17:19 Kyiv (:17): nothing. India React Native+WP+Angular maintenance 2129957770571004658 (0 prop) — mobile/backend mix, skip. Invites 0.
