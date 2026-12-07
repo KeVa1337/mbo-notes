@@ -11,6 +11,7 @@ Updated: Nov 12, 2026. Read together with `docs/upwork-profile.md` (profile fact
 - Кавер (Самарина): слова з тексту вакансії; «You can see my portfolio here: https://mbo-solutions.com/examples/en/»; «Could you please clarify some details?» + 1/2/3 з нового рядка; коротко; кавер+вакансію Богдан шле Самариній.
 - (7.12 Богдан «так») Кавер: у перших 2 рядках бренд/задача клієнта + один доказ LUMEX; фрази «все, крім LUMEX, — демо» / «з X не працював» НЕ ставити на початок (не брехати; уточнювати в чаті за потреби).
 - (7.12 Богдан «так») Не подавати пачкою з інтервалом у хвилини — рівномірно протягом вечора 18:00–24:00.
+- (7.12 Богдан «так») ПОРТФОЛІО скорочено до 7 опублікованих: LUMEX-кейс 3D (2129722060026880000), MBO Solutions (2112653869136764928), GLOSSLAB (2119602951651090432), Dentavia (2119602188794454016), BLADE (2119601828408090624), WordPress-фікс (2127204210811662336), Mobile layout fix (2126056806560780288). Знято з публікації (не видалено): Jarvis, MBO Leads, LUMEX live-дубль, TIREHUB, Pivonia, Khmara, AURUM, EV Dealership, 2 Squarespace. Для Squarespace-вакансій тепер portfolio_project_ids = 2126056806560780288 (Squarespace-ID 2127196489619935232/2127199917408841728 НЕ використовувати — неопубліковані).
 - Fixed-price: перед відправкою Dispute Assistance + «Do you understand?».
 - Ставка: обговорюється зниження до $12–15 (рішення Богдана).
 
