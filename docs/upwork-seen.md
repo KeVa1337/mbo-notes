@@ -1333,3 +1333,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 21:10 Kyiv (:09): nothing new. Invites 0.
 - 2026-12-07 21:18 Kyiv (:17): nothing new. Invites 0.
 - 2026-12-07 21:25 Kyiv (:24): nothing new. Invites 0.
+- 2026-12-07 21:33 Kyiv (:32): ALERTED: CA property mgmt WP rebrand + owner login 2130021994271757970 $2,200 fixed, 0 prop, new verified client — get() blocked (just posted), recheck next scan. Invites 0.
