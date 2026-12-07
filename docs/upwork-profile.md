@@ -172,3 +172,6 @@ First 2 lines: client brand/task + one LUMEX proof. Do not put "everything excep
 
 ## Honesty nuance (7.12.2026, owner)
 Never lie, but do not volunteer weaknesses: no "demo/practice", "never used X", "beginner" in covers. If the client asks directly, answer truthfully with a positive frame. Never invent experience, clients or numbers.
+
+## Portfolio link rule (7.12.2026, owner approved) — OVERRIDES older notes
+Do NOT put https://mbo-solutions.com/examples/en/ (or any mbo-solutions.com link) in covers/messages: the page has "Hire me on Fiverr" buttons and the logo links to a page with phone/Telegram/Viber/email (Upwork off-platform risk). Use: "You can see my work in my Upwork portfolio." Attach Upwork portfolio items instead.
