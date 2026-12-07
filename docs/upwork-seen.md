@@ -1272,3 +1272,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 10:49 Kyiv (main :47): нічого нового (US DTC AI tools — AI/Python; Wix copy — Wix, вже найм; forex copywriter — не веб); інвайтів 0; заявки без змін
 - 2026-12-07 11:18 Kyiv (extra :17): нічого для алерту (ZA quote calculator + central dashboard $350 2129862869843669591 — 20-50 заявок, є бекенд/дашборд; AI-web dev 10DLC — клієнт 3.81; Ghana e-com PHP 46 заявок); інвайтів 0
 - 2026-12-07 11:49 Kyiv (main :47): нічого нового (VN WP booking+payment $200 2129871914831450988 — WooCommerce/PHP/плагіни; gallery Cloudflare PHP; interview specialist — не веб); інвайтів 0; заявки без змін
+- 2026-12-07 12:18 Kyiv (extra :17): нічого, що проходить фільтр автоподачі (нові: SEO copywriter ET not verified; решта старі/вже бачені); інвайтів 0
