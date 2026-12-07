@@ -1285,3 +1285,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 15:35 Kyiv SUBMITTED: BorderHaul 2129921485171880064 → proposal 2129922889482825729, $450 fixed, no boost, 14 Connects (Bohdan ack DA)
 - 2026-12-07 15:40 Kyiv PROFILE: skills — Graphic Design → HTML5 (Bohdan ok). Skill #20 now HTML5.
 - 2026-12-07 15:45 Kyiv (manual): no fit. Squarespace NL 2129922361697109184 — payment not verified; rest old/>20 prop/off-niche (Astro+Sanity, Shopify EU-only, Kajabi, SEO). BorderHaul already 20–50 prop (we were ~4th).
+- 2026-12-07 15:03 Kyiv (:02): nothing. AU $15 'fix issues' 2129923326590040818 vague PHP/Android/Shopify mix, micro-job client — skip; invites 0.
