@@ -1282,3 +1282,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 14:49 Kyiv (main :47): нічого нового для автоподачі; Vinyl вже 50+ заявок (наша не переглянута); інвайтів 0
 - 2026-12-07 15:00 Kyiv: фільтр автоподачі розширено (Богдан «так, розширюй»): ≤2 год, ≤20 заявок, ≤18 Connects, ціль ~5/день
 - 2026-12-07 15:25 Kyiv (manual): BorderHaul 2129921485171880064 WP rebuild EN/ES+AWS $500 fixed, 3 prop, 14 Connects — preview $450 ready, waiting Dispute Assistance ack
+- 2026-12-07 15:35 Kyiv SUBMITTED: BorderHaul 2129921485171880064 → proposal 2129922889482825729, $450 fixed, no boost, 14 Connects (Bohdan ack DA)
