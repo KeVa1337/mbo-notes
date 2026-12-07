@@ -1274,3 +1274,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-07 11:49 Kyiv (main :47): нічого нового (VN WP booking+payment $200 2129871914831450988 — WooCommerce/PHP/плагіни; gallery Cloudflare PHP; interview specialist — не веб); інвайтів 0; заявки без змін
 - 2026-12-07 12:18 Kyiv (extra :17): нічого, що проходить фільтр автоподачі (нові: SEO copywriter ET not verified; решта старі/вже бачені); інвайтів 0
 - 2026-12-07 12:22 Kyiv: запис досвіду «Workday, Freelancer» видалено (Богдан «прибери»); лишився MBO Solutions
+- 2026-12-07 12:49 Kyiv (main :47): нічого, що проходить фільтр автоподачі (нових немає; Squarespace — старі/ферми); інвайтів 0; заявки без змін
