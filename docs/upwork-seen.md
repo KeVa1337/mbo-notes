@@ -1395,3 +1395,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 12:17 Kyiv (extra): нічого нового (Elementor/Landing Page — старі); інвайтів 0
 - 2026-12-08 12:47 Kyiv (main): нічого (asriga landing $20 — дизайн/Unbounce, клієнт $105 за 4 наймами; WP-аудит Elementor+WooCommerce письмовий звіт, Expert, 10–15 — пропуск; Shopify — операції/листинги); заявки без змін, Elementor не переглянута; інвайтів 0
 - 2026-12-08 13:17 Kyiv (extra): нічого (Senior web designer Framer/Webflow full-time expert — пропуск; HTML/Webflow — старі); інвайтів 0
+- 2026-12-08 13:47 Kyiv: створено Google Doc з 9 кавер-листами для Самариної: https://docs.google.com/document/d/1pteP_8jGHwMBuwlhkTx6Ltcfk8sHJnYsG9wXIWTg-Uk/edit
