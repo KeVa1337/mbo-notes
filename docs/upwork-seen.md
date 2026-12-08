@@ -1456,3 +1456,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 21:47 Kyiv (main): smart — нічого нового (щойно був ручний пошук). Інвайтів 0; заявки 58, переглядів немає.
 - 2026-12-08 22:0x Kyiv (manual, 'пришвидшитись'): 6 пошуків (mobile fix, html css, squarespace 2д, shopify theme, react, webflow). Нового вартого немає. Варіант: Expensify bounty $175 'Replace + icon on Duplicate workspace' #108610 (React Native/GitHub-процес, 5 заявок) — показано Богдану з ризиками.
 - 2026-12-08 21:54 Kyiv (active): smart — нічого нового. Інвайтів 0.
+- 2026-12-08 22:02 Kyiv (quick): ALERTED 2130390821656293975 'Fixing our Wordpress header' $70, 15–20, клієнт 5.0/hire 93%/$34.9k, бажано Азія (preferred), 14 Connects. Інвайтів 0.
