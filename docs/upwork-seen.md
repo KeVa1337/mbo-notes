@@ -1435,3 +1435,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 19:32 Kyiv (quick): smart+Shopify — нічого (Shopify setup $20 — ферма 181 вакансія/$2.7k; ops/ads; рейтинг 2.2). WP $70 вже 20–50. Інвайтів 0.
 - 2026-12-08 19:39 Kyiv (active): smart+WP — нічого (той самий фермер 181 вакансія: WP $20, 2 сайти $300). Інвайтів 0.
 - 2026-12-08 19:47 Kyiv (main): smart+HTML+Responsive — нічого нового. Інвайтів 0; заявки 56, переглядів нових немає.
+- 2026-12-08 19:54 Kyiv (active): smart+CSS — нічого нового. Інвайтів 0.
