@@ -1379,3 +1379,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 01:54 Kyiv (US): нічого (JavaScript — dating app, casino strategist з дзвінками, ColdFusion, Bubble, AI SaaS — не фронтенд); інвайтів 0
 - 2026-12-08 02:02 Kyiv (quick): ALERTED 2130089652472644800 URGENT e-commerce mystery box (Канада, новий verified, hourly, 11 заявок, 11 Connects); інвайтів 0
 - 2026-12-08 02:09 Kyiv (US): нічого нового (Webflow — старі/DACH/GoHighLevel); mystery box e-commerce вже 49 заявок за 10 хв; інвайтів 0
+- 2026-12-08 02:17 Kyiv (extra): нічого (Responsive Design/Elementor — лише старі, UI/UX-дизайн); інвайтів 0
