@@ -1408,3 +1408,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 16:09 Kyiv (US): згадка 2130295121144862354 Premium e-commerce (сумки) UA — тепер verified, 14 заявок, Expert, WP+оплата (ймовірно WooCommerce) — лише згадка; інвайтів 0
 - 2026-12-08 16:17 Kyiv (extra): нічого нового; elephant (2130285560199344727) вже 50+ — пропуск, Connects 11 вільні; інвайтів 0
 - 2026-12-08 16:24 Kyiv (US): нічого (CSS — Web3/blockchain frontend; решта старі); інвайтів 0
+- 2026-12-08 16:32 Kyiv (quick): нічого (2130308046729493234 Simple landing $10 — клієнт-ферма 78 наймів/$3.1k, бюджет $10 — пропуск); інвайтів 0
