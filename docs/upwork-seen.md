@@ -1489,3 +1489,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 00:25 Kyiv (ACTIVE :24): smart+HTML+invites — нічого (XAMPP без verified, refactor 41, AEO/SEO, Mailchimp expert 20, Wix). GoDaddy-клієнт знизив бюджет до $50 (наша $85). Запрошень 0.
 - 2026-12-09 00:33 Kyiv (QUICK :32): smart+CSS+invites — нічого нового. Запрошень 0.
 - 2026-12-09 00:40 Kyiv (ACTIVE :39): smart+Landing Page+invites — нічого (копірайт/SEO, GHL, маркетинг, клієнт 2.2★). Запрошень 0.
+- 2026-12-09 00:48 Kyiv (MAIN :47): smart+Website Customization+invites+list — нічого нового (Squarespace $5 ферми, Wix). Заявок 62, нових переглядів нема. Запрошень 0.
