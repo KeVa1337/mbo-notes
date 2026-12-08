@@ -1425,3 +1425,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 18:17 Kyiv (extra): smart+Elementor — нічого. '2 Websites Broken' вже 50+ (за 14 хв) — пропуск. Інвайтів 0.
 - 2026-12-08 18:24 Kyiv (active): smart+HTML — нічого (Web3, SEO-блог US-only, Power Apps, WP homepage PK вже найнято, старі 26–41). Інвайтів 0.
 - 2026-12-08 18:32 Kyiv (quick): smart+Responsive — нічого (Webflow hospitality $200 — вже є оффер; решта дизайн/Framer $5–10/старі). Інвайтів 0.
+- 2026-12-08 18:39 Kyiv (active): smart+CSS — нічого нового (повтори, Shopify $20 вже найнято, фулстек/Sage/AI). Інвайтів 0.
