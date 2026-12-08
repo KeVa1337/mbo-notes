@@ -1485,3 +1485,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 00:10 Kyiv (ACTIVE :09): smart+Squarespace+invites — нічого (маркетинг/SEO, Flodesk expert 25, Wix). Запрошень 0.
 - 2026-12-09 00:12 Kyiv: профіль overview +«and 10+ websites built» (Богдан підтвердив 10+). Заголовок не змінюємо (Самарина: ок). Shopify Responsive $25 — без відповіді, прев'ю спливло, лишається $20.
 - 2026-12-09 00:18 Kyiv (EXTRA :17) ALERTED: WordPress Updates & Ongoing Maintenance (2130424616967322197) $15 fixed, <5, hire 67% ★5. Інше: SEO, HVAC-ферми, $6.5/год. Запрошень 0.
+- 2026-12-09 00:22 Kyiv SUBMITTED: WordPress Updates & Ongoing Maintenance (2130424616967322197) $15 fixed, буст 1 (Богдан «так з бустом 1»), 12 Connects, портфоліо WP + Mobile fix, proposal 2130427594668212225. Баланс ~25.
