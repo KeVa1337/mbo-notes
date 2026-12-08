@@ -1446,3 +1446,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 20:54 Kyiv (active): smart+Responsive — нічого нового (Adventure Park вже 50+). Інвайтів 0.
 - 2026-12-08 21:02 Kyiv (quick): smart+HTML — нічого нового. Інвайтів 0.
 - 2026-12-08 21:09 Kyiv (active): ALERTED 2130377378198968126 'Figma to Shopify Developer Needed' $50, <5 заявок, новий клієнт PK verified, 9 Connects (баланс 0). Інвайтів 0.
+- 2026-12-08 21:17 Kyiv (extra): smart+CSS — нове: WP golf coaching repair/security (PHP/плагіни/безпека) пропуск. Figma→Shopify: 4 заявки, клієнт розіслав 7 інвайтів, 2 інтерв'ю. Інвайтів 0.
