@@ -1403,3 +1403,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 15:02 Kyiv (quick): ALERTED 2130285560199344727 WP tourism paid test $75 AU (<5 заявок, 11 Connects); чернетку підготовлено; пропуск 2130285379668804800 Shopify premium PL (21 Connects — не вистачає); інвайтів 0
 - 2026-12-08 15:17 Kyiv (extra): нічого нового (Swiss landing Cloudflare 20–50); elephant-вакансія вже 20–50 заявок, чекає «так» Богдана; інвайтів 0
 - 2026-12-08 15:32 Kyiv (quick): нічого нового; elephant 20–50 (без змін), чекає «так»; інвайтів 0
+- 2026-12-08 15:47 Kyiv (main): згадка 2130295985622465266 WP+Elementor redesign Texas Window&Door (US 5.0, hourly, 20 заявок за 9 хв, пост-чернетка агенції, бюджет не визначений); пропуск Premium e-commerce UA (не verified); заявки без змін; інвайтів 0; Connects 11 (elephant чекає)
