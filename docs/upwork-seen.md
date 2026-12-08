@@ -1381,3 +1381,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 02:09 Kyiv (US): нічого нового (Webflow — старі/DACH/GoHighLevel); mystery box e-commerce вже 49 заявок за 10 хв; інвайтів 0
 - 2026-12-08 02:17 Kyiv (extra): нічого (Responsive Design/Elementor — лише старі, UI/UX-дизайн); інвайтів 0
 - 2026-12-08 02:24 Kyiv (US): нічого (2130081626670852364 Stratum 6-page site — платіж не verified, $3/год, 20 інвайтів — пропуск; HTML — старі); інвайтів 0
+- 2026-12-08 02:32 Kyiv (quick): нічого нового (Front-End — старі); Pixieset (2129998027087376983, наша заявка $50) — клієнт уже когось найняв; інвайтів 0
