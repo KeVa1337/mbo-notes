@@ -1469,3 +1469,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 23:09 Kyiv (active): smart+JS — нічого (Pimcore/PHP, mock exam). Інвайтів 0.
 - 2026-12-08 23:17 Kyiv (extra): 'Creative Junior Landing Page Designer' — дизайн (PS/AI), 43 заявки за 10 хв, пропуск. Інвайтів 0.
 - 2026-12-08 23:3x Kyiv: портфоліо Upwork — створено 3 ЧЕРНЕТКИ (не опубліковані): Ostra 2130412606769250304, Strand 2130413103221620736, Linden Row 2130412445085663232. Скріншоти без demo-bar, без project_url (правило Самариної). Чекаю «так» на публікацію.
+- 2026-12-08 23:24 Kyiv (active): smart+HTML — нічого (Wix HTML integration — Wix, оффер уже є). Інвайтів 0.
