@@ -1406,3 +1406,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 15:47 Kyiv (main): згадка 2130295985622465266 WP+Elementor redesign Texas Window&Door (US 5.0, hourly, 20 заявок за 9 хв, пост-чернетка агенції, бюджет не визначений); пропуск Premium e-commerce UA (не verified); заявки без змін; інвайтів 0; Connects 11 (elephant чекає)
 - 2026-12-08 16:02 Kyiv (quick): нічого (Shopify — eBay/Magento інтеграція, Meta ads, CRO; решта старі); інвайтів 0
 - 2026-12-08 16:09 Kyiv (US): згадка 2130295121144862354 Premium e-commerce (сумки) UA — тепер verified, 14 заявок, Expert, WP+оплата (ймовірно WooCommerce) — лише згадка; інвайтів 0
+- 2026-12-08 16:17 Kyiv (extra): нічого нового; elephant (2130285560199344727) вже 50+ — пропуск, Connects 11 вільні; інвайтів 0
