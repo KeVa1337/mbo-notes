@@ -5,6 +5,7 @@
 Updated: Nov 12, 2026. Read together with `docs/upwork-profile.md` (profile facts, rules verified against the Help Center, proposals log).
 
 ## ▶ ПОТОЧНІ ПРАВИЛА
+- (8.12, Богдан) У кожній картці вакансії і в Telegram завжди показувати hire rate клієнта (client_record.hire_rate_percent) і скільки вакансій/наймів; для нового клієнта писати «новий, найнятих 0».
 - **(8.12 13:16, Самарина, голосові) ЛІНК НА ВЛАСНИЙ САЙТ У КАВЕРАХ ЗНОВУ ЗАБОРОНЕНО** (і /examples/en/, і окремі демо): Uma (AI Upwork) може сприйняти невідомий сайт з посиланнями на інші сайти/профіль Upwork як виведення клієнта з платформи. Замість цього: «You can see my work in my Upwork portfolio.» + portfolio_project_ids у заявці. Якщо дуже треба дати лінк — лише через Google Drive (документ із посиланням). Скасовує запис від 8.12 00:50 нижче.
 - (8.12 Самарина) Клієнти з hire rate <40% = викинуті Connects; наш поріг ≥50% лишається, перевіряти ЗАВЖДИ через find_jobs get (client_record.hire_rate_percent).
 - (8.12 Самарина) Обсяг: мінімум 5 заявок на день (28 за 7 днів — мало). Потрібно докупити Connects (зараз 22).
