@@ -1460,3 +1460,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 22:08 Kyiv: SUBMITTED 2130390821656293975 'Fixing our Wordpress header' $70, proposal 2130393807579099137, 14 Connects, без бусту. Connects ~63. Сьогодні 6 заявок.
 - 2026-12-08 22:09 Kyiv (active): smart+WP — нічого нового (n8n-редизайн, WooCommerce $4/hr). Інвайтів 0.
 - 2026-12-08 22:17 Kyiv (extra): Nordic Chillout donation box перевиставлено як $80 fixed (<5 заявок) — пропуск, кастомний WP-плагін/PHP. Нового немає. Інвайтів 0.
+- 2026-12-08 22:24 Kyiv (active): нічого нового (webshopmarket неверифік.). Figma→Shopify: клієнт уже когось найняв (total_hired 1). Інвайтів 0.
