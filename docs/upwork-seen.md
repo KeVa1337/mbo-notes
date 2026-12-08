@@ -1430,3 +1430,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 18:54 Kyiv (active): smart+Landing Page — нічого (GHL/ClickFunnels, дизайн, CRO, копірайт, старі 26–45). Інвайтів 0.
 - 2026-12-08 19:02 Kyiv (quick): smart+Webflow — нічого (все старе/22–50/DACH/GHL). Інвайтів 0.
 - 2026-12-08 19:09 Kyiv (active): smart+Website Customization — нічого нового. Інвайтів 0.
+- 2026-12-08 19:17 Kyiv (extra): smart+FED+Elementor — нічого нового. Інвайтів 0.
