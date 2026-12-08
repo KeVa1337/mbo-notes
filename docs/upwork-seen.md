@@ -1445,3 +1445,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 20:47 Kyiv (main): Adventure Park WP designer $15–20/hr пропуск — 26 заявок, бажано заробіток $10k+/JSS90, досвід парків, 14 Connects (клієнт добрий 4.97/$60k). HVAC 4-page №2 — ферма 200 вакансій/$2.5k. Laravel checkout — бекенд. Інвайтів 0; заявки 56, переглядів нових немає.
 - 2026-12-08 20:54 Kyiv (active): smart+Responsive — нічого нового (Adventure Park вже 50+). Інвайтів 0.
 - 2026-12-08 21:02 Kyiv (quick): smart+HTML — нічого нового. Інвайтів 0.
+- 2026-12-08 21:09 Kyiv (active): ALERTED 2130377378198968126 'Figma to Shopify Developer Needed' $50, <5 заявок, новий клієнт PK verified, 9 Connects (баланс 0). Інвайтів 0.
