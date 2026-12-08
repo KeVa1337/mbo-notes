@@ -1415,3 +1415,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 17:02 Kyiv (quick): нічого нового; інвайтів 0
 - 2026-12-08 17:09 Kyiv (US): нічого (HTML — fintech white-label; решта старі); інвайтів 0
 - 2026-12-08 17:17 Kyiv (extra): нічого (2130319262786349324 Dubai personal 5-page site — платіж не verified, пропуск; Shopify — ads/supply chain/тест апки); інвайтів 0
+- 2026-12-08 17:24 Kyiv (US): нічого нового (Webflow — старі); інвайтів 0
