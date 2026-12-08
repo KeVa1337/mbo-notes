@@ -1385,3 +1385,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 02:39 Kyiv (US): нічого (Landing Page — UI/UX-дизайнер D2C full time, решта старі); інвайтів 0
 - 2026-12-08 02:47 Kyiv (main): нічого (2130099492422382167 Shopify header/footer $20 — клієнт-ферма: 12 вакансій/$95; iPhone-тест, Webflow+SEO, WP+SEO, бухгалтерія — пропуск); заявки 55→54: зникла «Website development based on current template» ($450), переглядів нових немає; інвайтів 0
 - 2026-12-08 02:54 Kyiv (US): нічого нового (CSS — старі/ферма); інвайтів 0
+- 2026-12-08 10:17 Kyiv (extra): нічого (WooCommerce payment plugin — пропуск; WP updates UK — 50+; makeup Framer — 35 інвайтів, 20–50, 3 год; решта SEO/старі/Wix); інвайтів 0
