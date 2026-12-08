@@ -1420,3 +1420,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 17:4x Kyiv: SUBMITTED 2130323948694911730 Website Builder (фотограф) $50 fixed, 11 Connects, no boost (proposal 2130326652549562368), без лінку на сайт; Connects 0
 - 2026-12-08 17:47 Kyiv (main): smart+FED — нічого нового (Barefoot — адресна для Aanchal; решта 50+/неверифік./WooCommerce/бекенд). Інвайтів 0, заявок 56, нових переглядів немає. Connects 0.
 - 2026-12-08 17:54 Kyiv (active): Website Customization — нічого (Craft CMS, Wix, ферми $5/$10, старі 20–45 заявок). Інвайтів 0.
+- 2026-12-08 18:02 Kyiv (quick): smart+Squarespace — нічого (Cleat Warehouse = Ads/SEO full-time, Wix, SEO PM, QuickBooks, ферми). Інвайтів 0.
