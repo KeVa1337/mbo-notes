@@ -18,6 +18,7 @@ Full list and history: block «▶ ПОТОЧНІ ПРАВИЛА» in `docs/upwo
 8. Fixed-price: show Dispute Assistance terms and ask before submitting.
 9. Target ≥5 proposals/day. No calls in English, written chat only.
 10. Portfolio ids for proposals: WordPress 2127204210811662336; other fixes 2126056806560780288; stores/Shopify Ostra 2130412606769250304; landings/apps Strand 2130413103221620736; complex interactive/real estate Linden Row 2130412445085663232. Squarespace items are unpublished drafts, do not attach.
+11. (Bohdan 8.12, standing approval) Before EVERY proposal, align profile skills with the job's skills: get_profile, swap the least relevant skills (max 20) for the job's skills, then set_skills + confirm without asking again; tell Bohdan which skills changed.
 
 ## Context
 - Owner writes in Ukrainian; reply in Ukrainian.
