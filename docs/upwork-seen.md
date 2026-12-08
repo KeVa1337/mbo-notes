@@ -1432,3 +1432,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 19:09 Kyiv (active): smart+Website Customization — нічого нового. Інвайтів 0.
 - 2026-12-08 19:17 Kyiv (extra): smart+FED+Elementor — нічого нового. Інвайтів 0.
 - 2026-12-08 19:24 Kyiv (active): smart+Squarespace — 'WP Fixes & Minor Design' $70 (<5 заявок, 4 хв) пропуск: клієнт-ферма 461 вакансія/504 найми різного профілю, бажано заробіток $1000+ і JSS80, 14 Connects. '2 Premium Brand Websites' $300 — дизайн-експерт. Інвайтів 0.
+- 2026-12-08 19:32 Kyiv (quick): smart+Shopify — нічого (Shopify setup $20 — ферма 181 вакансія/$2.7k; ops/ads; рейтинг 2.2). WP $70 вже 20–50. Інвайтів 0.
