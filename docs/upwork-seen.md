@@ -1463,3 +1463,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 22:24 Kyiv (active): нічого нового (webshopmarket неверифік.). Figma→Shopify: клієнт уже когось найняв (total_hired 1). Інвайтів 0.
 - 2026-12-08 22:32 Kyiv (quick): smart+FED — нічого нового. Інвайтів 0.
 - 2026-12-08 22:39 Kyiv (active): smart+Squarespace — нічого нового. Інвайтів 0.
+- 2026-12-08 22:47 Kyiv (main): smart+CSS — 'Shopify Expert Needed' $10 (US новий, 4 заявки, шаблонний текст, 'ongoing' за $10) пропуск. Інвайтів 0; заявки 59, переглядів немає.
