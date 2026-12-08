@@ -1467,3 +1467,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 22:54 Kyiv (active): smart+Webflow — нічого нового. WP header вже 50+. Інвайтів 0.
 - 2026-12-08 23:02 Kyiv (quick): smart+Responsive — нічого нового. Інвайтів 0.
 - 2026-12-08 23:09 Kyiv (active): smart+JS — нічого (Pimcore/PHP, mock exam). Інвайтів 0.
+- 2026-12-08 23:17 Kyiv (extra): 'Creative Junior Landing Page Designer' — дизайн (PS/AI), 43 заявки за 10 хв, пропуск. Інвайтів 0.
