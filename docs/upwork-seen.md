@@ -1462,3 +1462,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 22:17 Kyiv (extra): Nordic Chillout donation box перевиставлено як $80 fixed (<5 заявок) — пропуск, кастомний WP-плагін/PHP. Нового немає. Інвайтів 0.
 - 2026-12-08 22:24 Kyiv (active): нічого нового (webshopmarket неверифік.). Figma→Shopify: клієнт уже когось найняв (total_hired 1). Інвайтів 0.
 - 2026-12-08 22:32 Kyiv (quick): smart+FED — нічого нового. Інвайтів 0.
+- 2026-12-08 22:39 Kyiv (active): smart+Squarespace — нічого нового. Інвайтів 0.
