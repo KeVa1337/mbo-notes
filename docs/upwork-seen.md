@@ -1387,3 +1387,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 02:54 Kyiv (US): нічого нового (CSS — старі/ферма); інвайтів 0
 - 2026-12-08 10:17 Kyiv (extra): нічого (WooCommerce payment plugin — пропуск; WP updates UK — 50+; makeup Framer — 35 інвайтів, 20–50, 3 год; решта SEO/старі/Wix); інвайтів 0
 - 2026-12-08 10:47 Kyiv (main): нічого (2130215152968259390 Framer template $150 Sweden — hire rate 48%, просить share screen для домену, 20–50, 14 Connects — пропуск; Shopify shipping/CRO-аудит/Amazon — не фронтенд); заявки 54→53 (без переглядів); інвайтів 0; Connects 36
+- 2026-12-08 11:17 Kyiv (extra): ALERTED 2130226526217794135 WordPress Website Rebuild NL $750 entry (20–50, 32 інвайти, 13 Connects); пропуск 2130224049469392064 Website changes UK (hire rate низький); інвайтів 0
