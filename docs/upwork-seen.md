@@ -1479,3 +1479,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 00:00 Kyiv: перевірка всіх 60 заявок — переглянуто лише 2 (Shopify Land of Misk 5.12; Beauty&Hair WP 6.12, hire 38%). Чатів з ними нема, першим писати не можна. Спроба edit + записка на Land of Misk — Upwork відхилив (VJ-JA-19: після перегляду клієнтом редагувати не можна).
 - 2026-12-08 23:55 Kyiv (ACTIVE :54) ALERTED: Website updates GoDaddy 2 pages (2130416487747540798) $85, 15-20, клієнт hire 100% ★5 218 контрактів. Інше: Wix, Figma-дизайн, AEM, Framer $5-10. Запрошень 0.
 - 2026-12-09 00:05 Kyiv: скіли профілю під GoDaddy-вакансію: -Adobe Photoshop -HTML5 +Website Builder +Website Maintenance.
+- 2026-12-09 00:00 Kyiv SUBMITTED: Website updates GoDaddy (2130416487747540798) $85 fixed, 14 Connects, без бусту, портфоліо Mobile fix + Strand, proposal 2130422021508956161. 8-ма за 8.12.
