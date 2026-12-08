@@ -1427,3 +1427,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 18:32 Kyiv (quick): smart+Responsive — нічого (Webflow hospitality $200 — вже є оффер; решта дизайн/Framer $5–10/старі). Інвайтів 0.
 - 2026-12-08 18:39 Kyiv (active): smart+CSS — нічого нового (повтори, Shopify $20 вже найнято, фулстек/Sage/AI). Інвайтів 0.
 - 2026-12-08 18:47 Kyiv (main): smart+WP+Shopify — нічого. 'Wordpress Developer Theme Expert' $250 (15 заявок) пропуск: клієнт 4.0, ставив фрилансерам 1 і 4, щоденні правки, бажано Philippines/JSS90, 13 Connects. Shopify fashion $20 Algeria — дизайн. Інвайтів 0; заявки 56, нових переглядів немає.
+- 2026-12-08 18:54 Kyiv (active): smart+Landing Page — нічого (GHL/ClickFunnels, дизайн, CRO, копірайт, старі 26–45). Інвайтів 0.
