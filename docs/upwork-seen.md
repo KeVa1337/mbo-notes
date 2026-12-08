@@ -1495,3 +1495,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 01:10 Kyiv (ACTIVE :09): smart+Shopify+invites — нічого (бета-тест, підтримка, операції). Запрошень 0.
 - 2026-12-09 01:18 Kyiv (EXTRA :17): smart+Responsive Design+invites — нічого (Plastering Webflow — передача конкретному, 20; Figma-дизайн; Wix; AEM). Запрошень 0.
 - 2026-12-09 01:25 Kyiv (ACTIVE :24): smart+WordPress+invites — нічого (charity WP 57 заявок, Framer+SEO 24, не веб). Запрошень 0.
+- 2026-12-09 01:33 Kyiv (QUICK :32): smart+Webflow+invites — нічого нового. Запрошень 0.
