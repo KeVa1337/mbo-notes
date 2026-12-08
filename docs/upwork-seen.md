@@ -1491,3 +1491,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 00:40 Kyiv (ACTIVE :39): smart+Landing Page+invites — нічого (копірайт/SEO, GHL, маркетинг, клієнт 2.2★). Запрошень 0.
 - 2026-12-09 00:48 Kyiv (MAIN :47): smart+Website Customization+invites+list — нічого нового (Squarespace $5 ферми, Wix). Заявок 62, нових переглядів нема. Запрошень 0.
 - 2026-12-09 00:55 Kyiv (ACTIVE :54): smart+JavaScript+invites — нічого (бухгалтерія, AI CRM, Pimcore/PHP, refactor 50+). Запрошень 0.
+- 2026-12-09 01:03 Kyiv (QUICK :02): smart+Front-End+invites — Webflow redesign UK (2130435648247432384) пропуск: 3 вакансії 0 наймів, опис 1 рядок. Запрошень 0.
