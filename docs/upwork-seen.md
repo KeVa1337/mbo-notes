@@ -1401,3 +1401,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 14:2x Kyiv: SUBMITTED 2130260493016986199 Shopify homepage responsive $20/h, 11 Connects, no boost (proposal 2130275896951107585), без лінку на сайт, портфоліо Mobile layout fix; Connects 11
 - 2026-12-08 14:47 Kyiv (main): нічого нового; заявки Shopify/Elementor не переглянуті; інвайтів 0; Connects 11
 - 2026-12-08 15:02 Kyiv (quick): ALERTED 2130285560199344727 WP tourism paid test $75 AU (<5 заявок, 11 Connects); чернетку підготовлено; пропуск 2130285379668804800 Shopify premium PL (21 Connects — не вистачає); інвайтів 0
+- 2026-12-08 15:17 Kyiv (extra): нічого нового (Swiss landing Cloudflare 20–50); elephant-вакансія вже 20–50 заявок, чекає «так» Богдана; інвайтів 0
