@@ -1466,3 +1466,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 22:47 Kyiv (main): smart+CSS — 'Shopify Expert Needed' $10 (US новий, 4 заявки, шаблонний текст, 'ongoing' за $10) пропуск. Інвайтів 0; заявки 59, переглядів немає.
 - 2026-12-08 22:54 Kyiv (active): smart+Webflow — нічого нового. WP header вже 50+. Інвайтів 0.
 - 2026-12-08 23:02 Kyiv (quick): smart+Responsive — нічого нового. Інвайтів 0.
+- 2026-12-08 23:09 Kyiv (active): smart+JS — нічого (Pimcore/PHP, mock exam). Інвайтів 0.
