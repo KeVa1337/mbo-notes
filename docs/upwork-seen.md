@@ -1448,3 +1448,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 21:09 Kyiv (active): ALERTED 2130377378198968126 'Figma to Shopify Developer Needed' $50, <5 заявок, новий клієнт PK verified, 9 Connects (баланс 0). Інвайтів 0.
 - 2026-12-08 21:17 Kyiv (extra): smart+CSS — нове: WP golf coaching repair/security (PHP/плагіни/безпека) пропуск. Figma→Shopify: 4 заявки, клієнт розіслав 7 інвайтів, 2 інтерв'ю. Інвайтів 0.
 - 2026-12-08 21:24 Kyiv (active): smart+WP — нічого (Wise Origin $4/hr WooCommerce/PHP; golf WP 64 заявки). Figma→Shopify вже 5–10. Інвайтів 0.
+- 2026-12-08 21:32 Kyiv (quick): ALERTED 2130383083685507671 'Updating website (word press)' $70, 10–15, клієнт 4.77/67%/73 контракти, 14 Connects (баланс 0). Інвайтів 0.
