@@ -1498,3 +1498,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 01:33 Kyiv (QUICK :32): smart+Webflow+invites — нічого нового. Запрошень 0.
 - 2026-12-09 01:40 Kyiv (ACTIVE :39): smart+CSS+invites — Webflow Duda→Webflow $300 (2130445468182643904) пропуск: 5 вакансій 0 наймів, вимагають 3 Webflow-сайти. Junior Full-Stack — Node/тех.інтерв'ю. Запрошень 0.
 - 2026-12-09 01:48 Kyiv (MAIN :47): smart+Elementor+invites+list — нічого нового. 62 заявки, нових переглядів нема. Запрошень 0.
+- 2026-12-09 01:55 Kyiv (ACTIVE :54): smart+Squarespace+invites — нічого нового. Запрошень 0.
