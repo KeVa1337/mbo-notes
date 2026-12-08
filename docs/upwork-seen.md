@@ -1487,3 +1487,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 00:18 Kyiv (EXTRA :17) ALERTED: WordPress Updates & Ongoing Maintenance (2130424616967322197) $15 fixed, <5, hire 67% ★5. Інше: SEO, HVAC-ферми, $6.5/год. Запрошень 0.
 - 2026-12-09 00:22 Kyiv SUBMITTED: WordPress Updates & Ongoing Maintenance (2130424616967322197) $15 fixed, буст 1 (Богдан «так з бустом 1»), 12 Connects, портфоліо WP + Mobile fix, proposal 2130427594668212225. Баланс ~25.
 - 2026-12-09 00:25 Kyiv (ACTIVE :24): smart+HTML+invites — нічого (XAMPP без verified, refactor 41, AEO/SEO, Mailchimp expert 20, Wix). GoDaddy-клієнт знизив бюджет до $50 (наша $85). Запрошень 0.
+- 2026-12-09 00:33 Kyiv (QUICK :32): smart+CSS+invites — нічого нового. Запрошень 0.
