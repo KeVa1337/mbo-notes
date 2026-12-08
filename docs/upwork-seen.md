@@ -1470,3 +1470,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 23:17 Kyiv (extra): 'Creative Junior Landing Page Designer' — дизайн (PS/AI), 43 заявки за 10 хв, пропуск. Інвайтів 0.
 - 2026-12-08 23:3x Kyiv: портфоліо Upwork — створено 3 ЧЕРНЕТКИ (не опубліковані): Ostra 2130412606769250304, Strand 2130413103221620736, Linden Row 2130412445085663232. Скріншоти без demo-bar, без project_url (правило Самариної). Чекаю «так» на публікацію.
 - 2026-12-08 23:24 Kyiv (active): smart+HTML — нічого (Wix HTML integration — Wix, оффер уже є). Інвайтів 0.
+- 2026-12-08 23:4x Kyiv: з 3 чернеток портфоліо прибрано «(demo)» і «Demo project.» (Богдан нагадав правило 7.12: слабкі місця не виносимо). Ще не опубліковані.
