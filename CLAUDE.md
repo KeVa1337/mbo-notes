@@ -6,6 +6,19 @@ Private notes repo. Nothing here is deployed.
 At the start of every session read `docs/upwork-handoff.md` (current status, searches, job filter, open tasks) and keep it updated when something changes.
 For Upwork proposals use the `upwork-proposal-writer` skill. The owner's profile facts (stack, real outcome, portfolio links, rate, Connects) are in `docs/upwork-profile.md`. At the start of a session copy it to `~/.claude/upwork-profile.md` so the skill picks it up, and update both when the profile changes.
 
+## Upwork: key rules (read before EVERY outward action: proposal, profile, portfolio, client message)
+Full list and history: block «▶ ПОТОЧНІ ПРАВИЛА» in `docs/upwork-handoff.md`. Re-read it before acting; do not rely on memory.
+1. Nothing goes out without Bohdan's explicit «так / відправ / подавай» for that exact action: proposals, boosts, profile/portfolio changes, client messages, accepting invites.
+2. No boost unless Bohdan asks.
+3. Never write «demo», «practice», «concept», «beginner», «haven't worked with X» in covers, profile or portfolio. Silence is not lying; answer honestly only if a client asks directly. Never invent experience, clients or numbers.
+4. No link to mbo-solutions.com (or any own site) in covers or portfolio items. Use «You can see my work in my Upwork portfolio.» + portfolio_project_ids. If a link is unavoidable, only via Google Drive.
+5. Always show Bohdan the client's hire rate (client_record.hire_rate_percent) and jobs/hires count; new client = «новий, найнятих 0». Skip clients with history and hire rate < 50%.
+6. Filter: verified payment; front-end web only (skip AI/automation, Python, backend/PHP/plugins/WooCommerce, SEO, design-only, Wix, Mindbody/Caspio, country/JSS/earnings/call requirements, client farms, self-hire LUMEX/Alina H.). 0–20 proposals; 20–50 only if job ≤2 h and good client; 50+ skip.
+7. Cover: short (4–5 lines), opens «Hi! Your job is a great fit for my skills - I specialize in [X].», uses words from the job post, price/timeline, ends with «Could you please clarify some details?» + numbered questions. Show the full text before submitting.
+8. Fixed-price: show Dispute Assistance terms and ask before submitting.
+9. Target ≥5 proposals/day. No calls in English, written chat only.
+10. Portfolio ids for proposals: WordPress 2127204210811662336; other fixes 2126056806560780288; stores/Shopify Ostra 2130412606769250304; landings/apps Strand 2130413103221620736; complex interactive/real estate Linden Row 2130412445085663232. Squarespace items are unpublished drafts, do not attach.
+
 ## Context
 - Owner writes in Ukrainian; reply in Ukrainian.
 - Portfolio: https://mbo-solutions.com/portfolio/ (Ukrainian demos under /examples/, English under /examples/en/).
