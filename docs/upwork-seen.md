@@ -1483,3 +1483,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 00:03 Kyiv (QUICK :02): smart+WordPress+invites — нічого (SEO, HVAC-ферми 43-45, WooCommerce/PHP $4/год). Запрошень 0.
 - 2026-12-09 00:08 Kyiv: ставку в заявці Creative Junior Landing Page змінено $20→$25/год (Богдан «так»). Shopify Responsive — прев'ю $25 + кавер $20→$25, чекає підтвердження.
 - 2026-12-09 00:10 Kyiv (ACTIVE :09): smart+Squarespace+invites — нічого (маркетинг/SEO, Flodesk expert 25, Wix). Запрошень 0.
+- 2026-12-09 00:12 Kyiv: профіль overview +«and 10+ websites built» (Богдан підтвердив 10+). Заголовок не змінюємо (Самарина: ок). Shopify Responsive $25 — без відповіді, прев'ю спливло, лишається $20.
