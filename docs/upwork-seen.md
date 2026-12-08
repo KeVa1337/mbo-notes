@@ -1417,3 +1417,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 17:17 Kyiv (extra): нічого (2130319262786349324 Dubai personal 5-page site — платіж не verified, пропуск; Shopify — ads/supply chain/тест апки); інвайтів 0
 - 2026-12-08 17:24 Kyiv (US): нічого нового (Webflow — старі); інвайтів 0
 - 2026-12-08 17:39 Kyiv (US): ALERTED 2130323948694911730 Website Builder (фотограф, продаж фото) $50, US 4.73/83%, 5–10 заявок, 11 Connects; інвайтів 0
+- 2026-12-08 17:4x Kyiv: SUBMITTED 2130323948694911730 Website Builder (фотограф) $50 fixed, 11 Connects, no boost (proposal 2130326652549562368), без лінку на сайт; Connects 0
