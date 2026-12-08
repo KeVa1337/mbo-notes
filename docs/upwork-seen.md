@@ -1399,3 +1399,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 13:47 Kyiv (main): ALERTED 2130260493016986199 Shopify homepage responsive darnexa.store (новий verified, hourly, ~10 заявок, 11 Connects); пропуск 2130251892436855052 UK website support (20 Connects, full-time expert, опис розмитий); заявки без змін; інвайтів 0
 - 2026-12-08 14:17 Kyiv (extra): нове 2130268670206503180 WP homepage redesign Pakistan $50 (14 заявок, 27 хв, дизайн+Figma, 1–3 міс) — лише згадка; Shopify darnexa preview готовий, чекає «так»; інвайтів 0
 - 2026-12-08 14:2x Kyiv: SUBMITTED 2130260493016986199 Shopify homepage responsive $20/h, 11 Connects, no boost (proposal 2130275896951107585), без лінку на сайт, портфоліо Mobile layout fix; Connects 11
+- 2026-12-08 14:47 Kyiv (main): нічого нового; заявки Shopify/Elementor не переглянуті; інвайтів 0; Connects 11
