@@ -1393,3 +1393,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 11:4x Kyiv: SUBMITTED 2130230153334642322 WordPress update with Elementor $125 fixed, 14 Connects, no boost (proposal 2130231535339683841), короткий кавер + WP fix портфоліо; Connects 22
 - 2026-12-08 11:47 Kyiv (main): нічого (2 вакансії з України — платіж не verified, чистка malware/PHP і копія rokla.shop 20–50 — пропуск; решта старі/маркетинг); Elementor-заявка ще не переглянута; інвайтів 0
 - 2026-12-08 12:17 Kyiv (extra): нічого нового (Elementor/Landing Page — старі); інвайтів 0
+- 2026-12-08 12:47 Kyiv (main): нічого (asriga landing $20 — дизайн/Unbounce, клієнт $105 за 4 наймами; WP-аудит Elementor+WooCommerce письмовий звіт, Expert, 10–15 — пропуск; Shopify — операції/листинги); заявки без змін, Elementor не переглянута; інвайтів 0
