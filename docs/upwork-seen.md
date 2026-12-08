@@ -1473,3 +1473,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 23:4x Kyiv: з 3 чернеток портфоліо прибрано «(demo)» і «Demo project.» (Богдан нагадав правило 7.12: слабкі місця не виносимо). Ще не опубліковані.
 - 2026-12-08 23:45 Kyiv: портфоліо — Ostra/Strand/Linden Row опубліковані й переставлені на 1–3 місця.
 - 2026-12-08 23:35 Kyiv (QUICK :32): smart+Landing Page+invites — нових кандидатів нема (Squarespace без verified payment, Membership 20-50+PHP, Nordic=плагін). Запрошень 0. Прев'ю заявки Creative Junior Landing Page ($20/год, 11 Connects) — чекає підтвердження відповіді на скринінг.
+- 2026-12-08 23:40 Kyiv SUBMITTED: Creative Junior Landing Page Designer (2130363560121318130), $20/год, 11 Connects, портфоліо Strand/Ostra/Linden Row, proposal 2130415894910844929. Сьогодні 7-ма заявка.
