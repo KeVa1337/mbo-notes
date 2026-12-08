@@ -16,7 +16,7 @@ Full list and history: block «▶ ПОТОЧНІ ПРАВИЛА» in `docs/upwo
 6. Filter: verified payment; front-end web only (skip AI/automation, Python, backend/PHP/plugins/WooCommerce, SEO, design-only, Wix, Mindbody/Caspio, country/JSS/earnings/call requirements, client farms, self-hire LUMEX/Alina H.). 0–20 proposals; 20–50 only if job ≤2 h and good client; 50+ skip.
 7. Cover: short (4–5 lines), opens «Hi! Your job is a great fit for my skills - I specialize in [X].», uses words from the job post, price/timeline, ends with «Could you please clarify some details?» + numbered questions. Show the full text before submitting.
 8. Fixed-price: show Dispute Assistance terms and ask before submitting.
-9. Target ≥5 proposals/day. No calls in English, written chat only.
+9. Rates (Bohdan 8.12): hourly bids $25–30/hr; fixed = client's budget, never below. 3–5 strong proposals/day, applied within the job's first hour. No calls in English, written chat only.
 10. Portfolio ids for proposals: WordPress 2127204210811662336; other fixes 2126056806560780288; stores/Shopify Ostra 2130412606769250304; landings/apps Strand 2130413103221620736; complex interactive/real estate Linden Row 2130412445085663232. Squarespace items are unpublished drafts, do not attach.
 11. (Bohdan 8.12, standing approval) Before EVERY proposal, align profile skills with the job's skills: get_profile, swap the least relevant skills (max 20) for the job's skills, then set_skills + confirm without asking again; tell Bohdan which skills changed.
 
