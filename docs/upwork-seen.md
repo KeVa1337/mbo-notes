@@ -1421,3 +1421,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 17:47 Kyiv (main): smart+FED — нічого нового (Barefoot — адресна для Aanchal; решта 50+/неверифік./WooCommerce/бекенд). Інвайтів 0, заявок 56, нових переглядів немає. Connects 0.
 - 2026-12-08 17:54 Kyiv (active): Website Customization — нічого (Craft CMS, Wix, ферми $5/$10, старі 20–45 заявок). Інвайтів 0.
 - 2026-12-08 18:02 Kyiv (quick): smart+Squarespace — нічого (Cleat Warehouse = Ads/SEO full-time, Wix, SEO PM, QuickBooks, ферми). Інвайтів 0.
+- 2026-12-08 18:09 Kyiv (active): ALERTED 2130332375619884690 "2 Websites Broken" $50, 15–20, клієнт 4.79/71%/$78k; synergyhealthcorp.com головна = заглушка 'Main Page/test2' (WP GeneratePress), bioresearch ок зовні. Connects 11, баланс 0. JS-скіл — нічого. Інвайтів 0.
