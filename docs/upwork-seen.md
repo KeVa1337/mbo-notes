@@ -1453,3 +1453,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 21:4x Kyiv: SUBMITTED 2130383083685507671 'Updating website (word press)' $70, proposal 2130387326210375681, 14 Connects, без бусту. Connects ~86.
 - 2026-12-08 21:5x Kyiv (manual, Samarina rules): 7 пошуків. Пропуск: Finish Website $2000 (бажано Півн. Америка), Nordic Chillout donation box $45/hr (кастомний WP-плагін funding-goal/PHP, 20 Connects), E-commerce bug fixes $10 (checkout/receipts бекенд, новий клієнт). Найкраще відкрите: Figma→Shopify 2130377378198968126 (6 заявок, 9 Connects).
 - 2026-12-08 21:48 Kyiv: SUBMITTED 2130377378198968126 'Figma to Shopify' $50, proposal 2130388887623041025, 9 Connects, без бусту. Connects ~77. Сьогодні 5 заявок.
+- 2026-12-08 21:47 Kyiv (main): smart — нічого нового (щойно був ручний пошук). Інвайтів 0; заявки 58, переглядів немає.
