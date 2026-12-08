@@ -1455,3 +1455,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 21:48 Kyiv: SUBMITTED 2130377378198968126 'Figma to Shopify' $50, proposal 2130388887623041025, 9 Connects, без бусту. Connects ~77. Сьогодні 5 заявок.
 - 2026-12-08 21:47 Kyiv (main): smart — нічого нового (щойно був ручний пошук). Інвайтів 0; заявки 58, переглядів немає.
 - 2026-12-08 22:0x Kyiv (manual, 'пришвидшитись'): 6 пошуків (mobile fix, html css, squarespace 2д, shopify theme, react, webflow). Нового вартого немає. Варіант: Expensify bounty $175 'Replace + icon on Duplicate workspace' #108610 (React Native/GitHub-процес, 5 заявок) — показано Богдану з ризиками.
+- 2026-12-08 21:54 Kyiv (active): smart — нічого нового. Інвайтів 0.
