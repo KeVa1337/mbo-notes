@@ -1440,3 +1440,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 20:09 Kyiv (active): smart+JS — нічого (Wix mobile fix — Wix пропуск). Інвайтів 0.
 - 2026-12-08 20:17 Kyiv (extra): HVAC 4-page Elementor $100 (<5 заявок) пропуск — ферма: 15 контрактів на $390 (~$26), «trial»-контракти DevOps/білінг/відео, 13 Connects. Squarespace/Elementor — нічого. Інвайтів 0.
 - 2026-12-08 20:24 Kyiv (active): smart+Webflow — нічого (адресна Amit, SEO, дизайн). Інвайтів 0.
+- 2026-12-08 20:32 Kyiv (quick): smart+FED — нічого (Responsive site $10 Indonesia неверифік.). Інвайтів 0.
