@@ -1443,3 +1443,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-08 20:32 Kyiv (quick): smart+FED — нічого (Responsive site $10 Indonesia неверифік.). Інвайтів 0.
 - 2026-12-08 20:39 Kyiv (active): smart+Shopify — нічого нового. Інвайтів 0.
 - 2026-12-08 20:47 Kyiv (main): Adventure Park WP designer $15–20/hr пропуск — 26 заявок, бажано заробіток $10k+/JSS90, досвід парків, 14 Connects (клієнт добрий 4.97/$60k). HVAC 4-page №2 — ферма 200 вакансій/$2.5k. Laravel checkout — бекенд. Інвайтів 0; заявки 56, переглядів нових немає.
+- 2026-12-08 20:54 Kyiv (active): smart+Responsive — нічого нового (Adventure Park вже 50+). Інвайтів 0.
