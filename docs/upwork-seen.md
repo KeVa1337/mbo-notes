@@ -1546,3 +1546,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 18:18 Kyiv (EXTRA :17): smart+Shopify+invites — Klaviyo email-шаблон $15 (2130683319779965525) пропуск: email-дизайн, не веб; решта — саппорт/реклама/податки. Запрошень 0.
 - 2026-12-09 18:25 Kyiv (ACTIVE :24): ALERTED WP Business Directory Merkato Times $110 fixed (2130697900187845824), 5–10 заявок, 7 хв, Ethiopia новий verified, 9 Connects. Решта (JS) — фулстек/AI, пропуск. Запрошень 0.
 - 2026-12-09 18:33 Kyiv (QUICK :32): smart+HTML+invites — нового нічого; Merkato Times вже 15–20 заявок, чекає відповіді Богдана. Запрошень 0.
+- 2026-12-09 18:40 Kyiv (ACTIVE :39): smart+Webflow+invites — NL агенція AI Developer Next.js (2130702178431363340) пропуск: AI/vibe coding, expert, довгострок. Merkato Times вже 20–50. Запрошень 0.
