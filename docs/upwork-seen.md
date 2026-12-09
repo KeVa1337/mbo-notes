@@ -1531,3 +1531,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 16:25 Kyiv (ACTIVE :24): smart+WordPress+invites — нічого (WP service page AU $100 — клієнт 3.49★/110 вакансій + SEO; JetEngine/PHP; Top Rated only). Запрошень 0.
 - 2026-12-09 16:33 Kyiv (QUICK :32): smart+Front-End+invites — нічого нового. Запрошень 0.
 - 2026-12-09 16:40 Kyiv (ACTIVE :39): smart+Landing Page+invites — нічого нового. Запрошень 0.
+- 2026-12-09 16:48 Kyiv (MAIN :47): пропуск Makeup Artist site $100 (hire 40%, дубль вакансії, 8 стор.+SEO за $100) і WP Elementor fix $5 (ферма 233 наймів/$5k). 61 заявка, переглядів 0, запрошень 0.
