@@ -1586,3 +1586,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 23:03 Kyiv (QUICK :02): нічого нового (smart_search + Webflow); Coffee 50+; Accounting Elementor вже найняли; інвайтів 0
 - 2026-12-09 23:10 Kyiv (ACTIVE :09): нічого нового (smart_search + Landing Page); Umbraco/Wix/GHL пропуск; інвайтів 0
 - 2026-12-09 23:18 Kyiv (EXTRA :17): ALERTED Squarespace web designer 2130769480589863180 (US KS, 17 хв, ~29 заявок, hire 50%, $10-20/h) — превʼю $25/h готове; інвайтів 0
+- 2026-12-09 23:22 Kyiv: ПОДАНО Squarespace web designer (2130769480589863180), $25/h, без бусту, 13 конектів, proposal 2130774272446631937
