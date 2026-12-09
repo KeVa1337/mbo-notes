@@ -1534,3 +1534,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 16:48 Kyiv (MAIN :47): пропуск Makeup Artist site $100 (hire 40%, дубль вакансії, 8 стор.+SEO за $100) і WP Elementor fix $5 (ферма 233 наймів/$5k). 61 заявка, переглядів 0, запрошень 0.
 - 2026-12-09 16:55 Kyiv (ACTIVE :54): smart+Shopify+invites — нічого нового. Запрошень 0.
 - 2026-12-09 17:03 Kyiv (QUICK :02): smart+Webflow+invites — нічого нового. Запрошень 0.
+- 2026-12-09 17:10 Kyiv (ACTIVE :09): smart+HTML+invites — нічого нового. Запрошень 0.
