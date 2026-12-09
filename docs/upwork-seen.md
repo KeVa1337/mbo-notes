@@ -1609,3 +1609,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 01:18 Kyiv (EXTRA :17): пропуск Nemea Boxing Shopify $150 2130752218898618174 (13 заявок, 26 хв) — hire rate 20% (1 з 5), правило <50%. Решта: SEO/Klaviyo/$5 Nigeria. Інвайтів 0
 - 2026-12-10 01:25 Kyiv (ACTIVE :24): нічого нового; інвайтів 0
 - 2026-12-10 01:33 Kyiv (QUICK :32): нічого нового; Property Repairs — вже 2 на співбесіді (не ми); інвайтів 0
+- 2026-12-10 01:40 Kyiv (ACTIVE :39): нічого нового; інвайтів 0
