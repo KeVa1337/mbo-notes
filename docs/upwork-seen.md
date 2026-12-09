@@ -1572,3 +1572,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 21:25 Kyiv (ACTIVE :24): smart+Squarespace+invites — нічого нового. Запрошень 0.
 - 2026-12-09 21:33 Kyiv (QUICK :32): smart+Responsive Design+invites — нічого нового (Wisconsin вже 43 заявки). Запрошень 0.
 - 2026-12-09 21:40 Kyiv (ACTIVE :39): smart+Website Customization+invites — нічого нового. Запрошень 0.
+- 2026-12-09 21:53 Kyiv (MAIN :47): smart+WordPress+Webflow+invites+proposals — WP migration Bluehost+email+Ads $500 (хостинг/DNS/expert), WP Content Integrator $15 (data entry), Nigeria шаблонна вакансія $5 — пропуск. Запрошень 0, переглядів 0.
