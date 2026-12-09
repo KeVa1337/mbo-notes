@@ -1577,3 +1577,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 22:03 Kyiv (QUICK :02): smart+CSS+invites — Squarespace psychotherapy $1000 (2130750312055440576) пропуск: preferred location Americas, 43 заявки за 19 хв, просить приклади Squarespace (у нас чернетки). Запрошень 0.
 - 2026-12-09 22:10 Kyiv (ACTIVE :09): smart+Shopify+invites — Shopify product images/descriptions $150 (ферма 1378 вакансій, контент) пропуск. Запрошень 0.
 - 2026-12-09 22:18 Kyiv (EXTRA :17): smart+Elementor+invites — нічого нового. Запрошень 0.
+- 2026-12-09 22:25 Kyiv (ACTIVE :24): ALERTED ТОП WP Coffee Shop Landing $200 (2130759031660576570), 15–20 заявок, 6 хв, DEU 5.0 hire 90%, 14 Connects; превʼю заявки готове. Запрошень 0.
