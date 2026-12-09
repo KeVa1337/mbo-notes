@@ -1580,3 +1580,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 22:25 Kyiv (ACTIVE :24): ALERTED ТОП WP Coffee Shop Landing $200 (2130759031660576570), 15–20 заявок, 6 хв, DEU 5.0 hire 90%, 14 Connects; превʼю заявки готове. Запрошень 0.
 - 2026-12-09 22:30 Kyiv: ПОДАНО (Богдан «так»): WP Coffee Shop Landing $200 fixed (proposal 2130761758543437825), без бусту, 14 Connects (~167). Скіли: -Wireframing -React, +WordPress Landing Page +WordPress Customization.
 - 2026-12-09 22:33 Kyiv (QUICK :32): smart+HTML+invites — нічого нового. Coffee landing вже 20–50. Запрошень 0.
+- 2026-12-09 22:40 Kyiv (ACTIVE :39): smart+WordPress+invites — нічого нового. Coffee landing вже 50+ (ми подались рано). Запрошень 0.
