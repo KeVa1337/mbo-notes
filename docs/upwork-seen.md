@@ -1605,3 +1605,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 00:53 Kyiv (MAIN :47): нічого нового (Elementor, Front-End — старе). Заявок 67, переглядів 0 по свіжих; інвайтів 0
 - 2026-12-10 00:55 Kyiv (ACTIVE :54): нічого (Website Customization — старе/Wix); інвайтів 0
 - 2026-12-10 01:03 Kyiv (QUICK :02): нічого нового; інвайтів 0
+- 2026-12-10 01:10 Kyiv (ACTIVE :09): нічого (JavaScript: AI/Laravel/extensions/PHP); інвайтів 0
