@@ -1575,3 +1575,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 21:53 Kyiv (MAIN :47): smart+WordPress+Webflow+invites+proposals — WP migration Bluehost+email+Ads $500 (хостинг/DNS/expert), WP Content Integrator $15 (data entry), Nigeria шаблонна вакансія $5 — пропуск. Запрошень 0, переглядів 0.
 - 2026-12-09 21:55 Kyiv (ACTIVE :54): JavaScript+invites (smart щойно в MAIN) — лише бекенд/ServiceNow/фулстек, пропуск. Запрошень 0.
 - 2026-12-09 22:03 Kyiv (QUICK :02): smart+CSS+invites — Squarespace psychotherapy $1000 (2130750312055440576) пропуск: preferred location Americas, 43 заявки за 19 хв, просить приклади Squarespace (у нас чернетки). Запрошень 0.
+- 2026-12-09 22:10 Kyiv (ACTIVE :09): smart+Shopify+invites — Shopify product images/descriptions $150 (ферма 1378 вакансій, контент) пропуск. Запрошень 0.
