@@ -1553,3 +1553,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 19:10 Kyiv (ACTIVE :09): smart+Responsive Design+invites — Figma e-com redesign $1000 і Web3 ICO dashboard $50 пропуск: лише дизайн. Запрошень 0.
 - 2026-12-09 19:18 Kyiv (EXTRA :17): ALERTED Landing Page Finance (crypto/AI) WP $15–30/h (2130712450631495808), <5 заявок, 4 хв, Spain новий verified, 9 Connects. Запрошень 0.
 - 2026-12-09 19:25 Kyiv (ACTIVE :24): ALERTED ТОП Recreate design in Elementor (2130714451507020992), 1 стор, <5 заявок, 3 хв, Singapore 4.98 hire 85%, 11 Connects, ціну назвати самим. Фін. лендінг Spain вже 20–50. Запрошень 0.
+- 2026-12-09 19:33 Kyiv (QUICK :32): smart+Elementor+invites — нового нічого; Elementor Singapore вже 14 заявок (10 хв), чекає «подавай». Запрошень 0.
