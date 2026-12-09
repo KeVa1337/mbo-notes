@@ -1602,3 +1602,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 00:25 Kyiv (ACTIVE :24): нічого нового. Squarespace $10: клієнт зробив 1 офер — не нам (list_offers без нових). Squarespace $25/h вже 43 заявки; інвайтів 0
 - 2026-12-10 00:33 Kyiv (QUICK :32): нічого (WooCommerce хокей — не verified, бекенд; Responsive Design — старе); інвайтів 0
 - 2026-12-10 00:40 Kyiv (ACTIVE :39): нічого (Laravel SaaS, VPS recovery). Squarespace $10 — найнято іншого. Property Repairs 29 заявок; інвайтів 0
+- 2026-12-10 00:53 Kyiv (MAIN :47): нічого нового (Elementor, Front-End — старе). Заявок 67, переглядів 0 по свіжих; інвайтів 0
