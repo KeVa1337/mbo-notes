@@ -1555,3 +1555,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 19:25 Kyiv (ACTIVE :24): ALERTED ТОП Recreate design in Elementor (2130714451507020992), 1 стор, <5 заявок, 3 хв, Singapore 4.98 hire 85%, 11 Connects, ціну назвати самим. Фін. лендінг Spain вже 20–50. Запрошень 0.
 - 2026-12-09 19:33 Kyiv (QUICK :32): smart+Elementor+invites — нового нічого; Elementor Singapore вже 14 заявок (10 хв), чекає «подавай». Запрошень 0.
 - 2026-12-09 19:45 Kyiv (ACTIVE :39): smart+WordPress+invites — нових нема (ERP фулстек, DNS/SEO 52 — пропуск). Фін. лендінг Spain вже 50+ → прибрати з подачі. Elementor Singapore 20 заявок, Merkato 38. Чекаю «так» Богдана. Запрошень 0.
+- 2026-12-09 19:47 Kyiv: ПОДАНО (Богдан «так»): Elementor Singapore $60 fixed (proposal 2130720416629915649), Merkato Times $110 fixed (proposal 2130720468893667329), без бусту, прості кавери про задачу клієнта. Фін. лендінг не подано (50+). Connects ~181.
