@@ -1571,3 +1571,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 21:18 Kyiv (EXTRA :17): smart+Landing Page+invites — Canada WP rebuild+SEO $500 (77 заявок за 11 хв) і Pakistan WP PHP (not verified) пропуск. Запрошень 0.
 - 2026-12-09 21:25 Kyiv (ACTIVE :24): smart+Squarespace+invites — нічого нового. Запрошень 0.
 - 2026-12-09 21:33 Kyiv (QUICK :32): smart+Responsive Design+invites — нічого нового (Wisconsin вже 43 заявки). Запрошень 0.
+- 2026-12-09 21:40 Kyiv (ACTIVE :39): smart+Website Customization+invites — нічого нового. Запрошень 0.
