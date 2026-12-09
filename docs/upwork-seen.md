@@ -1514,3 +1514,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 11:18 Kyiv (EXTRA :17): smart+invites — нічого (WP agency 50+, India без verified). Connects 1. Запрошень 0.
 - 2026-12-09 11:48 Kyiv (MAIN :47): Front-End+invites+list — нічого. 62 заявки, переглядів 0. Connects 1. Запрошень 0.
 - 2026-12-09 12:18 Kyiv (EXTRA :17): smart+invites — нічого нового. Connects 1. Запрошень 0.
+- 2026-12-09 12:48 Kyiv (MAIN :47): Responsive+invites+list — нічого свіжого (Figma+HTML Singapore $617 — 2 дні, 12 заявок, на замітку). Заявок 61 (одна закрилась), переглядів 0. Connects 1.
