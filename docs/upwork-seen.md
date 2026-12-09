@@ -1538,3 +1538,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 17:18 Kyiv (EXTRA :17): smart+Elementor+invites — нічого нового. Запрошень 0.
 - 2026-12-09 17:25 Kyiv (ACTIVE :24): Singapore Designer $300/міс (2130682690633851468) пропуск: графічний дизайн, Asia preferred. Запрошень 0.
 - 2026-12-09 17:33 Kyiv (QUICK :32): smart+WordPress+invites — нічого нового. Запрошень 0.
+- 2026-12-09 17:40 Kyiv (ACTIVE :39): smart+Squarespace+invites — нічого нового (усе старше 1 год або 20–50+). Запрошень 0.
