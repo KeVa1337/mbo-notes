@@ -1551,3 +1551,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 18:55 Kyiv (ACTIVE :54): smart+Landing Page+invites — нічого нового. Запрошень 0.
 - 2026-12-09 19:03 Kyiv (QUICK :02): smart+Squarespace+invites — нічого нового. Запрошень 0.
 - 2026-12-09 19:10 Kyiv (ACTIVE :09): smart+Responsive Design+invites — Figma e-com redesign $1000 і Web3 ICO dashboard $50 пропуск: лише дизайн. Запрошень 0.
+- 2026-12-09 19:18 Kyiv (EXTRA :17): ALERTED Landing Page Finance (crypto/AI) WP $15–30/h (2130712450631495808), <5 заявок, 4 хв, Spain новий verified, 9 Connects. Запрошень 0.
