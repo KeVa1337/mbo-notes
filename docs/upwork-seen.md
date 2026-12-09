@@ -1562,3 +1562,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 20:10 Kyiv (ACTIVE :09): smart+JavaScript+invites — нових нема (AI/фулстек). Elementor Singapore: total_hired=1 — клієнт уже когось найняв (не нас). Запрошень 0.
 - 2026-12-09 20:18 Kyiv (EXTRA :17): smart+Landing Page+invites — Accounting Firm WP Elementor Edits $125 (2130725995443782848) пропуск: вже total_hired=1 за 10 хв (агенція, 503 найми). Запрошень 0.
 - 2026-12-09 20:25 Kyiv (ACTIVE :24): smart+Squarespace+invites — нічого нового. Запрошень 0.
+- 2026-12-09 20:33 Kyiv (QUICK :32): smart+Front-End Development+invites — нічого нового. Запрошень 0.
