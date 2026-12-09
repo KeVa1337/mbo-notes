@@ -1500,3 +1500,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 01:48 Kyiv (MAIN :47): smart+Elementor+invites+list — нічого нового. 62 заявки, нових переглядів нема. Запрошень 0.
 - 2026-12-09 01:55 Kyiv (ACTIVE :54): smart+Squarespace+invites — нічого нового. Запрошень 0.
 - 2026-12-09 02:03 Kyiv (QUICK :02): smart+Landing Page+invites — нічого нового. Запрошень 0.
+- 2026-12-09 02:10 Kyiv (ACTIVE :09) ALERTED: Wedding website (2130452049221780672) $12-27/год, новий клієнт, 4; Creativ. House bespoke (2130453848747653874) $5-40/год, hire 67%, 7. Запрошень 0.
