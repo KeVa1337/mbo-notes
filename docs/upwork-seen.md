@@ -1568,3 +1568,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 20:55 Kyiv (ACTIVE :54): Shopify+invites (smart щойно в MAIN) — нічого нового. Запрошень 0.
 - 2026-12-09 21:03 Kyiv (QUICK :02): smart+Elementor+invites — Wisconsin hiking gear site hourly (2130738802196341324), 1 заявка, 4 хв — пропуск: одразу просить дзвінок + shop (магазин), опис розмитий. Запрошень 0.
 - 2026-12-09 21:10 Kyiv (ACTIVE :09): smart+HTML+invites — UAE clothing ecommerce (37 заявок, кошик/checkout/акаунти — бекенд) пропуск. Запрошень 0.
+- 2026-12-09 21:18 Kyiv (EXTRA :17): smart+Landing Page+invites — Canada WP rebuild+SEO $500 (77 заявок за 11 хв) і Pakistan WP PHP (not verified) пропуск. Запрошень 0.
