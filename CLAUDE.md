@@ -20,6 +20,7 @@ Full list and history: block «▶ ПОТОЧНІ ПРАВИЛА» in `docs/upwo
 10. Portfolio ids for proposals: WordPress 2127204210811662336; other fixes 2126056806560780288; stores/Shopify Ostra 2130412606769250304; landings/apps Strand 2130413103221620736; complex interactive/real estate Linden Row 2130412445085663232. Squarespace items are unpublished drafts, do not attach.
 11. (Bohdan 8.12, standing approval) Before EVERY proposal, align profile skills with the job's skills: get_profile, add EVERY skill the job lists that is missing (Bohdan 10.12: «всі скіли перед подачею треба міняти», incl. ones like PHP), swapping out the least relevant (max 20), then set_skills + confirm without asking again, BEFORE submitting; tell Bohdan which skills changed.
 12. (Bohdan 10.12) Every cover shown to Bohdan comes with a full Ukrainian translation right under it.
+13. (Bohdan 10.12) Exception to rule 2: on the next good job where a top-4 boost costs only 1-3 Connects, include that cheap boost in the proposal preview (to complete Upwork's «Boost a proposal» task, up to 10 Connects back). Show it in the card; still submit only after Bohdan's «так».
 
 ## Context
 - Owner writes in Ukrainian; reply in Ukrainian.
