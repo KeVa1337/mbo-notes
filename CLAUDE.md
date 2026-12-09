@@ -18,7 +18,8 @@ Full list and history: block «▶ ПОТОЧНІ ПРАВИЛА» in `docs/upwo
 8. Fixed-price: show Dispute Assistance terms and ask before submitting.
 9. Rates (Bohdan 8.12): hourly bids $25–30/hr; fixed = client's budget, never below. 3–5 strong proposals/day, applied within the job's first hour. No calls in English, written chat only.
 10. Portfolio ids for proposals: WordPress 2127204210811662336; other fixes 2126056806560780288; stores/Shopify Ostra 2130412606769250304; landings/apps Strand 2130413103221620736; complex interactive/real estate Linden Row 2130412445085663232. Squarespace items are unpublished drafts, do not attach.
-11. (Bohdan 8.12, standing approval) Before EVERY proposal, align profile skills with the job's skills: get_profile, swap the least relevant skills (max 20) for the job's skills, then set_skills + confirm without asking again; tell Bohdan which skills changed.
+11. (Bohdan 8.12, standing approval) Before EVERY proposal, align profile skills with the job's skills: get_profile, add EVERY skill the job lists that is missing (Bohdan 10.12: «всі скіли перед подачею треба міняти», incl. ones like PHP), swapping out the least relevant (max 20), then set_skills + confirm without asking again, BEFORE submitting; tell Bohdan which skills changed.
+12. (Bohdan 10.12) Every cover shown to Bohdan comes with a full Ukrainian translation right under it.
 
 ## Context
 - Owner writes in Ukrainian; reply in Ukrainian.
