@@ -1518,3 +1518,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 13:18 Kyiv (EXTRA :17) ALERTED: FLOWIT WP/Elementor refresh (2130618219413369377) $70, 10-15, ★5. Connects 1 — подати не можна. Запрошень 0.
 - 2026-12-09 13:48 Kyiv (MAIN :47): smart+invites+list — нічого нового. 61 заявка, переглядів 0. Connects 1. Запрошень 0.
 - 2026-12-09 14:00 Kyiv: Богдан поповнив Connects → 201. FLOWIT вже закрито. WP 6-page (2130584327448027724) ще активна: 19 Connects, 9 на співбесіді. Свіжих підходящих у WordPress/Shopify нема.
+- 2026-12-09 14:05 Kyiv: Богдан — WP 6-page пропускаємо, чекаємо свіже і краще.
