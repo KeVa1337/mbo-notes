@@ -1509,3 +1509,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 02:40 Kyiv (ACTIVE :39): smart+invites — нічого нового. Connects 2. Запрошень 0.
 - 2026-12-09 02:48 Kyiv (MAIN :47): smart+invites+list — нічого нового. 64 заявки, нових переглядів нема. Connects 2. Запрошень 0.
 - 2026-12-09 02:55 Kyiv (ACTIVE :54): smart+invites — нічого нового. Connects 2. Запрошень 0.
+- 2026-12-09 10:18 Kyiv (EXTRA :17): smart+invites+list — нічого (дзвінки рос., KGZ адресовано «Іллі», $30 сайт 20-50, WP redesign 20-50, fragrance найнято). Переглядів 0, запрошень 0. Connects ~2.
