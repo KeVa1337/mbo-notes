@@ -1564,3 +1564,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 20:25 Kyiv (ACTIVE :24): smart+Squarespace+invites — нічого нового. Запрошень 0.
 - 2026-12-09 20:33 Kyiv (QUICK :32): smart+Front-End Development+invites — нічого нового. Запрошень 0.
 - 2026-12-09 20:40 Kyiv (ACTIVE :39): smart+Responsive Design+invites — нічого нового. Запрошень 0.
+- 2026-12-09 20:53 Kyiv (MAIN :47): smart+WordPress+CSS+invites — нових підходящих нема (Austria WP $3–15 full-time 40 заявок; MCP/AI; VoIP фулстек 58). Merkato 41 заявка, не переглянуто. Запрошень 0.
