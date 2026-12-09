@@ -1527,3 +1527,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 15:48 Kyiv (MAIN :47): Bulgaria Website redesign за 23 хв вже 50+ заявок — не подаємо (Богдан не встиг відповісти). Нових нема, переглядів 0, запрошень 0.
 - 2026-12-09 16:03 Kyiv (QUICK :02): smart+Squarespace+invites — нічого нового. Запрошень 0.
 - 2026-12-09 16:10 Kyiv (ACTIVE :09): smart+JavaScript+invites — нічого (Webflow+Airtable міграція $50 — великий обсяг/немає досвіду; Shopify subscriptions expert; AI). Запрошень 0.
+- 2026-12-09 16:18 Kyiv (EXTRA :17): Website Redesign Elementor CAN $50 (2130666294294723157) пропуск: hire rate 33% + обов'язкові лінки на власні сайти й відео-розбір. Shopify — не веб/Top Rated only. Запрошень 0.
