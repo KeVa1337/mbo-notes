@@ -1524,3 +1524,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 15:03 Kyiv (QUICK :02): smart+CSS+invites — нічого (AEM, «side income» схема, Squarespace/Showit вже 2 найняті, slider $5 16). Запрошень 0.
 - 2026-12-09 15:18 Kyiv (EXTRA :17): smart+Elementor+invites — нічого (WP 6-page $10 — ферма 79 наймів/$3k). Запрошень 0.
 - 2026-12-09 15:33 Kyiv (QUICK :32) ALERTED: Website redesign Bulgaria consulting (2130654929429062220) $300, <5, 8 хв, новий клієнт, 9 Connects.
+- 2026-12-09 15:48 Kyiv (MAIN :47): Bulgaria Website redesign за 23 хв вже 50+ заявок — не подаємо (Богдан не встиг відповісти). Нових нема, переглядів 0, запрошень 0.
