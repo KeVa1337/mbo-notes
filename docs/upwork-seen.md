@@ -1559,3 +1559,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 19:53 Kyiv (MAIN :47): smart+HTML+Shopify+invites+proposals — WP+Squarespace агенція US $12–20/h (2130720818904031820) пропуск: 5+ років досвіду, full-time 9–17 ET, ставка нижче $25, 21 Connects. Shopify UAE store (20 заявок, expert) пропуск. Запрошень 0, переглядів 0 (63 заявки).
 - 2026-12-09 19:55 Kyiv (ACTIVE :54): smart+Website Customization+invites — нічого нового. Запрошень 0.
 - 2026-12-09 20:03 Kyiv (QUICK :02): smart+Webflow+invites — нічого нового. Запрошень 0.
+- 2026-12-09 20:10 Kyiv (ACTIVE :09): smart+JavaScript+invites — нових нема (AI/фулстек). Elementor Singapore: total_hired=1 — клієнт уже когось найняв (не нас). Запрошень 0.
