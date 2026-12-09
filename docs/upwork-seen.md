@@ -1515,3 +1515,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 11:48 Kyiv (MAIN :47): Front-End+invites+list — нічого. 62 заявки, переглядів 0. Connects 1. Запрошень 0.
 - 2026-12-09 12:18 Kyiv (EXTRA :17): smart+invites — нічого нового. Connects 1. Запрошень 0.
 - 2026-12-09 12:48 Kyiv (MAIN :47): Responsive+invites+list — нічого свіжого (Figma+HTML Singapore $617 — 2 дні, 12 заявок, на замітку). Заявок 61 (одна закрилась), переглядів 0. Connects 1.
+- 2026-12-09 13:18 Kyiv (EXTRA :17) ALERTED: FLOWIT WP/Elementor refresh (2130618219413369377) $70, 10-15, ★5. Connects 1 — подати не можна. Запрошень 0.
