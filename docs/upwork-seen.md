@@ -1592,3 +1592,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 23:40 Kyiv (ACTIVE :39): нічого (JavaScript: n8n/AI, PM, ферми «side income»); інвайтів 0
 - 2026-12-09 23:53 Kyiv (MAIN :47): нових вартих немає. Пропуск Squarespace small updates 2130779485561942561 (US, $10 fixed, 4 заявки, hire 83%, але ферма: 18 вакансій/$140, 16 відкритих). Заявки: 65, переглядів 0; інвайтів 0
 - 2026-12-09 23:55 Kyiv (ACTIVE :54): нічого нового (CSS); Squarespace $10 ферма чекає рішення Богдана; інвайтів 0
+- 2026-12-10 00:03 Kyiv (QUICK :02): нічого (HTML + Shopify: n8n, TikTok Shop, VA, Klaviyo); інвайтів 0
