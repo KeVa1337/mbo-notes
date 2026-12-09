@@ -1520,3 +1520,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 14:00 Kyiv: Богдан поповнив Connects → 201. FLOWIT вже закрито. WP 6-page (2130584327448027724) ще активна: 19 Connects, 9 на співбесіді. Свіжих підходящих у WordPress/Shopify нема.
 - 2026-12-09 14:05 Kyiv: Богдан — WP 6-page пропускаємо, чекаємо свіже і краще.
 - 2026-12-09 14:18 Kyiv (EXTRA :17): smart+Landing Page+invites — нічого (booking $5 без verified, WP error 50+, graphic designer only, Wix, CheckoutChamp клієнт 3.26). Запрошень 0. Connects 201.
+- 2026-12-09 14:48 Kyiv (MAIN :47): smart+Website Customization+invites+list — нічого (Shopify slider $5 10-15, booking $5, Wix). 61 заявка, переглядів 0. Запрошень 0. Connects 201.
