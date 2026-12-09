@@ -1542,3 +1542,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 17:48 Kyiv (MAIN :47): smart+Front-End Development+Landing Page+invites+proposals — нічого нового. Запрошень 0, переглядів нових 0 (61 заявка).
 - 2026-12-09 17:55 Kyiv (ACTIVE :54): smart+Responsive Design+invites — нічого нового. Запрошень 0.
 - 2026-12-09 18:03 Kyiv (QUICK :02): smart+CSS+invites — Event Booking $1000 (2130687640122677054) пропуск: 32 заявки за 27 хв, бронювання/реєстрація (бекенд), 3–6 міс. Запрошень 0.
+- 2026-12-09 18:10 Kyiv (ACTIVE :09): smart+Website Customization+invites — нічого нового. Запрошень 0.
