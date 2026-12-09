@@ -1594,3 +1594,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 23:55 Kyiv (ACTIVE :54): нічого нового (CSS); Squarespace $10 ферма чекає рішення Богдана; інвайтів 0
 - 2026-12-10 00:03 Kyiv (QUICK :02): нічого (HTML + Shopify: n8n, TikTok Shop, VA, Klaviyo); інвайтів 0
 - 2026-12-10 00:08 Kyiv: ПОДАНО Squarespace small updates (2130779485561942561), $10 fixed, без бусту, 11 конектів, proposal 2130786030553018369 (виняток з правила про ферми — заради першого відгуку, рішення Богдана). Правило: до кожного кавера одразу давати український переклад.
+- 2026-12-10 00:10 Kyiv (ACTIVE :09): ALERTED Mobile-Friendly Property Repairs Website 2130785178482508992 (UK, $150 fixed, 7 хв, ~13 заявок, новий клієнт verified) — превʼю $150 готове; бейдж Available Now OFF (вимкнув Богдан); інвайтів 0
