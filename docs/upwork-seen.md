@@ -1597,3 +1597,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 00:10 Kyiv (ACTIVE :09): ALERTED Mobile-Friendly Property Repairs Website 2130785178482508992 (UK, $150 fixed, 7 хв, ~13 заявок, новий клієнт verified) — превʼю $150 готове; бейдж Available Now OFF (вимкнув Богдан); інвайтів 0
 - 2026-12-10 00:17 Kyiv: ПОДАНО Mobile-Friendly Property Repairs Website (2130785178482508992), $150 fixed, без бусту (буст 4 не пройшов — топ 12/11/10/10), 11 конектів, proposal 2130788306191446017. Скіли перевірено get_profile: Web Design/Web Development/WordPress є, PHP не додавали (бекенд).
 - 2026-12-10 00:21 Kyiv: скіли: Figma → PHP (під Property Repairs). Правило 11 посилено: додавати ВСІ скіли вакансії перед подачею; правило 12: переклад кавера.
+- 2026-12-10 00:18 Kyiv (EXTRA :17): нічого нового (Landing Page: SEO/Umbraco/GHL); Property Repairs вже 20-50 і 1 клієнт на співбесіді; інвайтів 0
