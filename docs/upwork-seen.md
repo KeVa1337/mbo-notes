@@ -1540,3 +1540,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 17:33 Kyiv (QUICK :32): smart+WordPress+invites — нічого нового. Запрошень 0.
 - 2026-12-09 17:40 Kyiv (ACTIVE :39): smart+Squarespace+invites — нічого нового (усе старше 1 год або 20–50+). Запрошень 0.
 - 2026-12-09 17:48 Kyiv (MAIN :47): smart+Front-End Development+Landing Page+invites+proposals — нічого нового. Запрошень 0, переглядів нових 0 (61 заявка).
+- 2026-12-09 17:55 Kyiv (ACTIVE :54): smart+Responsive Design+invites — нічого нового. Запрошень 0.
