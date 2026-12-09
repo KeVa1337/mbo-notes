@@ -1529,3 +1529,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 16:10 Kyiv (ACTIVE :09): smart+JavaScript+invites — нічого (Webflow+Airtable міграція $50 — великий обсяг/немає досвіду; Shopify subscriptions expert; AI). Запрошень 0.
 - 2026-12-09 16:18 Kyiv (EXTRA :17): Website Redesign Elementor CAN $50 (2130666294294723157) пропуск: hire rate 33% + обов'язкові лінки на власні сайти й відео-розбір. Shopify — не веб/Top Rated only. Запрошень 0.
 - 2026-12-09 16:25 Kyiv (ACTIVE :24): smart+WordPress+invites — нічого (WP service page AU $100 — клієнт 3.49★/110 вакансій + SEO; JetEngine/PHP; Top Rated only). Запрошень 0.
+- 2026-12-09 16:33 Kyiv (QUICK :32): smart+Front-End+invites — нічого нового. Запрошень 0.
