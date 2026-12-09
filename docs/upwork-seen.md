@@ -1512,3 +1512,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 10:18 Kyiv (EXTRA :17): smart+invites+list — нічого (дзвінки рос., KGZ адресовано «Іллі», $30 сайт 20-50, WP redesign 20-50, fragrance найнято). Переглядів 0, запрошень 0. Connects ~2.
 - 2026-12-09 10:48 Kyiv (MAIN :47) ALERTED: WordPress 6 Page Business Website (2130584327448027724) $25-47/год, 0 заявок, новий клієнт ОАЕ. Connects 1 < 15 — подати не можна. Переглядів 0, запрошень 0.
 - 2026-12-09 11:18 Kyiv (EXTRA :17): smart+invites — нічого (WP agency 50+, India без verified). Connects 1. Запрошень 0.
+- 2026-12-09 11:48 Kyiv (MAIN :47): Front-End+invites+list — нічого. 62 заявки, переглядів 0. Connects 1. Запрошень 0.
