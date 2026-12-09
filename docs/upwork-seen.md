@@ -1549,3 +1549,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 18:40 Kyiv (ACTIVE :39): smart+Webflow+invites — NL агенція AI Developer Next.js (2130702178431363340) пропуск: AI/vibe coding, expert, довгострок. Merkato Times вже 20–50. Запрошень 0.
 - 2026-12-09 18:48 Kyiv (MAIN :47): smart+WordPress+Elementor+invites+proposals — Coffee Shop Elementor $70 (2130705538577887360) пропуск: WooCommerce + bKash оплата, ферма 123 вакансії. Merkato Times вже 31 заявка. Запрошень 0, переглядів 0.
 - 2026-12-09 18:55 Kyiv (ACTIVE :54): smart+Landing Page+invites — нічого нового. Запрошень 0.
+- 2026-12-09 19:03 Kyiv (QUICK :02): smart+Squarespace+invites — нічого нового. Запрошень 0.
