@@ -1505,3 +1505,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 02:14 Kyiv SUBMITTED: Wedding website (2130452049221780672) $25/год, 10 Connects, Strand+Linden Row, proposal 2130455048088567809. Скіли: -Website Builder -Website Maintenance +HTML5 +Wireframing. Баланс Connects 2 (бонус 10 за буст ще не прийшов).
 - 2026-12-09 02:18 Kyiv (EXTRA :17): smart+invites — нічого нового. Connects 2 — подачі на паузі до поповнення. Запрошень 0.
 - 2026-12-09 02:25 Kyiv (ACTIVE :24): smart+invites — нічого нового. Connects 2. Запрошень 0.
+- 2026-12-09 02:33 Kyiv (QUICK :32): smart+invites — нічого нового. Connects 2. Запрошень 0.
