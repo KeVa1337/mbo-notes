@@ -1557,3 +1557,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-09 19:45 Kyiv (ACTIVE :39): smart+WordPress+invites — нових нема (ERP фулстек, DNS/SEO 52 — пропуск). Фін. лендінг Spain вже 50+ → прибрати з подачі. Elementor Singapore 20 заявок, Merkato 38. Чекаю «так» Богдана. Запрошень 0.
 - 2026-12-09 19:47 Kyiv: ПОДАНО (Богдан «так»): Elementor Singapore $60 fixed (proposal 2130720416629915649), Merkato Times $110 fixed (proposal 2130720468893667329), без бусту, прості кавери про задачу клієнта. Фін. лендінг не подано (50+). Connects ~181.
 - 2026-12-09 19:53 Kyiv (MAIN :47): smart+HTML+Shopify+invites+proposals — WP+Squarespace агенція US $12–20/h (2130720818904031820) пропуск: 5+ років досвіду, full-time 9–17 ET, ставка нижче $25, 21 Connects. Shopify UAE store (20 заявок, expert) пропуск. Запрошень 0, переглядів 0 (63 заявки).
+- 2026-12-09 19:55 Kyiv (ACTIVE :54): smart+Website Customization+invites — нічого нового. Запрошень 0.
