@@ -1599,3 +1599,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 00:21 Kyiv: скіли: Figma → PHP (під Property Repairs). Правило 11 посилено: додавати ВСІ скіли вакансії перед подачею; правило 12: переклад кавера.
 - 2026-12-10 00:18 Kyiv (EXTRA :17): нічого нового (Landing Page: SEO/Umbraco/GHL); Property Repairs вже 20-50 і 1 клієнт на співбесіді; інвайтів 0
 - 2026-12-10 00:25 Kyiv: правило 13 — дешевий буст (1-3 конекти) на наступній хорошій вакансії заради завдання «Boost a proposal» (до 10 конектів назад).
+- 2026-12-10 00:25 Kyiv (ACTIVE :24): нічого нового. Squarespace $10: клієнт зробив 1 офер — не нам (list_offers без нових). Squarespace $25/h вже 43 заявки; інвайтів 0
