@@ -1673,3 +1673,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 19:53 Kyiv (MAIN :47): нічого (WP security expert 50 заявок; Shopify — маркетинг/Klaviyo/packing 50). Заявок 70 (одна стара закрилась), переглядів 0; інвайтів 0
 - 2026-12-10 19:55 Kyiv (ACTIVE :54): нічого нового (Webflow — старе); інвайтів 0
 - 2026-12-10 20:03 Kyiv (QUICK :02): нічого нового; інвайтів 0
+- 2026-12-10 20:10 Kyiv (ACTIVE :09): кандидат під питанням Framer website (UA клієнт Vladimir, 5.0, hire 100%, $1380/7, 9 хв, 2 заявки, 14 конектів, 5 screening incl. GitHub/сертифікати, просить 2-3 live Framer-сайти) — показав Богдану без превʼю; інвайтів 0
