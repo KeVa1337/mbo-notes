@@ -1694,3 +1694,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 22:33 Kyiv (QUICK :32): нічого нового; Santa зникла з видачі (ймовірно закрита); інвайтів 0
 - 2026-12-10 22:40 Kyiv (ACTIVE :39): нічого нового; інвайтів 0
 - 2026-12-10 22:55 Kyiv (MAIN :47): нічого нового (WP Brazil не верифікований, Squarespace SEO — пропуск); інвайтів 0; заявок 71, переглядів 0
+- 2026-12-10 22:56 Kyiv (ACTIVE :54): нічого (Website Customization — лише Wix/старе); інвайтів 0
