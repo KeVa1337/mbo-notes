@@ -1670,3 +1670,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 19:26 Kyiv (ACTIVE :24): пропуск EXB UK 2131068919534824096 (preferred UK, native English, JSS 80, Klipboard CMS); Wix refresh — Wix; інвайтів 0
 - 2026-12-10 19:33 Kyiv (QUICK :32): нічого нового; WP Website Creation — 3 на співбесіді (не ми); інвайтів 0
 - 2026-12-10 19:40 Kyiv (ACTIVE :39): нічого нового; інвайтів 0
+- 2026-12-10 19:53 Kyiv (MAIN :47): нічого (WP security expert 50 заявок; Shopify — маркетинг/Klaviyo/packing 50). Заявок 70 (одна стара закрилась), переглядів 0; інвайтів 0
