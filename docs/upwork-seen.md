@@ -1627,3 +1627,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 12:18 Kyiv (EXTRA :17): нічого нового; інвайтів 0
 - 2026-12-10 12:53 Kyiv (MAIN :47): ALERTED Website updates WP/Framer 2130973873346725634 (AU, $25 fixed, 20 хв, ~17 заявок, 4.81, hire 52%) — превʼю $25 готове. Скіли: HTML5→Website, PHP→Framer. Інвайтів 0, переглядів 0
 - 2026-12-10 12:56 Kyiv: ПОДАНО Website updates WP/Framer (2130973873346725634), $25 fixed, без бусту, 11 конектів, proposal 2130979268871041025
+- 2026-12-10 13:18 Kyiv (EXTRA :17): нічого нового; WP/Framer вже 20-50 заявок; інвайтів 0
