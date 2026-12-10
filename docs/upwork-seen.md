@@ -1661,3 +1661,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 18:18 Kyiv (EXTRA :17): нічого (Landing — Google Ads CRO 32 заявки; Front-End — старе). 5-Page WP — 1 на співбесіді (не ми); інвайтів 0
 - 2026-12-10 18:25 Kyiv (ACTIVE :24): нічого нового (Website Customization — Wix); інвайтів 0
 - 2026-12-10 18:33 Kyiv (QUICK :32): нічого нового (Elementor — старе); інвайтів 0
+- 2026-12-10 18:40 Kyiv (ACTIVE :39): нічого нового (HTML — старе); інвайтів 0
