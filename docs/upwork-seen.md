@@ -1699,3 +1699,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 23:10 Kyiv (ACTIVE :09): нічого (JavaScript — AI/боти/GoHighLevel); інвайтів 0
 - 2026-12-10 23:19 Kyiv (EXTRA :17): нічого (WordPress/Shopify — маркетинг, реклама, контент, вже бачені); інвайтів 0
 - 2026-12-10 23:26 Kyiv (ACTIVE :24): нічого (HTML: Shopify App Store публікація застосунку Egypt — бекенд/апп, пропуск); інвайтів 0
+- 2026-12-10 23:34 Kyiv (QUICK :32): нічого (Landing Page — маркетинг/реклама, вже бачені); інвайтів 0
