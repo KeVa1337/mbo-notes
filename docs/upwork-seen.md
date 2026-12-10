@@ -1681,3 +1681,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 20:40 Kyiv (ACTIVE :39): пропуск Shopify banner $20 2131094791293918697 (ферма: 19 вакансій, $160); Shopify dev 50 заявок; інвайтів 0
 - 2026-12-10 20:53 Kyiv (MAIN :47): нічого (MotoCMS — не наш CMS; DTC landing через Claude, повний день; Meta ads). Заявок 71, переглядів 0; інвайтів 0
 - 2026-12-10 20:55 Kyiv (ACTIVE :54): нічого (Shopify office furniture ID — шаблонний текст як у Philippines furniture, новий без історії, 15 заявок — пропуск; GlowDrop CRO 50; маркетинг); інвайтів 0
+- 2026-12-10 21:03 Kyiv (QUICK :02): нічого нового (WP 2 pages 50+); інвайтів 0
