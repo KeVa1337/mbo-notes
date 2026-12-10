@@ -1671,3 +1671,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 19:33 Kyiv (QUICK :32): нічого нового; WP Website Creation — 3 на співбесіді (не ми); інвайтів 0
 - 2026-12-10 19:40 Kyiv (ACTIVE :39): нічого нового; інвайтів 0
 - 2026-12-10 19:53 Kyiv (MAIN :47): нічого (WP security expert 50 заявок; Shopify — маркетинг/Klaviyo/packing 50). Заявок 70 (одна стара закрилась), переглядів 0; інвайтів 0
+- 2026-12-10 19:55 Kyiv (ACTIVE :54): нічого нового (Webflow — старе); інвайтів 0
