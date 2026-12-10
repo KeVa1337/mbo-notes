@@ -1666,3 +1666,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 18:55 Kyiv (ACTIVE :54): нічого нового; Squarespace pediatric 40 заявок, 2 на співбесіді (не ми); інвайтів 0
 - 2026-12-10 19:03 Kyiv (QUICK :02): нічого нового; інвайтів 0
 - 2026-12-10 19:18 Kyiv (EXTRA :17): ALERTED WordPress Website Creation 2131052416864685175 (US, новий, найнятих 0, оплата стала verified, $100, 10-15 заявок, 1.5 год, 7 конектів) — превʼю $100 готове; зміна скілів чекає «так» (approval перервано)
+- 2026-12-10 19:24 Kyiv: ПОДАНО WordPress Website Creation (2131052416864685175, US, новий), $100 fixed, без бусту, 7 конектів, proposal 2131077458907607041. Скіли: +Figma, WordPress Website Design, Website Builder, UI/UX Prototyping, Shopify Website Design, Brand Identity & Guidelines; -WP Bug Fix, WP Landing Page, Website Customization, Page Speed, WP Customization, Shopify Templates
