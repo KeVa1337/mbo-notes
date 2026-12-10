@@ -1667,3 +1667,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 19:03 Kyiv (QUICK :02): нічого нового; інвайтів 0
 - 2026-12-10 19:18 Kyiv (EXTRA :17): ALERTED WordPress Website Creation 2131052416864685175 (US, новий, найнятих 0, оплата стала verified, $100, 10-15 заявок, 1.5 год, 7 конектів) — превʼю $100 готове; зміна скілів чекає «так» (approval перервано)
 - 2026-12-10 19:24 Kyiv: ПОДАНО WordPress Website Creation (2131052416864685175, US, новий), $100 fixed, без бусту, 7 конектів, proposal 2131077458907607041. Скіли: +Figma, WordPress Website Design, Website Builder, UI/UX Prototyping, Shopify Website Design, Brand Identity & Guidelines; -WP Bug Fix, WP Landing Page, Website Customization, Page Speed, WP Customization, Shopify Templates
+- 2026-12-10 19:26 Kyiv (ACTIVE :24): пропуск EXB UK 2131068919534824096 (preferred UK, native English, JSS 80, Klipboard CMS); Wix refresh — Wix; інвайтів 0
