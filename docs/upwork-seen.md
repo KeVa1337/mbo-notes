@@ -1637,3 +1637,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 15:33 Kyiv (QUICK :32): нічого нового; інвайтів 0
 - 2026-12-10 15:53 Kyiv (MAIN :47): нічого нового. Squarespace $500 — 2 на співбесіді (не ми). Переглядів 0; інвайтів 0
 - 2026-12-10 16:03 Kyiv (QUICK :02): ALERTED Shopify Custom HTML 2130979223107624632 (SRB, новий, <5 заявок, 6 конектів) — превʼю $25/h + буст 1. Скіли: Landing Page Design/Website Optimization → Shopify/Custom Ecommerce Store (маркетингові скіли вакансії не додавав). Пропуск Elementor mobile menu 2131024344895007333 — ферма ($227 на 19 найнятих). Інвайтів 0
+- 2026-12-10 16:05 Kyiv: ПОДАНО Shopify Custom HTML (2130979223107624632), $25/h, буст 1 (топ-4), 7 конектів разом, proposal 2131027132792131585. Перевірити нарахування +10 конектів за завдання «Boost a proposal».
