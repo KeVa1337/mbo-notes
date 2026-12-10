@@ -1631,3 +1631,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 13:53 Kyiv (MAIN :47): нічого нового (Ethiopia web dev — бекенд, без історії; код-рев'ю AI; Shopify reinstatement; Salesforce eDM 40). WP/Framer 28 заявок, не переглянуто; інвайтів 0
 - 2026-12-10 14:18 Kyiv (EXTRA :17): нічого нового; інвайтів 0
 - 2026-12-10 14:53 Kyiv (MAIN :47): слабкий кандидат WP&Webflow SaaS 2131006018217402040 (Pakistan, новий без історії, $50, <5 заявок, 5 конектів, без конкретної задачі — схоже на агенцію) — показано Богдану як опцію. Інше: CFO/dropship/winter store 39. Інвайтів 0, переглядів 0
+- 2026-12-10 15:03 Kyiv (QUICK :02): ALERTED Squarespace 7.1 redesign 2131010571870947074 (CA, $500, 4 хв, 5 заявок, 5.0, hire 100%, але $1999 на 43 вакансії) — превʼю $500 готове. Скіли: Website/Framer/Custom Web Design → SEO/Landing Page Design/Website Optimization. Конектів 221 (поповнено). Інвайтів 0
