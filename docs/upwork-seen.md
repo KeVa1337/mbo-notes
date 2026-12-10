@@ -1657,3 +1657,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 18:00 Kyiv: ПОДАНО Squarespace pediatric (2131049695247411813), $175 fixed, без бусту, 14 конектів, proposal 2131055171898564609
 - 2026-12-10 18:02 Kyiv: ПОДАНО Shopify Dawn (2131053260732967525, HU, новий), $75 fixed, буст 3 (топ-4), 14 конектів, proposal 2131055539558400001. Скіли: +Shopify Templates, -Website Maintenance
 - 2026-12-10 18:03 Kyiv (QUICK :02): нічого нового (Wix Studio, React/Next chat — старе); інвайтів 0
+- 2026-12-10 18:10 Kyiv (ACTIVE :09): нічого нового; Shopify Dawn вже 15-20 заявок, 1 на співбесіді (не ми); інвайтів 0
