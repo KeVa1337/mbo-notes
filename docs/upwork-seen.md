@@ -1623,3 +1623,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 10:18 Kyiv (EXTRA :17): нічого вартого (KGZ сайт — адресовано «Илья»; Elementor speed — 23 заявки, 7 уже на співбесіді; $10 small business 34 заявки; Oman 50+); інвайтів 0
 - 2026-12-10 10:53 Kyiv (MAIN :47): нічого вартого (Shopify landing — native German; Shopify images $3-5 ферма; Framer 30 заявок). Заявок 64, переглядів 0; інвайтів 0
 - 2026-12-10 11:18 Kyiv (EXTRA :17): нічого нового; інвайтів 0
+- 2026-12-10 11:53 Kyiv (MAIN :47): нічого нового. Заявок 64, переглядів 0; інвайтів 0
