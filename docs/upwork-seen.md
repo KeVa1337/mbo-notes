@@ -1676,3 +1676,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 20:10 Kyiv (ACTIVE :09): кандидат під питанням Framer website (UA клієнт Vladimir, 5.0, hire 100%, $1380/7, 9 хв, 2 заявки, 14 конектів, 5 screening incl. GitHub/сертифікати, просить 2-3 live Framer-сайти) — показав Богдану без превʼю; інвайтів 0
 - 2026-12-10 20:18 Kyiv (EXTRA :17): нічого нового; Framer UA вже 10-15 заявок; інвайтів 0
 - 2026-12-10 20:25 Kyiv (ACTIVE :24): нічого (JotForm/автоматизація, email signature $10 Outlook, Wix); інвайтів 0
+- 2026-12-10 20:34 Kyiv (QUICK :32): ALERTED Minimum web design 2131092910377871973 (US, Raheem, 4.91, hire 100%, $1163/16, 7 хв, 17 заявок, 14 конектів) — превʼю $25/h готове. Пропуск Azy Cleaning $15 2131094088902526722 (ферма: 159 наймів на $3.2k)
