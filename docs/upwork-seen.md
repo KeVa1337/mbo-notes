@@ -1708,3 +1708,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 00:41 Kyiv (ACTIVE :39): ALERTED Shopify Beauty Store BEL 2131155706008898679 ($40 fixed, <5, клієнт 5.0/50%, 11 conn), кавер показано, чекаю «так»; WooCommerce NL не верифікований, JS — AI/скрейпінг; інвайтів 0
 - 2026-12-11 00:54 Kyiv (MAIN :47): нового нічого (WP Morocco — PHP; Kenya — Zoho/SEO; Indonesia офісні меблі — вже пропущено раніше); Beauty Store BEL уже 10 заявок, клієнт інтерв'ює 1 — чекаю «так»; інвайтів 0; заявок 71, переглядів 0
 - 2026-12-11 00:56 Kyiv (ACTIVE :54): нічого нового (HTML — вже бачені); інвайтів 0
+- 2026-12-11 01:04 Kyiv (QUICK :02): Beauty Store BEL — клієнт уже найняв (total_hired 1), знято; Systeme.io funnel AU ($8–15/h, не наш стек) — пропуск; інвайтів 0
