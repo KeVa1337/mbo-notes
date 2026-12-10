@@ -1711,3 +1711,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 01:04 Kyiv (QUICK :02): Beauty Store BEL — клієнт уже найняв (total_hired 1), знято; Systeme.io funnel AU ($8–15/h, не наш стек) — пропуск; інвайтів 0
 - 2026-12-11 01:11 Kyiv (ACTIVE :09): нічого (CSS — Senior Frontend web3 PH, full-time — пропуск); інвайтів 0
 - 2026-12-11 01:21 Kyiv (EXTRA :17): нічого (REISimpli CRM, клієнт 1.0 — пропуск; Squarespace — SEO/старі); інвайтів 0
+- 2026-12-11 01:26 Kyiv (ACTIVE :24): нічого нового (Webflow — старі); інвайтів 0
