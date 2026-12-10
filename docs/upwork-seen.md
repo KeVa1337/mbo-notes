@@ -1658,3 +1658,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 18:02 Kyiv: ПОДАНО Shopify Dawn (2131053260732967525, HU, новий), $75 fixed, буст 3 (топ-4), 14 конектів, proposal 2131055539558400001. Скіли: +Shopify Templates, -Website Maintenance
 - 2026-12-10 18:03 Kyiv (QUICK :02): нічого нового (Wix Studio, React/Next chat — старе); інвайтів 0
 - 2026-12-10 18:10 Kyiv (ACTIVE :09): нічого нового; Shopify Dawn вже 15-20 заявок, 1 на співбесіді (не ми); інвайтів 0
+- 2026-12-10 18:18 Kyiv (EXTRA :17): нічого (Landing — Google Ads CRO 32 заявки; Front-End — старе). 5-Page WP — 1 на співбесіді (не ми); інвайтів 0
