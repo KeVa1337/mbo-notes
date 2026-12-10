@@ -1663,3 +1663,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 18:33 Kyiv (QUICK :32): нічого нового (Elementor — старе); інвайтів 0
 - 2026-12-10 18:40 Kyiv (ACTIVE :39): нічого нового (HTML — старе); інвайтів 0
 - 2026-12-10 18:53 Kyiv (MAIN :47): нічого (Squarespace $10 і WP $100 — без verified; Shopify $8000 senior; packing list 35 заявок; Klaviyo/маркетинг). Заявок 70, переглядів 0; інвайтів 0
+- 2026-12-10 18:55 Kyiv (ACTIVE :54): нічого нового; Squarespace pediatric 40 заявок, 2 на співбесіді (не ми); інвайтів 0
