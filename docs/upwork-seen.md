@@ -1613,3 +1613,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 01:53 Kyiv (MAIN :47): пропуск Webmaster $200 2130801515488859966 (preferred Americas), CPanel email (сисадмін), malware, Wix. Заявки без переглядів; інвайтів 0
 - 2026-12-10 01:55 Kyiv (ACTIVE :54): нічого нового; інвайтів 0
 - 2026-12-10 02:03 Kyiv (QUICK :02): нічого нового; інвайтів 0
+- 2026-12-10 02:10 Kyiv (ACTIVE :09): нічого (Shopify+Klaviyo 44 заявки, SEO); інвайтів 0
