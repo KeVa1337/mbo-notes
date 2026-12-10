@@ -1683,3 +1683,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 20:55 Kyiv (ACTIVE :54): нічого (Shopify office furniture ID — шаблонний текст як у Philippines furniture, новий без історії, 15 заявок — пропуск; GlowDrop CRO 50; маркетинг); інвайтів 0
 - 2026-12-10 21:03 Kyiv (QUICK :02): нічого нового (WP 2 pages 50+); інвайтів 0
 - 2026-12-10 21:10 Kyiv (ACTIVE :09): нічого нового (Website Customization — Wix); інвайтів 0
+- 2026-12-10 21:18 Kyiv (EXTRA :17): нічого нового; Minimum web design вже 40 заявок; інвайтів 0
