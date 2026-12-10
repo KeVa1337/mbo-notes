@@ -1654,3 +1654,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 17:40 Kyiv (ACTIVE :39): нічого (Shopify — CRO-дизайнер Figma/AI, дропшипінг, бухгалтерія, CFO; furniture 35 заявок); інвайтів 0
 - 2026-12-10 17:55 Kyiv (MAIN :47): ALERTED Squarespace pediatric 2131049695247411813 (US, $175 fixed, 5.0, hire 100%, $41k, 26 заявок, 20 хв) — превʼю $175 готове; скіли: +Custom Web Design, -WordPress Website Design. Також Shopify Dawn $75 2131053260732967525 (HU, новий, найнятих 0, <5 заявок) — другий кандидат. Заявок 68, переглядів 0; інвайтів 0
 - 2026-12-10 17:57 Kyiv (ACTIVE :54): нічого нового (Webflow — старе); чекаю «так» на Squarespace pediatric; інвайтів 0
+- 2026-12-10 18:00 Kyiv: ПОДАНО Squarespace pediatric (2131049695247411813), $175 fixed, без бусту, 14 конектів, proposal 2131055171898564609
