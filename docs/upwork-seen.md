@@ -1634,3 +1634,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 15:03 Kyiv (QUICK :02): ALERTED Squarespace 7.1 redesign 2131010571870947074 (CA, $500, 4 хв, 5 заявок, 5.0, hire 100%, але $1999 на 43 вакансії) — превʼю $500 готове. Скіли: Website/Framer/Custom Web Design → SEO/Landing Page Design/Website Optimization. Конектів 221 (поповнено). Інвайтів 0
 - 2026-12-10 15:05 Kyiv: ПОДАНО Squarespace 7.1 redesign (2131010571870947074), $500 fixed, без бусту (буст 5/6 не пройшли — ставки зросли до 30/28/26/17), 14 конектів, proposal 2131012211585372161
 - 2026-12-10 15:18 Kyiv (EXTRA :17): нічого нового; Squarespace $500 вже 20-50 заявок, 1 на співбесіді (не ми); інвайтів 0
+- 2026-12-10 15:33 Kyiv (QUICK :32): нічого нового; інвайтів 0
