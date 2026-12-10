@@ -1643,3 +1643,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 16:22 Kyiv: ПОДАНО PureOne WP fixes (US, новий клієнт) $25/h, буст 3, 14 конектів, proposal 2131031137585934337
 - 2026-12-10 16:25 Kyiv (ACTIVE :24): нічого нового (Webflow — старе/SEO/senior); PureOne буст 3 збережено (connectsBid 14); інвайтів 0
 - 2026-12-10 16:33 Kyiv (QUICK :32): нічого нового (Elementor — старе/ферми/SEO); PureOne вже 39 заявок (ми з бустом); інвайтів 0
+- 2026-12-10 16:53 Kyiv (MAIN :47): ALERTED 5-Page WP Site 2131035284283940536 (ПАР, $50 fixed, 4.86, hire 79%, <5 заявок, 16 хв) — превʼю $50 готове, скіли вже збігаються. Топ-буст 21/20/10/7. Заявок 67, переглядів 0; інвайтів 0
