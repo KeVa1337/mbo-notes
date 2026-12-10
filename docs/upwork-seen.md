@@ -1640,3 +1640,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 16:05 Kyiv: ПОДАНО Shopify Custom HTML (2130979223107624632), $25/h, буст 1 (топ-4), 7 конектів разом, proposal 2131027132792131585. Перевірити нарахування +10 конектів за завдання «Boost a proposal».
 - 2026-12-10 16:10 Kyiv (ACTIVE :09): нічого нового; Shopify HTML 5-10 заявок; завдання «Boost a proposal» ще не зараховано (credited=false); інвайтів 0
 - 2026-12-10 16:18 Kyiv (EXTRA :17): ALERTED PureOne WP fixes 2131028185939336681 (US, новий, 5 заявок, 4 хв) — превʼю $25/h готове, буст 3 = топ-4. Скіли: SEO/Landing Page/Website & CMS Bug Fix/Custom Ecommerce Store → WordPress Bug Fix/Page Speed Optimization/Website Maintenance/WordPress Website Design. Інвайтів 0
+- 2026-12-10 16:22 Kyiv: ПОДАНО PureOne WP fixes (US, новий клієнт) $25/h, буст 3, 14 конектів, proposal 2131031137585934337
