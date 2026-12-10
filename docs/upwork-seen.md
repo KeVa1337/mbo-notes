@@ -1647,3 +1647,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 16:56 Kyiv: ПОДАНО 5-Page WP Site (2131035284283940536), $50 fixed, без бусту, 11 конектів, proposal 2131039522866184193
 - 2026-12-10 16:58 Kyiv (ACTIVE :54): пропуск Squarespace homepage $20 2131036960421915237 (US, ферма: 861 найм на $11.6k, ~$13/найм). Website Customization — Wix/старе. 5-Page WP вже 20-50 заявок; інвайтів 0
 - 2026-12-10 17:03 Kyiv (QUICK :02): нічого нового (Front-End — старе/повний день/$6-10); інвайтів 0
+- 2026-12-10 17:10 Kyiv (ACTIVE :09): нічого (Job Board WP — без verified/PHP/німецька; JavaScript — Bubble/Web3/AI); інвайтів 0
