@@ -1678,3 +1678,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-10 20:25 Kyiv (ACTIVE :24): нічого (JotForm/автоматизація, email signature $10 Outlook, Wix); інвайтів 0
 - 2026-12-10 20:34 Kyiv (QUICK :32): ALERTED Minimum web design 2131092910377871973 (US, Raheem, 4.91, hire 100%, $1163/16, 7 хв, 17 заявок, 14 конектів) — превʼю $25/h готове. Пропуск Azy Cleaning $15 2131094088902526722 (ферма: 159 наймів на $3.2k)
 - 2026-12-10 20:38 Kyiv: ПОДАНО Minimum web design (2131092910377871973, US Raheem), $25/h, без бусту, 14 конектів, proposal 2131095103346024449. Скіли: +WordPress Website, WordPress Theme, WordPress Plugin, Web Form, Website; -Figma, Website Builder, UI/UX Prototyping, Shopify Website Design, Brand Identity
+- 2026-12-10 20:40 Kyiv (ACTIVE :39): пропуск Shopify banner $20 2131094791293918697 (ферма: 19 вакансій, $160); Shopify dev 50 заявок; інвайтів 0
