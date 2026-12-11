@@ -1795,3 +1795,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 22:35 Kyiv (manual «шукай далі»): most_recent + WordPress/Shopify/Website Redesign/Framer/React (≤20 заявок) — нічого під фільтр (Wix, ферми $5-10, бекенд/Web3, старі)
 - 2026-12-11 22:18 Kyiv (EXTRA :17): нічого нового (Figma/CSS — дизайн, Wix, старі); інвайтів 0
 - 2026-12-11 22:25 Kyiv (ACTIVE :24): нічого нового; інвайтів 0
+- 2026-12-11 22:33 Kyiv (QUICK :32): нічого нового; інвайтів 0
