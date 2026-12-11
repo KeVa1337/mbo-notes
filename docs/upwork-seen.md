@@ -1823,3 +1823,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 01:33 Kyiv (QUICK :32): нічого нового (CSS: все вже бачене — RWA, PHP link fix, Shopify $10, Elementor $5 ферма, Readymag 24 заявки); інвайтів 0
 - 2026-12-12 01:40 Kyiv (ACTIVE :39): нічого нового (WordPress: Meta Ads, handbook, Filezilla-навчання по відео — skip; WP SaaS $75 вже відхилено); інвайтів 0
 - 2026-12-12 01:53 Kyiv (MAIN :47): нічого нового (FE: REISimpli CRM 1.0, Framer 40 заявок; Squarespace: Google Ads, ресторан NGA 27, ферма $10); інвайтів 0; заявки 73, переглядів 0 (Shopify/калістеніка не переглянуті)
+- 2026-12-12 01:55 Kyiv (ACTIVE :54): нічого нового (Webflow: старі/найнято/SEO — skip); інвайтів 0
