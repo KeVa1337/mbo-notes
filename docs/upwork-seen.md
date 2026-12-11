@@ -1734,3 +1734,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 12:54 Kyiv (MAIN :47): нічого нового (Hatamoto CMS — не наш стек; Boxx Food вже 50+); інвайтів 0; заявок 71, переглядів 0
 - 2026-12-11 13:19 Kyiv (EXTRA :17): нічого (JS — full stack/backend/n8n; Customization — Wix/старі); інвайтів 0
 - 2026-12-11 13:54 Kyiv (MAIN :47): Elementor IND 2131351318575275846 ($20 тест, 180 сторінок, клієнт 4.92/77%) — пропуск: обов'язкові Zoom-дзвінки; Shopify AU/CA $500 — 30–42 заявки, SEO/маркетинг; інвайтів 0; заявок 71, переглядів 0; Connects 108
+- 2026-12-11 14:19 Kyiv (EXTRA :17): слабкий кандидат Figma→Klaviyo HTML email 2131340621669272695 ($50, 19 заявок, 1.5 год, новий клієнт verified) — згадано Богдану без push; решта не фронтенд; інвайтів 0
