@@ -1785,3 +1785,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 21:18 Kyiv (EXTRA :17): нічого нового (React POC US $3-10/год + бекенд/RN; SaaS Next.js BR); інвайтів 0
 - 2026-12-11 21:25 Kyiv (ACTIVE :24): нічого нового; інвайтів 0
 - 2026-12-11 21:33 Kyiv (QUICK :32): нічого нового; інвайтів 0
+- 2026-12-11 21:40 Kyiv (ACTIVE :39): нічого нового; інвайтів 0
