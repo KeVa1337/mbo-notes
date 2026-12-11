@@ -1762,3 +1762,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 18:25 Kyiv (ACTIVE :24): нічого нового; інвайтів 0
 - 2026-12-11 18:33 Kyiv (QUICK :32): нічого нового; інвайтів 0
 - 2026-12-11 18:40 Kyiv (ACTIVE :39): нічого нового (AI-агент, SaaS PHP, Brevo email); Readymag 20 заявок; інвайтів 0
+- 2026-12-11 18:53 Kyiv (MAIN :47): нічого нового (WP Elementor $5 US — ферма 125 вакансій); інвайтів 0; 71 активна, переглядів 0
