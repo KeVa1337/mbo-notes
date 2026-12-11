@@ -1805,3 +1805,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 23:18 Kyiv (EXTRA :17): нічого нового (Next.js аудит+SEO, PHP link fix); Shopify music вже 51 заявка, 9 на співбесіді; інвайтів 0
 - 2026-12-11 23:25 Kyiv (ACTIVE :24): нічого нового; інвайтів 0
 - 2026-12-11 23:33 Kyiv (QUICK :32): нічого нового; інвайтів 0
+- 2026-12-11 23:40 Kyiv (ACTIVE :39): нічого нового; інвайтів 0
