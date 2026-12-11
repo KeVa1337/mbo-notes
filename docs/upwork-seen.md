@@ -1817,3 +1817,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 00:53 Kyiv (MAIN :47): нічого нового (Shopify lead capture + Meta CAPI/Triple Whale US 4.37 — трекінг, не наш стек); інвайтів 0; 73 активні, переглядів 0
 - 2026-12-12 00:55 Kyiv (ACTIVE :54): нічого нового; інвайтів 0
 - 2026-12-12 01:03 Kyiv (QUICK :02): нове — лише 2× Wix фото $70 (CAN) — skip (Wix); Elementor-пошук: відео/Google review/фарм — skip; інвайтів 0
+- 2026-12-12 01:10 Kyiv (ACTIVE :09): нічого нового (HTML-пошук: full-stack RWA, Next.js SEO-аудит, PHP-фікси, Shopify $10 — skip); інвайтів 0
