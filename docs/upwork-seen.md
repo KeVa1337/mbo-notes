@@ -1801,3 +1801,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 23:01 Kyiv: SUBMITTED 2131490017716674681 calisthenics coaching WP $25/год, 18 Connects, без бусту (топ-4: 45/41/40/12), proposal 2131492671961006081
 - 2026-12-11 22:55 Kyiv (ACTIVE :54): нічого нового (calisthenics вже подано); інвайтів 0
 - 2026-12-11 23:03 Kyiv (QUICK :02): нічого нового (Meta Ads, handbook); calisthenics вже 50+ заявок за 20 хв; інвайтів 0
+- 2026-12-11 23:10 Kyiv (ACTIVE :09): нічого нового; інвайтів 0
