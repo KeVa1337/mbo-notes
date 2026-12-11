@@ -1747,3 +1747,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 16:34 Kyiv (QUICK :32): нічого нового; інвайтів 0
 - 2026-12-11 16:41 Kyiv (ACTIVE :39): нічого нового; інвайтів 0
 - 2026-12-11 16:53 Kyiv (MAIN :47): нічого нового під фільтр (Redesign GIN без верифікації; Update symer.com вже є найм); інвайтів 0; 71 активна, переглядів 0
+- 2026-12-11 16:55 Kyiv (ACTIVE :54): нічого нового (Webflow — старі/з наймом/SEO); інвайтів 0
