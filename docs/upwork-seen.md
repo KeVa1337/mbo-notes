@@ -1820,3 +1820,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 01:10 Kyiv (ACTIVE :09): нічого нового (HTML-пошук: full-stack RWA, Next.js SEO-аудит, PHP-фікси, Shopify $10 — skip); інвайтів 0
 - 2026-12-12 01:18 Kyiv (EXTRA :17): нічого нового (Landing Page: Scoreapp quiz/автоматизація, Thinkific, Systeme.io 33 заявки, GHL AI — skip); інвайтів 0
 - 2026-12-12 01:25 Kyiv (ACTIVE :24): нічого нового (Shopify: tracking/CAPI 4.37, дропшипінг, Head of Ops, інвентар — skip); інвайтів 0
+- 2026-12-12 01:33 Kyiv (QUICK :32): нічого нового (CSS: все вже бачене — RWA, PHP link fix, Shopify $10, Elementor $5 ферма, Readymag 24 заявки); інвайтів 0
