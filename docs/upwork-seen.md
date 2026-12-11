@@ -1809,3 +1809,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 23:53 Kyiv (MAIN :47): нічого нового; інвайтів 0; 73 активні, переглядів 0 (Shopify music і calisthenics ще не переглянуті)
 - 2026-12-11 23:55 Kyiv (ACTIVE :54): нічого нового; інвайтів 0
 - 2026-12-12 00:03 Kyiv (QUICK :02): нічого нового (Shopify — дропшипінг/операції); інвайтів 0
+- 2026-12-12 00:10 Kyiv (ACTIVE :09): нічого нового (Wix photography CAN $70 — Wix пропуск); інвайтів 0
