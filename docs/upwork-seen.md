@@ -1790,3 +1790,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 21:55 Kyiv (ACTIVE :54): нічого нового; інвайтів 0
 - 2026-12-11 22:03 Kyiv (QUICK :02): нічого нового (відеомонтаж US — не веб); інвайтів 0
 - 2026-12-11 22:10 Kyiv (ACTIVE :09): нічого нового; інвайтів 0
+- 2026-12-11 22:17 Kyiv (manual, Богдан «шукай»): alerted 2131472439821428555 Shopify music $500 US новий, 20-50; skip WP SaaS $75 (25 сторінок, відгуки про scope creep)
