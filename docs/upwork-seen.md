@@ -1745,3 +1745,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 16:19 Kyiv (EXTRA :17): нічого (Redesign EE не верифікований; courier strategist, AI engineer — не наше); інвайтів 0
 - 2026-12-11 16:26 Kyiv (ACTIVE :24): нічого (JS — Rails, AWS-консультант, Base44 $20 ферма-клієнт 65 вакансій/$537); інвайтів 0
 - 2026-12-11 16:34 Kyiv (QUICK :32): нічого нового; інвайтів 0
+- 2026-12-11 16:41 Kyiv (ACTIVE :39): нічого нового; інвайтів 0
