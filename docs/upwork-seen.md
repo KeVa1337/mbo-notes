@@ -1755,3 +1755,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 17:34 Kyiv (QUICK :32): alerted 2131411094128617301 Readymag nav+lightbox $200 US новий verified, 0 заявок; WP Speed $25 вже 35 заявок; інвайтів 0
 - 2026-12-11 17:40 Kyiv (ACTIVE :39): нічого нового (Landing Page — старі); інвайтів 0; Readymag $200 чекає «так»
 - 2026-12-11 17:53 Kyiv (MAIN :47): нічого нового (Python deploy UK, Wix, старі Squarespace); інвайтів 0; 71 активна, переглядів 0; Readymag $200 чекає «так»
+- 2026-12-11 17:55 Kyiv (ACTIVE :54): нічого нового (Squarespace — старі/SEO); інвайтів 0
