@@ -1792,3 +1792,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 22:10 Kyiv (ACTIVE :09): нічого нового; інвайтів 0
 - 2026-12-11 22:17 Kyiv (manual, Богдан «шукай»): alerted 2131472439821428555 Shopify music $500 US новий, 20-50; skip WP SaaS $75 (25 сторінок, відгуки про scope creep)
 - 2026-12-11 22:28 Kyiv: SUBMITTED 2131472439821428555 Shopify music $500, 9 Connects, без бусту, proposal 2131482296955490305; скіли: +Website Builder +Manage Ecommerce Site, -PHP -SEO; новий формат кавера (перший рядок = результат для клієнта)
+- 2026-12-11 22:35 Kyiv (manual «шукай далі»): most_recent + WordPress/Shopify/Website Redesign/Framer/React (≤20 заявок) — нічого під фільтр (Wix, ферми $5-10, бекенд/Web3, старі)
