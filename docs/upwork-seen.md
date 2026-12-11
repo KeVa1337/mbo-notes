@@ -1719,3 +1719,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 02:04 Kyiv (QUICK :02): нічого нового; інвайтів 0
 - 2026-12-11 02:11 Kyiv (ACTIVE :09): нічого (JS — AI/AWS, Umbraco/.NET, Zoom, VSL); інвайтів 0
 - 2026-12-11 02:19 Kyiv (EXTRA :17): нічого (Thinkific курси CA — вимагає досвід Thinkific, не фронтенд; решта бачені); інвайтів 0
+- 2026-12-11 02:26 Kyiv (ACTIVE :24): нічого (Outlook email signature $10 — не веб, пропуск); інвайтів 0
