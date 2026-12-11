@@ -1732,3 +1732,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 11:54 Kyiv (MAIN :47): Luxury Furniture IND — клієнт уже найняв іншого (наша заявка не переглянута); нових підходящих нема (Shopify UA не верифікований); інвайтів 0; заявок 71, переглядів 0
 - 2026-12-11 12:19 Kyiv (EXTRA :17): Boxx Food JAM 2131331077430315498 ($400, <5) — пропуск: вимога JSS 90%+Rising Talent і скринінг просить посилання на GitHub/сайт; Wix Studio, Squarespace NG $10 — пропуск; інвайтів 0
 - 2026-12-11 12:54 Kyiv (MAIN :47): нічого нового (Hatamoto CMS — не наш стек; Boxx Food вже 50+); інвайтів 0; заявок 71, переглядів 0
+- 2026-12-11 13:19 Kyiv (EXTRA :17): нічого (JS — full stack/backend/n8n; Customization — Wix/старі); інвайтів 0
