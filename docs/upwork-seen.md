@@ -1728,3 +1728,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 10:2x Kyiv: SUBMITTED (Богдан «так, подавай обидві») — Squarespace AU $200 fixed, 13 conn, id 2131302694651133953; Luxury Furniture WP IND $100 fixed, 11 conn, id 2131302762470772737. Скіли: +PHP, +Search Engine Optimization, +Ecommerce Website Development, +UX & UI Design; −WordPress Theme, −WordPress Plugin, −Web Form, −Website. Connects ≈105
 - 2026-12-11 10:20 Kyiv: BOOST 3 conn на Luxury Furniture WP (2131302762470772737), підтверджено boosted=true, connectsBid 3 (Богдан «так, додай буст 3»). Connects ≈102
 - 2026-12-11 10:54 Kyiv (MAIN :47): нічого нового; наші заявки: WordPress Website Creation ($100) і Recreate Elementor ($60) — клієнти найняли інших; інвайтів 0
+- 2026-12-11 11:19 Kyiv (EXTRA :17): нічого (short URLs/tracking $5, Instagram scraper, PayPal assistant, Faire, CS rep — не фронтенд); інвайтів 0
