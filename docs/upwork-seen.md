@@ -1739,3 +1739,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 15:04 Kyiv (QUICK :02): нічого нового; інвайтів 0
 - 2026-12-11 15:19 Kyiv (EXTRA :17): нічого нового; інвайтів 0
 - 2026-12-11 15:34 Kyiv (QUICK :32): нічого нового; інвайтів 0
+- 2026-12-11 15:54 Kyiv (MAIN :47): нічого (Salon IND не верифікований; WhatsApp WP $5; Shopify US $100 — 44 заявки); інвайтів 0; заявок 71, переглядів 0
