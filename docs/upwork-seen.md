@@ -1733,3 +1733,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 12:19 Kyiv (EXTRA :17): Boxx Food JAM 2131331077430315498 ($400, <5) — пропуск: вимога JSS 90%+Rising Talent і скринінг просить посилання на GitHub/сайт; Wix Studio, Squarespace NG $10 — пропуск; інвайтів 0
 - 2026-12-11 12:54 Kyiv (MAIN :47): нічого нового (Hatamoto CMS — не наш стек; Boxx Food вже 50+); інвайтів 0; заявок 71, переглядів 0
 - 2026-12-11 13:19 Kyiv (EXTRA :17): нічого (JS — full stack/backend/n8n; Customization — Wix/старі); інвайтів 0
+- 2026-12-11 13:54 Kyiv (MAIN :47): Elementor IND 2131351318575275846 ($20 тест, 180 сторінок, клієнт 4.92/77%) — пропуск: обов'язкові Zoom-дзвінки; Shopify AU/CA $500 — 30–42 заявки, SEO/маркетинг; інвайтів 0; заявок 71, переглядів 0; Connects 108
