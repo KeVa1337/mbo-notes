@@ -1753,3 +1753,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 17:20 Kyiv (EXTRA :17): alerted 2131400632003283336 WP Speed+Mobile fixes $25 US 5.0 hire 70%, 29 заявок; інвайтів 0
 - 2026-12-11 17:25 Kyiv (ACTIVE :24): нічого нового (JavaScript — Rails/консультації/Base44); інвайтів 0; WP Speed $25 чекає «так»
 - 2026-12-11 17:34 Kyiv (QUICK :32): alerted 2131411094128617301 Readymag nav+lightbox $200 US новий verified, 0 заявок; WP Speed $25 вже 35 заявок; інвайтів 0
+- 2026-12-11 17:40 Kyiv (ACTIVE :39): нічого нового (Landing Page — старі); інвайтів 0; Readymag $200 чекає «так»
