@@ -1759,3 +1759,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 18:03 Kyiv (QUICK :02): нічого нового; інвайтів 0
 - 2026-12-11 18:10 Kyiv (ACTIVE :09): нічого нового; Readymag вже 19 заявок; інвайтів 0
 - 2026-12-11 18:18 Kyiv (EXTRA :17): нічого нового (Shopify — маркетинг/саппорт; Elementor — старі); інвайтів 0
+- 2026-12-11 18:25 Kyiv (ACTIVE :24): нічого нового; інвайтів 0
