@@ -1813,3 +1813,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 00:18 Kyiv (EXTRA :17): skip Monetunes React/TS ITA (hire rate 33% <50%, вимагає live React-сайти + 5 screening); Wix x2; інвайтів 0
 - 2026-12-12 00:25 Kyiv (ACTIVE :24): нічого нового; інвайтів 0
 - 2026-12-12 00:33 Kyiv (QUICK :32): нічого нового (Monetunes вже 37 заявок за 20 хв); інвайтів 0
+- 2026-12-12 00:40 Kyiv (ACTIVE :39): нічого нового; інвайтів 0
