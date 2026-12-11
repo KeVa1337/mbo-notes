@@ -1815,3 +1815,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 00:33 Kyiv (QUICK :32): нічого нового (Monetunes вже 37 заявок за 20 хв); інвайтів 0
 - 2026-12-12 00:40 Kyiv (ACTIVE :39): нічого нового; інвайтів 0
 - 2026-12-12 00:53 Kyiv (MAIN :47): нічого нового (Shopify lead capture + Meta CAPI/Triple Whale US 4.37 — трекінг, не наш стек); інвайтів 0; 73 активні, переглядів 0
+- 2026-12-12 00:55 Kyiv (ACTIVE :54): нічого нового; інвайтів 0
