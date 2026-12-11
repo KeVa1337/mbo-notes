@@ -1811,3 +1811,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 00:03 Kyiv (QUICK :02): нічого нового (Shopify — дропшипінг/операції); інвайтів 0
 - 2026-12-12 00:10 Kyiv (ACTIVE :09): нічого нового (Wix photography CAN $70 — Wix пропуск); інвайтів 0
 - 2026-12-12 00:18 Kyiv (EXTRA :17): skip Monetunes React/TS ITA (hire rate 33% <50%, вимагає live React-сайти + 5 screening); Wix x2; інвайтів 0
+- 2026-12-12 00:25 Kyiv (ACTIVE :24): нічого нового; інвайтів 0
