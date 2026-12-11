@@ -1738,3 +1738,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 14:54 Kyiv (MAIN :47): Telligent IRL WP 16 сторінок 2131368294532732999 — пропуск: hire rate 44% (<50), ~47 заявок, 20 conn; Google review remove — не веб; інвайтів 0; заявок 71, переглядів 0
 - 2026-12-11 15:04 Kyiv (QUICK :02): нічого нового; інвайтів 0
 - 2026-12-11 15:19 Kyiv (EXTRA :17): нічого нового; інвайтів 0
+- 2026-12-11 15:34 Kyiv (QUICK :32): нічого нового; інвайтів 0
