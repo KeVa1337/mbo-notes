@@ -1802,3 +1802,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 22:55 Kyiv (ACTIVE :54): нічого нового (calisthenics вже подано); інвайтів 0
 - 2026-12-11 23:03 Kyiv (QUICK :02): нічого нового (Meta Ads, handbook); calisthenics вже 50+ заявок за 20 хв; інвайтів 0
 - 2026-12-11 23:10 Kyiv (ACTIVE :09): нічого нового; інвайтів 0
+- 2026-12-11 23:18 Kyiv (EXTRA :17): нічого нового (Next.js аудит+SEO, PHP link fix); Shopify music вже 51 заявка, 9 на співбесіді; інвайтів 0
