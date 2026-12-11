@@ -1765,3 +1765,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 18:53 Kyiv (MAIN :47): нічого нового (WP Elementor $5 US — ферма 125 вакансій); інвайтів 0; 71 активна, переглядів 0
 - 2026-12-11 18:55 Kyiv (ACTIVE :54): нічого нового (WP Avada CAN $100 — вимагає досвід Avada, 20 заявок; пропуск); інвайтів 0
 - 2026-12-11 19:03 Kyiv (QUICK :02): нічого нового; інвайтів 0
+- 2026-12-11 19:10 Kyiv (ACTIVE :09): нічого нового (JS — desktop/AI/Rails); інвайтів 0
