@@ -1729,3 +1729,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 10:20 Kyiv: BOOST 3 conn на Luxury Furniture WP (2131302762470772737), підтверджено boosted=true, connectsBid 3 (Богдан «так, додай буст 3»). Connects ≈102
 - 2026-12-11 10:54 Kyiv (MAIN :47): нічого нового; наші заявки: WordPress Website Creation ($100) і Recreate Elementor ($60) — клієнти найняли інших; інвайтів 0
 - 2026-12-11 11:19 Kyiv (EXTRA :17): нічого (short URLs/tracking $5, Instagram scraper, PayPal assistant, Faire, CS rep — не фронтенд); інвайтів 0
+- 2026-12-11 11:54 Kyiv (MAIN :47): Luxury Furniture IND — клієнт уже найняв іншого (наша заявка не переглянута); нових підходящих нема (Shopify UA не верифікований); інвайтів 0; заявок 71, переглядів 0
