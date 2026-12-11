@@ -1724,3 +1724,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 02:41 Kyiv (ACTIVE :39): нічого нового; інвайтів 0
 - 2026-12-11 02:54 Kyiv (MAIN :47): нічого (Shopify — сорсинг/реклама/бухгалтерія); інвайтів 0; активних заявок 70 (було 71 — одна закрита/архів), переглядів 0
 - 2026-12-11 02:56 Kyiv (ACTIVE :54): нічого нового; інвайтів 0
+- 2026-12-11 10:19 Kyiv (EXTRA :17): ALERTED Luxury Furniture WP IND 2131293635538507510 ($100, 2 заявки, 11 conn) + Squarespace AU 2131276441457069175 ($200, 20–50, клієнт 5.0/100%, 13 conn); пропущено: WP Elementor $10, Squarespace NG ресторан 20–50, Turkey 50+, French agency не верифікований; інвайтів 0
