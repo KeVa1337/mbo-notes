@@ -1757,3 +1757,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 17:53 Kyiv (MAIN :47): нічого нового (Python deploy UK, Wix, старі Squarespace); інвайтів 0; 71 активна, переглядів 0; Readymag $200 чекає «так»
 - 2026-12-11 17:55 Kyiv (ACTIVE :54): нічого нового (Squarespace — старі/SEO); інвайтів 0
 - 2026-12-11 18:03 Kyiv (QUICK :02): нічого нового; інвайтів 0
+- 2026-12-11 18:10 Kyiv (ACTIVE :09): нічого нового; Readymag вже 19 заявок; інвайтів 0
