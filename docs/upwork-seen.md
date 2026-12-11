@@ -1717,3 +1717,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-11 01:54 Kyiv (MAIN :47): нічого (WP UK клієнт 2.57/409 вакансій — ферма; Shopify payment setup AU — не фронтенд; решта маркетинг/бухгалтерія/саппорт); інвайтів 0; заявок 71, переглядів 0
 - 2026-12-11 01:56 Kyiv (ACTIVE :54): нічого (Website Customization — Wix); інвайтів 0
 - 2026-12-11 02:04 Kyiv (QUICK :02): нічого нового; інвайтів 0
+- 2026-12-11 02:11 Kyiv (ACTIVE :09): нічого (JS — AI/AWS, Umbraco/.NET, Zoom, VSL); інвайтів 0
