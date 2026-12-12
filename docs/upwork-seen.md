@@ -1880,3 +1880,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 19:33 Kyiv (QUICK :32): нічого нового; інвайтів 0
 - 2026-12-12 19:40 Kyiv (ACTIVE :39): нічого нового; інвайтів 0
 - 2026-12-12 19:53 Kyiv (MAIN :47): нічого (WP Elementor business site $90 — вимога min earnings $1000+ і JSS 80, просять live-лінки, клієнт-агрегатор різних задач → skip); інвайтів 0; заявок 75, переглядів 0
+- 2026-12-12 19:55 Kyiv (ACTIVE :54): нічого (JS: AI training SWE, BigCommerce — skip; most_recent пропущено); інвайтів 0
