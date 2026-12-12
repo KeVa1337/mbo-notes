@@ -1923,3 +1923,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 00:20 Kyiv: SUBMITTED (Bohdan «подавай») Squarespace+Lodgify 2131873878238521163, $400 fixed, 13 Connects (баланс ~16), без бусту, портфоліо other fixes + Linden Row, 1 screening; proposal 2131876536626245633. Скіли: +HTML5 +API +Landing Page +Website, −Graphic Design −Web Design Plugin −Web Development Plugin −PHP
 - 2026-12-13 00:25 Kyiv (ACTIVE :24): нічого (SaaS landing $10 NGA — ферма; Lodgify вже 5–10 заявок, ми подали); інвайтів 0
 - 2026-12-13 00:33 Kyiv (QUICK :32): нічого нового; інвайтів 0
+- 2026-12-13 00:41 Kyiv (ACTIVE :39): ALERTED 2131835923029724755 Squarespace New Business $8–24/год (US новий verified, <5 заявок); SaaS landing $10 — ферма; інвайтів 0
