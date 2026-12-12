@@ -1865,3 +1865,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 17:55 Kyiv (ACTIVE :54): нічого нового (most_recent пропущено — головний 2 хв тому); інвайтів 0
 - 2026-12-12 18:10 Kyiv (QUICK :02 + ACTIVE :09, разом після рестарту): нічого (Need website built US beauty studio $100 — hire rate 25%, величезний обсяг (квитки, бронювання, магазин) за $100 → skip); інвайтів 0
 - 2026-12-12 18:18 Kyiv (EXTRA :17): нічого нового; інвайтів 0
+- 2026-12-12 18:22 Kyiv (запит Богдана): ALERTED 2131779373597663353 WP→Squarespace migration Indy Massage $1200 fixed, US новий verified, 20–50 заявок, 10 Connects; заявок активних 73, переглядів 0
