@@ -1835,3 +1835,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 02:53 Kyiv (MAIN :47): нічого нового (Shopify: product input/data entry, order processing — не веб; HTML: все бачене); інвайтів 0; заявок 74, переглядів 0; contracting вже 50+
 - 2026-12-12 02:55 Kyiv (ACTIVE :54): нічого нового (Squarespace: все бачене; most_recent пропущено — головний скан 2 хв тому); інвайтів 0
 - 2026-12-12 10:18 Kyiv (EXTRA :17): ALERTED 2131658193303510325 HVAC redesign NL hourly, 5.0 hire 100% $13.5k, 20–50 заявок, 20 Connects; skip: Website Creation KSA (unverified), Chogan Shopify 4.1, WP restaurant $5 (найнято); інвайтів 0; заявок 74, переглядів 0
+- 2026-12-12 10:53 Kyiv (MAIN :47): нічого нового (неверифіковані PHL/NGA/KSA, GoDaddy $4–8, Shopify API/App audit, VA — skip); HVAC вже 50+ за 1 год (Богдан не відповів — неактуально); інвайтів 0; заявок 74, переглядів 0
