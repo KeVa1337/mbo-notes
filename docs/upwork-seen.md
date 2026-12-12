@@ -1853,3 +1853,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 16:25 Kyiv (ACTIVE :24): нічого (WP Developer AUT вже 20–50 заявок за 16 хв → неактуально; JS: BigCommerce, GHL, AI — skip); інвайтів 0
 - 2026-12-12 16:33 Kyiv (QUICK :32): нічого нового; інвайтів 0
 - 2026-12-12 16:40 Kyiv (ACTIVE :39): нічого нового; інвайтів 0
+- 2026-12-12 16:53 Kyiv (MAIN :47): нічого (Shopify: customer service, Meta Pixel — не веб); інвайтів 0; активних заявок 73 (було 74) — калістеніка (2131492671961006081) зникла з активних, ймовірно вакансію закрито; переглядів 0
