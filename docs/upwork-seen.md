@@ -1897,3 +1897,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 21:40 Kyiv (ACTIVE :39): нічого нового (HTML: ферми/вже бачені); інвайтів 0
 - 2026-12-12 21:52 Kyiv (MAIN :47): нічого (Squarespace Reiki $3000 2131837658783508299 — оплата НЕ верифікована, стежити; Webflow/Responsive: Wix/старі); інвайтів 0; 75 заявок, переглядів 0; JS animation чекає «так»
 - 2026-12-12 21:55 Kyiv (ACTIVE :54): нічого (Reiki досі NOT_VERIFIED; Landing Page: маркетинг/GHL); інвайтів 0
+- 2026-12-12 21:58 Kyiv: SUBMITTED (Bohdan «Так») JS animation fix 2131829315725649739, $50 fixed, 11 Connects, без бусту, портфоліо Linden Row + Mobile fix; proposal 2131840586748583937. Скіли: +Animation +HTML5, −PHP −SSL
