@@ -1907,3 +1907,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 22:34 Kyiv (QUICK :32): пропуск Kovra Automotive WordPress Motors 2131843769887853304 (US, hire 100%) — жорстка вимога: посилання на живий сайт на темі Motors, у нас нема; Austria вже 50+; інвайтів 0
 - 2026-12-12 22:40 Kyiv (ACTIVE :39): нічого нового (JavaScript: AI/MQL5/ERP); інвайтів 0
 - 2026-12-12 22:52 Kyiv (MAIN :47): нічого нового (Front-End/CSS: старі/ферми); інвайтів 0; 76 активних заявок, переглядів 0 (Austria: клієнт уже запросив 1 на інтерв'ю — не нас)
+- 2026-12-12 22:55 Kyiv (ACTIVE :54): нічого нового (Webflow: Wix/elite creative/відео); інвайтів 0
