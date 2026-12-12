@@ -1908,3 +1908,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 22:40 Kyiv (ACTIVE :39): нічого нового (JavaScript: AI/MQL5/ERP); інвайтів 0
 - 2026-12-12 22:52 Kyiv (MAIN :47): нічого нового (Front-End/CSS: старі/ферми); інвайтів 0; 76 активних заявок, переглядів 0 (Austria: клієнт уже запросив 1 на інтерв'ю — не нас)
 - 2026-12-12 22:55 Kyiv (ACTIVE :54): нічого нового (Webflow: Wix/elite creative/відео); інвайтів 0
+- 2026-12-12 23:04 Kyiv (QUICK :02): ALERTED 2131856554195401306 WordPress Psychotherapy $1500 fixed (CA 5.0, hire 100%, <5 заявок, preferred JSS 80); інвайтів 0
