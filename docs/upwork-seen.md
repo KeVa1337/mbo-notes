@@ -1916,3 +1916,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 23:34 Kyiv (QUICK :32): пропуск WordPress UX/Performance Audit $500 2131863262735338232 — hire rate 43% (<50%), клієнт постить усе підряд (DevOps/AI/Meta Ads); інвайтів 0
 - 2026-12-12 23:40 Kyiv (ACTIVE :39): нічого (Shopify improvement $300 LV — 1 рядок опису, вже 20 заявок, при 29 Connects не варто; 3D configurator $20; VA); інвайтів 0
 - 2026-12-12 23:53 Kyiv (MAIN :47): нічого нового (Squarespace/Elementor: вже бачені); інвайтів 0; 77 активних заявок, переглядів 0
+- 2026-12-12 23:55 Kyiv (ACTIVE :54): нічого нового; інвайтів 0
