@@ -1848,3 +1848,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 15:33 Kyiv (QUICK :32): нічого (Landing Page: GHL, Wix, Kickstarter — skip); інвайтів 0
 - 2026-12-12 15:53 Kyiv (MAIN :47): нічого (Elementor: French Google Ads assistant — не фронтенд; CSS — бачене); інвайтів 0; заявок 74, переглядів 0
 - 2026-12-12 16:03 Kyiv (QUICK :02): нічого нового; інвайтів 0
+- 2026-12-12 16:10 Kyiv (ACTIVE :09): нічого нового; інвайтів 0
