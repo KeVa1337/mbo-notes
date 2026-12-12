@@ -1828,3 +1828,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 02:08 Kyiv: SUBMITTED 2131538719627110468 Contracting Company Website $300 fixed, 14 Connects (баланс ~67), без бусту (топ-4 бусти 30/6/4/4 → 5 вистачило б), портфоліо Strand + Linden Row, proposal 2131540526652448769. Скіли: +Graphic Design, −Manage Ecommerce Site
 - 2026-12-12 02:10 Kyiv: BOOST 5 Connects на 2131540526652448769 (contracting $300) за «так давай» Богдана; топ-бусти були 30/7/6/4; boosted=true, connectsBid=5
 - 2026-12-12 02:10 Kyiv (ACTIVE :09): нічого нового (Website Customization: ферми $5–20, Wix — skip); contracting вже 20–50 заявок за 13 хв; інвайтів 0
+- 2026-12-12 02:18 Kyiv (EXTRA :17): нічого нового (JS: full-stack, Next SEO, AI CRM — skip); інвайтів 0
