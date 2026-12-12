@@ -1831,3 +1831,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 02:18 Kyiv (EXTRA :17): нічого нового (JS: full-stack, Next SEO, AI CRM — skip); інвайтів 0
 - 2026-12-12 02:25 Kyiv (ACTIVE :24): нічого нового (Web Design: Taxpayer WP — вже найнято 1; маркетинг-ліди — skip); contracting 47 заявок за 28 хв; інвайтів 0
 - 2026-12-12 02:33 Kyiv (QUICK :32): нічого нового (Elementor: все вже бачене); інвайтів 0
+- 2026-12-12 02:40 Kyiv (ACTIVE :39): нічого нового (Landing Page: все вже бачене); інвайтів 0
