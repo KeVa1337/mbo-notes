@@ -1890,3 +1890,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 20:52 Kyiv (MAIN :47): нічого вартого (Woo→Shopify $3–5/год, Shopify data entry/VA, GHL-воронки, Wix LED); інвайтів 0; 75 активних заявок, переглядів 0
 - 2026-12-12 20:55 Kyiv (ACTIVE :54): нічого нового (Squarespace: ферми NGA $10, Wix LED, відео); інвайтів 0
 - 2026-12-12 21:03 Kyiv (QUICK :02): нічого нового (Front-End: старі/CRM/IoT/рейтинг 1–2.7); інвайтів 0
+- 2026-12-12 21:10 Kyiv (ACTIVE :09): нічого (Beauty Studio landing $30 — оплата НЕ верифікована, дизайн; Website Customization: старі/Wix/ферми); інвайтів 0
