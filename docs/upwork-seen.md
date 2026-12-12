@@ -1894,3 +1894,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 21:18 Kyiv (EXTRA :17): нічого (копія Hanksome.cz $100 — WooCommerce-магазин з кошиком/чекаутом за $100, пропуск; Elementor: маркетинг/Wix/відео/іконки); інвайтів 0
 - 2026-12-12 21:26 Kyiv (ACTIVE :24): ALERTED 2131829315725649739 JS animation fix $50 (US 4.98, hire 62%, 8 заявок); інвайтів 0
 - 2026-12-12 21:33 Kyiv (QUICK :32): нічого нового (CSS: ферми $5–15, вже найнято); інвайтів 0; JS animation fix чекає «так»
+- 2026-12-12 21:40 Kyiv (ACTIVE :39): нічого нового (HTML: ферми/вже бачені); інвайтів 0
