@@ -1924,3 +1924,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 00:25 Kyiv (ACTIVE :24): нічого (SaaS landing $10 NGA — ферма; Lodgify вже 5–10 заявок, ми подали); інвайтів 0
 - 2026-12-13 00:33 Kyiv (QUICK :32): нічого нового; інвайтів 0
 - 2026-12-13 00:41 Kyiv (ACTIVE :39): ALERTED 2131835923029724755 Squarespace New Business $8–24/год (US новий verified, <5 заявок); SaaS landing $10 — ферма; інвайтів 0
+- 2026-12-13 00:42 Kyiv: SUBMITTED (Bohdan «подавай») Squarespace New Business 2131835923029724755, $25/год, 11 Connects (баланс ~5), без бусту, портфоліо Strand + Linden Row; proposal 2131881887706284033. Скіли: +Wix −API. Connects майже вичерпані.
