@@ -1849,3 +1849,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 15:53 Kyiv (MAIN :47): нічого (Elementor: French Google Ads assistant — не фронтенд; CSS — бачене); інвайтів 0; заявок 74, переглядів 0
 - 2026-12-12 16:03 Kyiv (QUICK :02): нічого нового; інвайтів 0
 - 2026-12-12 16:10 Kyiv (ACTIVE :09): нічого нового; інвайтів 0
+- 2026-12-12 16:18 Kyiv (EXTRA :17): кандидат-слабкий 2131752968361052920 WP Developer (AUT, новий клієнт 0 найм, verified), hourly $11–22, full-time 30+ год, <5 заявок, 9 Connects, сер. ставка $14 — нижче нашого мінімуму $25, шаблонний текст; показано Богдану без push; Squarespace — бачене; інвайтів 0
