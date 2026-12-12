@@ -1824,3 +1824,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 01:40 Kyiv (ACTIVE :39): нічого нового (WordPress: Meta Ads, handbook, Filezilla-навчання по відео — skip; WP SaaS $75 вже відхилено); інвайтів 0
 - 2026-12-12 01:53 Kyiv (MAIN :47): нічого нового (FE: REISimpli CRM 1.0, Framer 40 заявок; Squarespace: Google Ads, ресторан NGA 27, ферма $10); інвайтів 0; заявки 73, переглядів 0 (Shopify/калістеніка не переглянуті)
 - 2026-12-12 01:55 Kyiv (ACTIVE :54): нічого нового (Webflow: старі/найнято/SEO — skip); інвайтів 0
+- 2026-12-12 02:05 Kyiv (QUICK :02): ALERTED 2131538719627110468 Contracting Company Website $300 fixed KSA 4.95 hire 50% <5 заявок 14 Connects — кавер показано, чекаю «так»; решта skip (Avada, Wix Studio, WP $10 ферма); інвайтів 0
