@@ -1845,3 +1845,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 14:18 Kyiv (EXTRA :17): нічого (HTML: Shopify theme $10 — ферма 101 вакансія, вже найнято; решта бачене); інвайтів 0
 - 2026-12-12 14:53 Kyiv (MAIN :47): нічого нового (FE/Webflow — все бачене); інвайтів 0; заявок 74, переглядів 0
 - 2026-12-12 15:18 Kyiv (QUICK :02 + EXTRA :17, разом після рестарту): нічого (Shopify dog brand UK $100 — рейтинг клієнта 3.43, 15 заявок за 18 хв → skip; Meta Pixel, GHL, ферми — skip); інвайтів 0
+- 2026-12-12 15:33 Kyiv (QUICK :32): нічого (Landing Page: GHL, Wix, Kickstarter — skip); інвайтів 0
