@@ -1871,3 +1871,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 18:33 Kyiv (QUICK :32): нічого нового; інвайтів 0
 - 2026-12-12 18:40 Kyiv (ACTIVE :39): нічого нового; інвайтів 0
 - 2026-12-12 18:55 Kyiv (MAIN :47): ALERTED 2131792350393568851 PHP/Front-End UI/UX across sites, hourly $35–65, US 4.99 hire 70% $8.5k, 19 заявок, 14 Connects, 4 screening; skip WP contact page $10 (ферма 155 наймів/$2.2k); інвайтів 0; заявок 74, переглядів 0
+- 2026-12-12 18:58 Kyiv: SUBMITTED 2131792350393568851 PHP/Front-End UI/UX across sites $35/hr, 14 Connects (баланс ~61), без бусту (топ-4 70/41/40/35), портфоліо other fixes + WordPress, 4 screening-відповіді, proposal 2131794523910930433. Скіли: +PHP, Bootstrap; −Wix, DNS
