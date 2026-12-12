@@ -1920,3 +1920,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 00:03 Kyiv (QUICK :02): нічого нового; інвайтів 0
 - 2026-12-13 00:10 Kyiv (ACTIVE :09): нічого нового; інвайтів 0
 - 2026-12-13 00:19 Kyiv (EXTRA :17): ALERTED 2131873878238521163 Squarespace 7.1 + Lodgify $400 (AU 5.0, hire 75%, 3 заявки; ризик: просять досвід Lodgify); інвайтів 0
+- 2026-12-13 00:20 Kyiv: SUBMITTED (Bohdan «подавай») Squarespace+Lodgify 2131873878238521163, $400 fixed, 13 Connects (баланс ~16), без бусту, портфоліо other fixes + Linden Row, 1 screening; proposal 2131876536626245633. Скіли: +HTML5 +API +Landing Page +Website, −Graphic Design −Web Design Plugin −Web Development Plugin −PHP
