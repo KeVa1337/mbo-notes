@@ -1883,3 +1883,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 19:55 Kyiv (ACTIVE :54): нічого (JS: AI training SWE, BigCommerce — skip; most_recent пропущено); інвайтів 0
 - 2026-12-12 20:03 Kyiv (QUICK :02): нічого (2× Figma designer architecture FRA — design only → skip); інвайтів 0
 - 2026-12-12 20:10 Kyiv (ACTIVE :09): нічого нового; інвайтів 0
+- 2026-12-12 20:18 Kyiv (EXTRA :17): нічого нового; інвайтів 0
