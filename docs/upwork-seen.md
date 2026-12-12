@@ -1903,3 +1903,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 22:05 Kyiv: BOOST 3 (Bohdan «так давай буст 3») на 2131842445562408961 Modern Responsive Website; Upwork підтвердив boosted=true, connectsBid=3 (інший бустер — 20)
 - 2026-12-12 22:10 Kyiv (ACTIVE :09): нічого нового (Austria вже 15–20 заявок, ми з бустом; Reiki NOT_VERIFIED); інвайтів 0
 - 2026-12-12 22:18 Kyiv (EXTRA :17): нічого нового (Squarespace: ферми/Wix; Reiki NOT_VERIFIED); інвайтів 0
+- 2026-12-12 22:25 Kyiv (ACTIVE :24): нічого (Home Furniture site Uganda — NOT_VERIFIED; Website Customization: старі/ферми/Wix); інвайтів 0
