@@ -1885,3 +1885,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 20:10 Kyiv (ACTIVE :09): нічого нового; інвайтів 0
 - 2026-12-12 20:18 Kyiv (EXTRA :17): нічого нового; інвайтів 0
 - 2026-12-12 20:25 Kyiv (ACTIVE :24): нічого нового; інвайтів 0
+- 2026-12-12 20:33 Kyiv (QUICK :32): нічого нового; інвайтів 0
