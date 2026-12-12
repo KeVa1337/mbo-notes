@@ -1839,3 +1839,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 11:18 Kyiv (EXTRA :17): нічого нового (Responsive: Wix/ферми/старе); інвайтів 0
 - 2026-12-12 11:53 Kyiv (MAIN :47): нічого нового (CSS: Shopify simplification $15 — ферма; Webflow: elite creative director, Wix — skip); інвайтів 0; заявок 74, переглядів 0
 - 2026-12-12 12:18 Kyiv (EXTRA :17): нічого нового (Elementor: старе/дизайн іконок/Base44 — skip); інвайтів 0
+- 2026-12-12 12:53 Kyiv (MAIN :47): нічого (WP fix VasaTak.se SWE — hire rate 25% → skip; Wix Christmas $50, GHL, Kickstarter, MailerLite-ферма — skip); інвайтів 0; заявок 74, переглядів 0
