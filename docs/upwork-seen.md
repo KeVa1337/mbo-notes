@@ -1863,3 +1863,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 17:40 Kyiv (ACTIVE :39): нічого (Shopify: TikTok Shop/Printify, Collabs affiliate, dropshipping ops — не фронтенд); інвайтів 0
 - 2026-12-12 17:53 Kyiv (MAIN :47): нічого (WP: перекладач, Google Ads — не веб; HTML — бачене); інвайтів 0; заявок 73, переглядів 0
 - 2026-12-12 17:55 Kyiv (ACTIVE :54): нічого нового (most_recent пропущено — головний 2 хв тому); інвайтів 0
+- 2026-12-12 18:10 Kyiv (QUICK :02 + ACTIVE :09, разом після рестарту): нічого (Need website built US beauty studio $100 — hire rate 25%, величезний обсяг (квитки, бронювання, магазин) за $100 → skip); інвайтів 0
