@@ -1866,3 +1866,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 18:10 Kyiv (QUICK :02 + ACTIVE :09, разом після рестарту): нічого (Need website built US beauty studio $100 — hire rate 25%, величезний обсяг (квитки, бронювання, магазин) за $100 → skip); інвайтів 0
 - 2026-12-12 18:18 Kyiv (EXTRA :17): нічого нового; інвайтів 0
 - 2026-12-12 18:22 Kyiv (запит Богдана): ALERTED 2131779373597663353 WP→Squarespace migration Indy Massage $1200 fixed, US новий verified, 20–50 заявок, 10 Connects; заявок активних 73, переглядів 0
+- 2026-12-12 18:26 Kyiv: SUBMITTED 2131779373597663353 Indy Massage WP→Squarespace $1200 fixed, 10 Connects (баланс ~75), без бусту (топ-4 бусти 70/34/31/30), портфоліо WordPress + Linden Row, proposal 2131786589419237377. Скіли: +Wix, DNS, SSL; −Shopify, Graphic Design, Ecommerce Website Development (301 Redirects в Upwork не знайдено)
