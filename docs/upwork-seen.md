@@ -1899,3 +1899,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 21:55 Kyiv (ACTIVE :54): нічого (Reiki досі NOT_VERIFIED; Landing Page: маркетинг/GHL); інвайтів 0
 - 2026-12-12 21:58 Kyiv: SUBMITTED (Bohdan «Так») JS animation fix 2131829315725649739, $50 fixed, 11 Connects, без бусту, портфоліо Linden Row + Mobile fix; proposal 2131840586748583937. Скіли: +Animation +HTML5, −PHP −SSL
 - 2026-12-12 22:04 Kyiv (QUICK :02): ALERTED 2131841239531331705 Modern Responsive Website $18–40/год (AT, новий verified, <5 заявок); інвайтів 0
+- 2026-12-12 22:06 Kyiv: SUBMITTED (Bohdan «Відправляй») Modern Responsive Website 2131841239531331705, $30/год, 13 Connects, без бусту (мін. буст 3 = 1-е місце, ще ніхто не бустив), портфоліо Strand + Linden Row; proposal 2131842445562408961. Скіли: +Graphic Design +Web Design Plugin +Web Development Plugin +Graphic Design Software, −WordPress Website −Animation −HTML5 −Bootstrap
