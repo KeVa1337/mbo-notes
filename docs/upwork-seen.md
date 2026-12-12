@@ -1919,3 +1919,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 23:55 Kyiv (ACTIVE :54): нічого нового; інвайтів 0
 - 2026-12-13 00:03 Kyiv (QUICK :02): нічого нового; інвайтів 0
 - 2026-12-13 00:10 Kyiv (ACTIVE :09): нічого нового; інвайтів 0
+- 2026-12-13 00:19 Kyiv (EXTRA :17): ALERTED 2131873878238521163 Squarespace 7.1 + Lodgify $400 (AU 5.0, hire 75%, 3 заявки; ризик: просять досвід Lodgify); інвайтів 0
