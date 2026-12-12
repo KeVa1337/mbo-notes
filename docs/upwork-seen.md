@@ -1912,3 +1912,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 23:06 Kyiv: SUBMITTED (Bohdan «подавай») WordPress Psychotherapy 2131856554195401306, $1500 fixed, 18 Connects (баланс ~29), без бусту (недоступний: немає JSS 80), портфоліо WordPress + Linden Row, 2 screening; proposal 2131857651451318273. Скіли: +PHP −Graphic Design Software
 - 2026-12-12 23:10 Kyiv (ACTIVE :09): нічого нового (Psychotherapy вже 15–20 заявок, ми подали; HTML: ферми); інвайтів 0
 - 2026-12-12 23:18 Kyiv (EXTRA :17): нічого нового (Psychotherapy вже 50+; WordPress: вже бачені); інвайтів 0
+- 2026-12-12 23:25 Kyiv (ACTIVE :24): нічого нового; інвайтів 0
