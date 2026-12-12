@@ -1914,3 +1914,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 23:18 Kyiv (EXTRA :17): нічого нового (Psychotherapy вже 50+; WordPress: вже бачені); інвайтів 0
 - 2026-12-12 23:25 Kyiv (ACTIVE :24): нічого нового; інвайтів 0
 - 2026-12-12 23:34 Kyiv (QUICK :32): пропуск WordPress UX/Performance Audit $500 2131863262735338232 — hire rate 43% (<50%), клієнт постить усе підряд (DevOps/AI/Meta Ads); інвайтів 0
+- 2026-12-12 23:40 Kyiv (ACTIVE :39): нічого (Shopify improvement $300 LV — 1 рядок опису, вже 20 заявок, при 29 Connects не варто; 3D configurator $20; VA); інвайтів 0
