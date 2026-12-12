@@ -1902,3 +1902,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 22:06 Kyiv: SUBMITTED (Bohdan «Відправляй») Modern Responsive Website 2131841239531331705, $30/год, 13 Connects, без бусту (мін. буст 3 = 1-е місце, ще ніхто не бустив), портфоліо Strand + Linden Row; proposal 2131842445562408961. Скіли: +Graphic Design +Web Design Plugin +Web Development Plugin +Graphic Design Software, −WordPress Website −Animation −HTML5 −Bootstrap
 - 2026-12-12 22:05 Kyiv: BOOST 3 (Bohdan «так давай буст 3») на 2131842445562408961 Modern Responsive Website; Upwork підтвердив boosted=true, connectsBid=3 (інший бустер — 20)
 - 2026-12-12 22:10 Kyiv (ACTIVE :09): нічого нового (Austria вже 15–20 заявок, ми з бустом; Reiki NOT_VERIFIED); інвайтів 0
+- 2026-12-12 22:18 Kyiv (EXTRA :17): нічого нового (Squarespace: ферми/Wix; Reiki NOT_VERIFIED); інвайтів 0
