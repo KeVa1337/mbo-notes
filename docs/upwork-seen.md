@@ -1904,3 +1904,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 22:10 Kyiv (ACTIVE :09): нічого нового (Austria вже 15–20 заявок, ми з бустом; Reiki NOT_VERIFIED); інвайтів 0
 - 2026-12-12 22:18 Kyiv (EXTRA :17): нічого нового (Squarespace: ферми/Wix; Reiki NOT_VERIFIED); інвайтів 0
 - 2026-12-12 22:25 Kyiv (ACTIVE :24): нічого (Home Furniture site Uganda — NOT_VERIFIED; Website Customization: старі/ферми/Wix); інвайтів 0
+- 2026-12-12 22:34 Kyiv (QUICK :32): пропуск Kovra Automotive WordPress Motors 2131843769887853304 (US, hire 100%) — жорстка вимога: посилання на живий сайт на темі Motors, у нас нема; Austria вже 50+; інвайтів 0
