@@ -1887,3 +1887,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-12 20:25 Kyiv (ACTIVE :24): нічого нового; інвайтів 0
 - 2026-12-12 20:33 Kyiv (QUICK :32): нічого нового; інвайтів 0
 - 2026-12-12 20:40 Kyiv (ACTIVE :39): нічого нового (Figma design-only, Elementor $90 вже відсіяні; WordPress-скіл: перекладач/Google Ads); інвайтів 0
+- 2026-12-12 20:52 Kyiv (MAIN :47): нічого вартого (Woo→Shopify $3–5/год, Shopify data entry/VA, GHL-воронки, Wix LED); інвайтів 0; 75 активних заявок, переглядів 0
