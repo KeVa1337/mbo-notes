@@ -1978,3 +1978,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 18:10 Kyiv (ACTIVE :09): most_recent без нових; Website Customization — старі/ферми/Wix, нічого; David мовчить; інвайтів 0
 - 2026-12-13 18:18 Kyiv (EXTRA :17): alerted 2132114530766654200 T3MQL website review $75 (14 заявок, клієнт 5.0, hire 60%, 14 Connects; баланс Connects 26). Інше: WordPress PHP/плагіни/SEO/ферми, Shopify — не веб/дропшип; David мовчить; інвайтів 0
 - 2026-12-13 18:25 Kyiv: applied 2132114530766654200 (T3MQL website review, $75 fixed, 14 Connects, no boost) → proposal 2132148454009921537. Записку Богдан пише сам (клієнт не приймає AI)
+- 2026-12-13 18:25 Kyiv (ACTIVE :24): HTML — Wix/плагіни/ферми/вже найняли, нічого; David мовчить; інвайтів 0
