@@ -1993,3 +1993,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 19:55 Kyiv (ACTIVE :54): CSS — лише бачені; David мовчить; інвайтів 0
 - 2026-12-13 20:03 Kyiv (QUICK :02): Squarespace — лише бачені; most_recent без нових; David мовчить; інвайтів 0
 - 2026-12-13 20:10 Kyiv (ACTIVE :09): Shopify — лише бачені/не веб; David мовчить; інвайтів 0
+- 2026-12-13 20:18 Kyiv (EXTRA :17): alerted 2132176482567961178 WP Redesign & Elementor $60 Canada (12 заявок, 5.0, hire 88%, 14 Connects, баланс 12 — can_apply=false). Інше: CSM UK clinics (не веб), бачені; David мовчить; інвайтів 0
