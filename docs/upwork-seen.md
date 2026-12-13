@@ -1966,3 +1966,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 16:40 Kyiv (ACTIVE :39): David ще не відповів; нічого нового; інвайтів 0
 - 2026-12-13 16:53 Kyiv (MAIN :47): David ще не відповів (JS animation перейшла зі «Submitted» в інтерв'ю); нічого нового; інвайтів 0; 77 заявок
 - 2026-12-13 16:55 Kyiv (ACTIVE :54): David ще не відповів; інвайтів 0
+- 2026-12-13 17:03 Kyiv (QUICK :02): David ще не відповів; нічого нового; інвайтів 0
