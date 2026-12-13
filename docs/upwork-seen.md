@@ -1989,3 +1989,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 19:25 Kyiv (ACTIVE :24): JavaScript — PHP/CodeIgniter фулстек, решта бачені; нічого; David мовчить; інвайтів 0
 - 2026-12-13 19:33 Kyiv (QUICK :32): Landing Page — лише бачені; нічого; David мовчить; інвайтів 0
 - 2026-12-13 19:40 Kyiv (ACTIVE :39): Website Customization — лише бачені; most_recent без нових; David мовчить; інвайтів 0
+- 2026-12-13 19:53 Kyiv (MAIN :47): HTML/WordPress — Charity WP Nigeria $10 (ферма-подібний, $20 витрачено) skip, решта бачені; заявок 78, переглядів 0; David мовчить; інвайтів 0
