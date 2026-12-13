@@ -1984,3 +1984,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 18:53 Kyiv (MAIN :47): most_recent без нових; Squarespace/Front-End — старі, ферми, Wix, сеньйор/німецька; нічого; заявок 78, переглядів 0; David мовчить; інвайтів 0
 - 2026-12-13 18:55 Kyiv (ACTIVE :54): Webflow — старі/Wix/SEO/дизайн, нічого; David мовчить; інвайтів 0
 - 2026-12-13 19:03 Kyiv (QUICK :02): Elementor — старі/маркетинг/не веб, нічого; most_recent без нових; David мовчить; інвайтів 0
+- 2026-12-13 19:10 Kyiv (ACTIVE :09): WordPress — Kajabi ферма (252 вак.), решта бачені; T3MQL вже 19 заявок; David мовчить; інвайтів 0
