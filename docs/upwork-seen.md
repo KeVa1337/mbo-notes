@@ -1981,3 +1981,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 18:25 Kyiv (ACTIVE :24): HTML — Wix/плагіни/ферми/вже найняли, нічого; David мовчить; інвайтів 0
 - 2026-12-13 18:33 Kyiv (QUICK :32): Landing Page — маркетинг/копірайт/ферми/Carrd, нічого; most_recent без нових; David мовчить; інвайтів 0
 - 2026-12-13 18:40 Kyiv (ACTIVE :39): CSS — Angular India-only, Wix, PHP, ферми; нічого; David мовчить; інвайтів 0
+- 2026-12-13 18:53 Kyiv (MAIN :47): most_recent без нових; Squarespace/Front-End — старі, ферми, Wix, сеньйор/німецька; нічого; заявок 78, переглядів 0; David мовчить; інвайтів 0
