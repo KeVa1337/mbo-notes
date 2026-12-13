@@ -1992,3 +1992,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 19:53 Kyiv (MAIN :47): HTML/WordPress — Charity WP Nigeria $10 (ферма-подібний, $20 витрачено) skip, решта бачені; заявок 78, переглядів 0; David мовчить; інвайтів 0
 - 2026-12-13 19:55 Kyiv (ACTIVE :54): CSS — лише бачені; David мовчить; інвайтів 0
 - 2026-12-13 20:03 Kyiv (QUICK :02): Squarespace — лише бачені; most_recent без нових; David мовчить; інвайтів 0
+- 2026-12-13 20:10 Kyiv (ACTIVE :09): Shopify — лише бачені/не веб; David мовчить; інвайтів 0
