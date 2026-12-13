@@ -1974,3 +1974,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 17:40 Kyiv (ACTIVE :39): David ще не відповів; нічого нового; інвайтів 0
 - 2026-12-13 17:53 Kyiv (MAIN :47): David ще не відповів; нових вакансій немає (Wix/дизайн/неверифіковані/Carrd 20–50); інвайтів 0; заявок 77, переглядів 0
 - 2026-12-13 17:55 Kyiv (ACTIVE :54): JavaScript — PHP/плагіни/фулстек/ферми, нічого; David мовчить; інвайтів 0
+- 2026-12-13 18:03 Kyiv (QUICK :02): Responsive Design — Framer edits (20 заявок, клієнт 4.18, 15 інвайтів) skip; Hostinger Builder Salt&Sage AU $150 (15 год, SEO, Connects не вистачає) skip; решта Wix/ферми; David мовчить; інвайтів 0
