@@ -1980,3 +1980,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 18:25 Kyiv: applied 2132114530766654200 (T3MQL website review, $75 fixed, 14 Connects, no boost) → proposal 2132148454009921537. Записку Богдан пише сам (клієнт не приймає AI)
 - 2026-12-13 18:25 Kyiv (ACTIVE :24): HTML — Wix/плагіни/ферми/вже найняли, нічого; David мовчить; інвайтів 0
 - 2026-12-13 18:33 Kyiv (QUICK :32): Landing Page — маркетинг/копірайт/ферми/Carrd, нічого; most_recent без нових; David мовчить; інвайтів 0
+- 2026-12-13 18:40 Kyiv (ACTIVE :39): CSS — Angular India-only, Wix, PHP, ферми; нічого; David мовчить; інвайтів 0
