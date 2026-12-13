@@ -1950,3 +1950,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 12:18 Kyiv (EXTRA :17): Carrd 1-page consulting $40 2132053627124747859 (US 5.0, hire 100%, 5–10 заявок) — подати не можна: 11 Connects, баланс 5; також просять посилання на Carrd-сайти; інвайтів 0
 - 2026-12-13 12:53 Kyiv (MAIN :47): нічого нового; інвайтів 0; 78 заявок, переглядів 0
 - 2026-12-13 13:18 Kyiv (EXTRA :17): нічого нового; інвайтів 0
+- 2026-12-13 13:53 Kyiv (MAIN :47): нічого (Website Designers Indonesia $15–30 — переважно дизайн/Photoshop, і Connects ~5 не вистачить); інвайтів 0; 78 заявок, переглядів 0
