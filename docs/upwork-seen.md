@@ -1988,3 +1988,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 19:18 Kyiv (EXTRA :17): Shopify/Responsive — лише бачені/не веб; David мовчить; інвайтів 0
 - 2026-12-13 19:25 Kyiv (ACTIVE :24): JavaScript — PHP/CodeIgniter фулстек, решта бачені; нічого; David мовчить; інвайтів 0
 - 2026-12-13 19:33 Kyiv (QUICK :32): Landing Page — лише бачені; нічого; David мовчить; інвайтів 0
+- 2026-12-13 19:40 Kyiv (ACTIVE :39): Website Customization — лише бачені; most_recent без нових; David мовчить; інвайтів 0
