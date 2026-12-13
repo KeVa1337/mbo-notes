@@ -1995,3 +1995,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 20:10 Kyiv (ACTIVE :09): Shopify — лише бачені/не веб; David мовчить; інвайтів 0
 - 2026-12-13 20:18 Kyiv (EXTRA :17): alerted 2132176482567961178 WP Redesign & Elementor $60 Canada (12 заявок, 5.0, hire 88%, 14 Connects, баланс 12 — can_apply=false). Інше: CSM UK clinics (не веб), бачені; David мовчить; інвайтів 0
 - 2026-12-13 20:22 Kyiv: Богдан — «на сьогодні досить». WP/Elementor $60 не подаємо (Connects 12 < 14). Відкрито: чекаємо David (JS-анімація) і T3MQL огляд ($75)
+- 2026-12-13 20:25 Kyiv (ACTIVE :24): Богдан закінчив на сьогодні — лише повідомлення/інвайти: David мовчить, інвайтів 0
