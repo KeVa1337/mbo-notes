@@ -1976,3 +1976,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 17:55 Kyiv (ACTIVE :54): JavaScript — PHP/плагіни/фулстек/ферми, нічого; David мовчить; інвайтів 0
 - 2026-12-13 18:03 Kyiv (QUICK :02): Responsive Design — Framer edits (20 заявок, клієнт 4.18, 15 інвайтів) skip; Hostinger Builder Salt&Sage AU $150 (15 год, SEO, Connects не вистачає) skip; решта Wix/ферми; David мовчить; інвайтів 0
 - 2026-12-13 18:10 Kyiv (ACTIVE :09): most_recent без нових; Website Customization — старі/ферми/Wix, нічого; David мовчить; інвайтів 0
+- 2026-12-13 18:18 Kyiv (EXTRA :17): alerted 2132114530766654200 T3MQL website review $75 (14 заявок, клієнт 5.0, hire 60%, 14 Connects; баланс Connects 26). Інше: WordPress PHP/плагіни/SEO/ферми, Shopify — не веб/дропшип; David мовчить; інвайтів 0
