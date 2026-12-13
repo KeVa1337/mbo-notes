@@ -1953,3 +1953,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-13 13:53 Kyiv (MAIN :47): нічого (Website Designers Indonesia $15–30 — переважно дизайн/Photoshop, і Connects ~5 не вистачить); інвайтів 0; 78 заявок, переглядів 0
 - 2026-12-13 14:18 Kyiv (EXTRA :17): ПОВІДОМЛЕННЯ від David Hayes (JS animation, 14:00 Kyiv): «never autoplay… only recently has it become invisible». Чернетка відповіді показана Богдану, чекає «відправ». Нових вакансій нема; інвайтів 0
 - 2026-12-13 14:18 Kyiv: SENT (Bohdan «відправляй», людським стилем) відповідь David Hayes: просимо посилання на сторінку з анімацією і на робочу другу; малий фікс або переписати, $50 у будь-якому разі
+- 2026-12-13 14:53 Kyiv (MAIN :47): David ще не відповів; нових вакансій нема; інвайтів 0
