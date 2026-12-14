@@ -2100,3 +2100,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 20:25 Kyiv (ACTIVE :24): Responsive — старі; нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 20:33 Kyiv (QUICK :32): HTML — Figma design (design-only), Shopify nav $15 (вже найнято 1); нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 20:40 Kyiv (ACTIVE :39): Website Customization — старі; нічого; David мовчить; інвайтів 0; Lebensraum чекає «так»
+- 2026-12-14 20:53 Kyiv (MAIN :47): нового фронтенду немає (iGaming SEO, Figma, Web3); інвайтів 0; 76 заявок, переглядів 0; Lebensraum чекає «так»
