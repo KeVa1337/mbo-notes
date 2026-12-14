@@ -2053,3 +2053,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 11:18 Kyiv (EXTRA :17): Responsive — Wix/ферми/старі; most_recent без нових (50+); нічого; David мовчить; інвайтів 0
 - 2026-12-14 11:53 Kyiv (MAIN :47): нових нема (most_recent ті самі 50+, HTML — Wix/ферми/старі); заявок 77, переглядів 0; David мовчить; інвайтів 0
 - 2026-12-14 12:18 Kyiv (EXTRA :17): Shopify — Klaviyo/лістинг/маркетинг/AI; flavor label fix $5 (ферма 150 вак.) skip; most_recent без нових; David мовчить; інвайтів 0
+- 2026-12-14 12:53 Kyiv (MAIN :47): alerted 2132421610573358923 Interactive HTML touchscreen SMSRC $250 (20–50, 4.84, hire 100%, 14 Connects, баланс 12). Заявок 77, переглядів 0; David мовчить; інвайтів 0
