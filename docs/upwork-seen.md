@@ -2104,3 +2104,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 20:55 Kyiv (ACTIVE :54): WordPress — GA4/Ads tracking (аналітика, не фронтенд), Local SEO; нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 21:03 Kyiv (QUICK :02): Shopify — Meta Pixel/CAPI (трекінг), order support (Egypt only); нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 21:10 Kyiv (ACTIVE :09): CSS — PHL спам; нічого; David мовчить; інвайтів 0; Lebensraum чекає «так»
+- 2026-12-14 21:18 Kyiv (EXTRA :17): 2132554700849421739 Senior Web Dev agency site (EGY, expert, вимагає 2 приклади агентських сайтів) пропуск; нічого; інвайтів 0; Lebensraum чекає «так»
