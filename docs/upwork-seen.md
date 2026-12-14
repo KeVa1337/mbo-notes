@@ -2050,3 +2050,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 02:55 Kyiv (ACTIVE :54): режим після «досить» — David мовчить, інвайтів 0
 - 2026-12-14 10:18 Kyiv (EXTRA :17): ранок — свіжих нема (нічні вакансії 5–8 год, 20–50+/50+, Wix, неверифіковані); David мовчить; інвайтів 0
 - 2026-12-14 10:53 Kyiv (MAIN :47): Front-End/Squarespace — старі/ферми (Squarespace mobile $30 — ферма 361 вак.), нічого; заявок 77, переглядів 0; David мовчить; інвайтів 0
+- 2026-12-14 11:18 Kyiv (EXTRA :17): Responsive — Wix/ферми/старі; most_recent без нових (50+); нічого; David мовчить; інвайтів 0
