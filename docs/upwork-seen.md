@@ -2072,3 +2072,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 16:56 Kyiv (ACTIVE :54): CSS — нового нічого; Lebensraum (2132486693524939453) вже 1 заявка + 1 інвайт, чекаю «так»; інвайтів 0
 - 2026-12-14 17:03 Kyiv (QUICK :02): WP/Squarespace міграція $170 (Nigeria, 54 найми/$461 — ферма) пропуск; Elementor — старі/маркетинг; Lebensraum вже 5 заявок, чекаю «так»; інвайтів 0
 - 2026-12-14 17:10 Kyiv (ACTIVE :09): Landing Page — автоматизації/AI/Jr. LP (Wix+dealer CMS, $8–16/год, full-time) пропуск; Lebensraum 7 заявок, чекаю «так»; David мовчить; інвайтів 0
+- 2026-12-14 17:18 Kyiv (EXTRA :17): HTML Website Page Updates 2132491494591611654 ($50, Singapore, 2 найми/$45, 15–20 заявок за 13 хв) — слабше за Lebensraum, не алертив; Squarespace — старі/ферми; інвайтів 0
