@@ -2082,3 +2082,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 18:10 Kyiv (ACTIVE :09): JavaScript — Shopify $15 generic, Solidity, revenue-share; нічого; David мовчить; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 18:18 Kyiv (EXTRA :17): most_recent і Front-End — нового нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 18:25 Kyiv (ACTIVE :24): Landing Page — in-house CRO manager (NL, довгостр., A/B) пропуск, решта бачені; нічого; інвайтів 0; Lebensraum чекає «так»
+- 2026-12-14 18:33 Kyiv (QUICK :32): most_recent і Squarespace — нового нічого; інвайтів 0; Lebensraum чекає «так»
