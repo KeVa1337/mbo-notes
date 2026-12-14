@@ -2124,3 +2124,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 23:25 Kyiv (ACTIVE :24): CSS — нового нічого; інвайтів 0; чекаю вибір WP Page (8) чи Lebensraum (11)
 - 2026-12-14 23:33 Kyiv (QUICK :32): нового нічого; інвайтів 0; чекаю вибір WP Page / Lebensraum
 - 2026-12-14 23:40 Kyiv: applied 2132580920608811126 (WP Page and Blog Linking, $10 fixed, boost 1, 9 Connects) → proposal 2132591364188741633; Lebensraum 2132486693524939453 закрита клієнтом; Connects залишилось 3
+- 2026-12-14 23:41 Kyiv (ACTIVE :39): Connects 3 — пошук вакансій пропущено (подати нікуди); інвайтів 0; David мовчить
