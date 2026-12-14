@@ -2078,3 +2078,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 17:40 Kyiv (ACTIVE :39): Responsive Design — лише старі/Wix; нічого; David мовчить; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 17:53 Kyiv (MAIN :47): Squarespace fixes (оплата не верифікована, 20–50) пропуск; WordPress/CSS — маркетинг/Junior React+Node+Python/vague Web Developer; нічого; інвайтів 0; заявок 76, переглядів 0; Lebensraum чекає «так»
 - 2026-12-14 17:55 Kyiv (ACTIVE :54): Webflow — лише старі; нічого; інвайтів 0; Lebensraum чекає «так»
+- 2026-12-14 18:03 Kyiv (QUICK :02): most_recent — нічого нового; HTML — PHL «Web Developer» ×3 (шаблон/спам), Shopify $15 generic; нічого; інвайтів 0; Lebensraum чекає «так»
