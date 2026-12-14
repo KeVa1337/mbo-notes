@@ -2095,3 +2095,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 19:53 Kyiv (MAIN :47): WP small changes (PAK, $5, опис порожній, 16 заявок) пропуск; Front-End — Senior UI/UX дизайнер 23 заявки; нічого; інвайтів 0; 76 заявок, переглядів 0; Lebensraum чекає «так»
 - 2026-12-14 19:55 Kyiv (ACTIVE :54): Webflow — старі; нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 20:03 Kyiv (QUICK :02): CSS — UI redesign $1000 (design-only, expert) пропуск, PHL Web Developer спам; нічого; інвайтів 0; Lebensraum чекає «так»
+- 2026-12-14 20:10 Kyiv (ACTIVE :09): Squarespace — Cassar marketing+branding+SEO $1500 expert (не чистий фронтенд) пропуск; нічого; David мовчить; інвайтів 0; Lebensraum чекає «так»
