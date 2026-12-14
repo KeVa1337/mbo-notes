@@ -2111,3 +2111,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 21:53 Kyiv (MAIN :47): WP/ACF block fix $50 (PHP/ACF, 20–50) пропуск; 1-page landing Thunder (оплата не верифікована) пропуск; BGD WP dev (не верифік., PHP); нічого; інвайтів 0; 76 заявок, переглядів 0; Lebensraum чекає «так»
 - 2026-12-14 21:55 Kyiv (ACTIVE :54): нового нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 22:03 Kyiv (QUICK :02): нового нічого; інвайтів 0; Lebensraum чекає «так»
+- 2026-12-14 22:10 Kyiv (ACTIVE :09): JavaScript — UI/UX AI, Node.js Swiss (нім. мова), legacy PHP; нічого; David мовчить; інвайтів 0; Lebensraum чекає «так»
