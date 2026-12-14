@@ -2114,3 +2114,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 22:10 Kyiv (ACTIVE :09): JavaScript — UI/UX AI, Node.js Swiss (нім. мова), legacy PHP; нічого; David мовчить; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 22:18 Kyiv (EXTRA :17): alerted 2132568307727152202 (Squarespace refinements, USA 4.53, hire 100%, 5–10 заявок, 14 Connects — балансу 12 не вистачає); інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 22:25 Kyiv (ACTIVE :24): WordPress — нового нічого; інвайтів 0; чекаю «так» по Lebensraum / рішення по Connects для Squarespace
+- 2026-12-14 22:33 Kyiv (QUICK :32): WP Elementor+Mailchimp $300 (оплата не верифік.) пропуск; Shopify Hydrogen+Claude (AI/headless) пропуск; Squarespace (Lizzy) вже 20–50; інвайтів 0; чекаю рішення
