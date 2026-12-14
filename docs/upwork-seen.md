@@ -2112,3 +2112,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 21:55 Kyiv (ACTIVE :54): нового нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 22:03 Kyiv (QUICK :02): нового нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 22:10 Kyiv (ACTIVE :09): JavaScript — UI/UX AI, Node.js Swiss (нім. мова), legacy PHP; нічого; David мовчить; інвайтів 0; Lebensraum чекає «так»
+- 2026-12-14 22:18 Kyiv (EXTRA :17): alerted 2132568307727152202 (Squarespace refinements, USA 4.53, hire 100%, 5–10 заявок, 14 Connects — балансу 12 не вистачає); інвайтів 0; Lebensraum чекає «так»
