@@ -2119,3 +2119,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 22:53 Kyiv (MAIN :47): нового фронтенду немає (UX/UI AI-designer expert); інвайтів 0; 76 заявок, переглядів 0; чекаю рішення по Lebensraum/Connects
 - 2026-12-14 22:55 Kyiv (ACTIVE :54): Webflow — старі; нічого; інвайтів 0
 - 2026-12-14 23:03 Kyiv (QUICK :02): нового нічого; інвайтів 0
+- 2026-12-14 23:10 Kyiv (ACTIVE :09): нового нічого; David мовчить; інвайтів 0
