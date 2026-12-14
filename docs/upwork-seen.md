@@ -2107,3 +2107,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 21:18 Kyiv (EXTRA :17): 2132554700849421739 Senior Web Dev agency site (EGY, expert, вимагає 2 приклади агентських сайтів) пропуск; нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 21:25 Kyiv (ACTIVE :24): Landing Page — Etsy/SEO/Figma; нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 21:33 Kyiv (QUICK :32): нового нічого; інвайтів 0; Lebensraum чекає «так»
+- 2026-12-14 21:40 Kyiv (ACTIVE :39): HTML — нового нічого; David мовчить; інвайтів 0; Lebensraum чекає «так»
