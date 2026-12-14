@@ -2091,3 +2091,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 19:18 Kyiv (EXTRA :17): нового нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 19:25 Kyiv (ACTIVE :24): JavaScript — Web3/AI/ERP; нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 19:33 Kyiv (QUICK :32): нового нічого; інвайтів 0; Lebensraum чекає «так»
+- 2026-12-14 19:40 Kyiv (ACTIVE :39): Shopify — sales/TikTok/CPA, не веб; нічого; David мовчить; інвайтів 0; Lebensraum чекає «так»
