@@ -2121,3 +2121,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 23:03 Kyiv (QUICK :02): нового нічого; інвайтів 0
 - 2026-12-14 23:10 Kyiv (ACTIVE :09): нового нічого; David мовчить; інвайтів 0
 - 2026-12-14 23:18 Kyiv (EXTRA :17): alerted 2132580920608811126 (WP Page and Blog Linking, $10 fixed, USA 4.96, hire 100%, 14 заявок, 8 Connects) — кавер показано; інвайтів 0
+- 2026-12-14 23:25 Kyiv (ACTIVE :24): CSS — нового нічого; інвайтів 0; чекаю вибір WP Page (8) чи Lebensraum (11)
