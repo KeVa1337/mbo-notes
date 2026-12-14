@@ -2117,3 +2117,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 22:33 Kyiv (QUICK :32): WP Elementor+Mailchimp $300 (оплата не верифік.) пропуск; Shopify Hydrogen+Claude (AI/headless) пропуск; Squarespace (Lizzy) вже 20–50; інвайтів 0; чекаю рішення
 - 2026-12-14 22:40 Kyiv (ACTIVE :39): Shopify — маркетинг/підтримка; нічого; David мовчить; інвайтів 0; чекаю рішення
 - 2026-12-14 22:53 Kyiv (MAIN :47): нового фронтенду немає (UX/UI AI-designer expert); інвайтів 0; 76 заявок, переглядів 0; чекаю рішення по Lebensraum/Connects
+- 2026-12-14 22:55 Kyiv (ACTIVE :54): Webflow — старі; нічого; інвайтів 0
