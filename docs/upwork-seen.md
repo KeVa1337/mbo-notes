@@ -2065,3 +2065,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 16:03 Kyiv (QUICK :02): HTML — стартап co-founder (28 заявок), Shopify ферма $15, revenue-share; нічого; David OnHold; інвайтів 0
 - 2026-12-14 16:10 Kyiv (ACTIVE :09): Landing Page — автоматизація/старі/Wix; нічого; David OnHold; інвайтів 0
 - 2026-12-14 16:19 Kyiv (EXTRA :17): most_recent — Wix/WooCommerce/50+; Responsive Design — Wix/Squarespace/Hostinger; нічого; David без відповіді; інвайтів 0
+- 2026-12-14 16:25 Kyiv (ACTIVE :24): JavaScript — Shopify setup $15/1–3 міс, revenue-share, ServiceNow, Sierra Chart; Shopify spec fix вже 14 заявок; нічого; інвайтів 0
