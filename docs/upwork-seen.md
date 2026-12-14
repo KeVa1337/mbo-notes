@@ -2070,3 +2070,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 16:40 Kyiv (ACTIVE :39): HTML — Substack setup $10 (не веб-код), решта вже бачені; нічого; David без відповіді; інвайтів 0
 - 2026-12-14 16:55 Kyiv (MAIN :47): alerted 2132486693524939453 (Website feedback updates, DE агенція, $75 fixed, 0 заявок, hire 100%, 11 Connects) — кавер показано, чекаю «так»; решта: WP wellness $10 (ферма), маркетинг, старі; David без відповіді; інвайтів 0; заявок 76, переглядів 0
 - 2026-12-14 16:56 Kyiv (ACTIVE :54): CSS — нового нічого; Lebensraum (2132486693524939453) вже 1 заявка + 1 інвайт, чекаю «так»; інвайтів 0
+- 2026-12-14 17:03 Kyiv (QUICK :02): WP/Squarespace міграція $170 (Nigeria, 54 найми/$461 — ферма) пропуск; Elementor — старі/маркетинг; Lebensraum вже 5 заявок, чекаю «так»; інвайтів 0
