@@ -2068,3 +2068,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 16:25 Kyiv (ACTIVE :24): JavaScript — Shopify setup $15/1–3 міс, revenue-share, ServiceNow, Sierra Chart; Shopify spec fix вже 14 заявок; нічого; інвайтів 0
 - 2026-12-14 16:33 Kyiv (QUICK :32): most_recent — WP нутриціолог 50+ за 15 хв, Wix, WooCommerce; Webflow — expert/великі редизайни 21–26 заявок; нічого; інвайтів 0
 - 2026-12-14 16:40 Kyiv (ACTIVE :39): HTML — Substack setup $10 (не веб-код), решта вже бачені; нічого; David без відповіді; інвайтів 0
+- 2026-12-14 16:55 Kyiv (MAIN :47): alerted 2132486693524939453 (Website feedback updates, DE агенція, $75 fixed, 0 заявок, hire 100%, 11 Connects) — кавер показано, чекаю «так»; решта: WP wellness $10 (ферма), маркетинг, старі; David без відповіді; інвайтів 0; заявок 76, переглядів 0
