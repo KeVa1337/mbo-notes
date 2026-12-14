@@ -2059,3 +2059,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 14:18 Kyiv (EXTRA :17): David — заявка 2131840586748583937 отримала статус OnHold (змінено 10:59 UTC), нових повідомлень немає; у вакансії 46 заявок, 17 у чаті, 2 у шортлисті. Webflow — старі; нових вакансій нема; інвайтів 0
 - 2026-12-14 14:53 Kyiv (MAIN :47): Archery club landing (UA, 30 хв) вже 50+ — skip; Elementor — старі/маркетинг; заявок 76, переглядів 0; David OnHold, мовчить; інвайтів 0
 - 2026-12-14 15:03 Kyiv (QUICK :02): 25 area pages UK $200 (SEO-контент, 26 заявок за 8 хв) skip; revenue-sharing акаунт-оренда skip; нічого; David OnHold; інвайтів 0
+- 2026-12-14 15:18 Kyiv (EXTRA :17): нічого нового (Website Customization — Wix/ферми/старі); David OnHold; інвайтів 0
