@@ -2067,3 +2067,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 16:19 Kyiv (EXTRA :17): most_recent — Wix/WooCommerce/50+; Responsive Design — Wix/Squarespace/Hostinger; нічого; David без відповіді; інвайтів 0
 - 2026-12-14 16:25 Kyiv (ACTIVE :24): JavaScript — Shopify setup $15/1–3 міс, revenue-share, ServiceNow, Sierra Chart; Shopify spec fix вже 14 заявок; нічого; інвайтів 0
 - 2026-12-14 16:33 Kyiv (QUICK :32): most_recent — WP нутриціолог 50+ за 15 хв, Wix, WooCommerce; Webflow — expert/великі редизайни 21–26 заявок; нічого; інвайтів 0
+- 2026-12-14 16:40 Kyiv (ACTIVE :39): HTML — Substack setup $10 (не веб-код), решта вже бачені; нічого; David без відповіді; інвайтів 0
