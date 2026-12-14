@@ -2085,3 +2085,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 18:33 Kyiv (QUICK :32): most_recent і Squarespace — нового нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 18:40 Kyiv (ACTIVE :39): WordPress — нового нічого; David мовчить; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 18:53 Kyiv (MAIN :47): Construction Squarespace refresh $1200 — 50+ за 13 хв + design-only, пропуск; Elementor/Shopify — не веб (CPA, ops, TikTok); нічого; інвайтів 0; 76 заявок, переглядів 0; Lebensraum чекає «так»
+- 2026-12-14 18:55 Kyiv (ACTIVE :54): CSS — нового нічого; інвайтів 0; Lebensraum чекає «так»
