@@ -2062,3 +2062,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 15:18 Kyiv (EXTRA :17): нічого нового (Website Customization — Wix/ферми/старі); David OnHold; інвайтів 0
 - 2026-12-14 15:33 Kyiv (QUICK :32): WooCommerce UA (неверифік.) skip; Front-End — старі; нічого; David OnHold; інвайтів 0
 - 2026-12-14 15:53 Kyiv (MAIN :47): нове — Wix Studio UK $250 (Wix) skip; Squarespace — старі/ферми; заявок 76, переглядів 0; David OnHold; інвайтів 0
+- 2026-12-14 16:03 Kyiv (QUICK :02): HTML — стартап co-founder (28 заявок), Shopify ферма $15, revenue-share; нічого; David OnHold; інвайтів 0
