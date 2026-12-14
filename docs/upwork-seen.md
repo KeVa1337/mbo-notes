@@ -2102,3 +2102,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 20:40 Kyiv (ACTIVE :39): Website Customization — старі; нічого; David мовчить; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 20:53 Kyiv (MAIN :47): нового фронтенду немає (iGaming SEO, Figma, Web3); інвайтів 0; 76 заявок, переглядів 0; Lebensraum чекає «так»
 - 2026-12-14 20:55 Kyiv (ACTIVE :54): WordPress — GA4/Ads tracking (аналітика, не фронтенд), Local SEO; нічого; інвайтів 0; Lebensraum чекає «так»
+- 2026-12-14 21:03 Kyiv (QUICK :02): Shopify — Meta Pixel/CAPI (трекінг), order support (Egypt only); нічого; інвайтів 0; Lebensraum чекає «так»
