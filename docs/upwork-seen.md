@@ -2099,3 +2099,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 20:18 Kyiv (EXTRA :17): WooCommerce store (EGY, 20–50) пропуск; Elementor — графіка/маркетинг; нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 20:25 Kyiv (ACTIVE :24): Responsive — старі; нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 20:33 Kyiv (QUICK :32): HTML — Figma design (design-only), Shopify nav $15 (вже найнято 1); нічого; інвайтів 0; Lebensraum чекає «так»
+- 2026-12-14 20:40 Kyiv (ACTIVE :39): Website Customization — старі; нічого; David мовчить; інвайтів 0; Lebensraum чекає «так»
