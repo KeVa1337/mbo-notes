@@ -2127,3 +2127,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 23:41 Kyiv (ACTIVE :39): Connects 3 — пошук вакансій пропущено (подати нікуди); інвайтів 0; David мовчить
 - 2026-12-14 23:53 Kyiv (MAIN :47): Connects 3 — пошук пропущено; WP Page заявка подана (boost зарахований), ще не переглянута; інвайтів 0; David мовчить; заявок 77
 - 2026-12-14 23:55 Kyiv (ACTIVE :54): Connects 3 — лише інвайти: 0
+- 2026-12-15 00:04 Kyiv (QUICK :02): Connects 3 — лише інвайти: 0
