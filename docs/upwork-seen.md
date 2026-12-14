@@ -2075,3 +2075,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-14 17:18 Kyiv (EXTRA :17): HTML Website Page Updates 2132491494591611654 ($50, Singapore, 2 найми/$45, 15–20 заявок за 13 хв) — слабше за Lebensraum, не алертив; Squarespace — старі/ферми; інвайтів 0
 - 2026-12-14 17:25 Kyiv (ACTIVE :24): Website Customization — Wix/ферми/старі; нічого; інвайтів 0; Lebensraum чекає «так»
 - 2026-12-14 17:33 Kyiv (QUICK :32): 2132496811272512189 Urgent finance page fix ($50, USA 5.0, hire 50%, 20–50 заявок за 8 хв, вимога fluent/native English, схоже на тест-набір багів) — пропуск; Shopify — довгі/CSR/інтеграції; інвайтів 0; Lebensraum чекає «так»
+- 2026-12-14 17:40 Kyiv (ACTIVE :39): Responsive Design — лише старі/Wix; нічого; David мовчить; інвайтів 0; Lebensraum чекає «так»
