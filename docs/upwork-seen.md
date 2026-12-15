@@ -2161,3 +2161,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-15 13:53 Kyiv (MAIN :47): Connects 3 — інвайтів 0; WP Page не переглянута; David мовчить
 - 2026-12-15 14:18 Kyiv (EXTRA :17): Connects 3 — інвайтів 0
 - 2026-12-15 14:53 Kyiv (MAIN :47): David — активність у чаті ~14:01 Kyiv (схоже, переглянув), але нового повідомлення немає, статус OnHold; WP Page не переглянута; інвайтів 0; Connects 3
+- 2026-12-15 15:03 Kyiv (QUICK :02): Connects 3 — інвайтів 0; David без нових повідомлень
