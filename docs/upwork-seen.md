@@ -2323,3 +2323,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-16 22:40 Kyiv (ACTIVE :39): Connects 3 — інвайтів 0, Девід без нових
 - 2026-12-16 22:53 Kyiv (MAIN :47): Connects 3 — інвайтів 0, Девід без нових, WP Page не переглянута, активних заявок 73 (було 74)
 - 2026-12-16 22:54 Kyiv (ACTIVE :54): Connects 3 — інвайтів 0, Девід без нових
+- 2026-12-16 23:02 Kyiv (QUICK :02): скан не виконано — Upwork MCP не завантажився (tools list failed)
