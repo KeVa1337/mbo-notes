@@ -3585,3 +3585,4 @@ One line per job: `<job id> | <date> | alerted/declined/applied | <title>`. Skip
 - 2026-12-29 11:47 Kyiv (MAIN :47): Connects 3 — інвайтів 0, Девід без нових, WP Page не переглянута, активних заявок 60
 - 2026-12-29 12:17 Kyiv (EXTRA :17): Connects 3 — інвайтів 0, Девід без нових
 - 2026-12-29 12:47 Kyiv (MAIN :47): Connects 3 — інвайтів 0, Девід без нових, WP Page не переглянута, активних заявок 60
+- 2026-12-29 13:17 Kyiv (EXTRA :17): Connects 3 — інвайтів 0, Девід без нових
